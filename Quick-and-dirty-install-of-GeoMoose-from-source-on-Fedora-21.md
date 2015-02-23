@@ -1,4 +1,4 @@
-Note the title.  This is the quick and dirty approach that worked for me.  There are probably better ways to do some of this (especially w.r.t. setting up SELinux and making mapserv accessible as /cgi-bin/mapserv).  YMMV.
+Note the title.  This is the quick and dirty approach that worked for me.  There are probably better ways to do some of this (especially w.r.t. setting up SELinux and making mapserv accessible as /cgi-bin/mapserv).  Edit to suit your local environment. YMMV.
 
 #### Pull in the packages we need.
     yum -y install httpd mapserver
@@ -11,7 +11,7 @@ Note the title.  This is the quick and dirty approach that worked for me.  There
 ### Get the GeoMoose source.
     git clone --recursive https://github.com/geomoose/geomoose.git /srv/geomoose
 
-### Setup SELinux lables so apache can access our files. (This could be tighter, but I didn't care to mess with it.)
+### Setup SELinux labels so apache can access our files. (This could be tighter, but I didn't care to mess with it.)
     semanage fcontext -a -t httpd_sys_content_t "/srv/geomoose(/.*)?"
     restorecon -R -v /srv/geomoose
 
