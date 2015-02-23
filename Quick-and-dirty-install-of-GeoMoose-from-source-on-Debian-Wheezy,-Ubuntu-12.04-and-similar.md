@@ -45,6 +45,11 @@ Edit to suit your local environment. YMMV.
     cd /srv/geomoose/docs
     make html
 
+### Build the API Reference Docs.
+    cd /srv/geomoose/js
+    mkdir -p ../docs/build/html/apidocs
+    naturaldocs -i geomoose -o html ../docs/build/html/apidocs -p ntdocs
+
 ### Make things available in the apache document root.
     ln -s /srv/geomoose/js /var/www/geomoose
     ln -s /srv/geomoose/docs/build/html /var/www/geomoose-docs
