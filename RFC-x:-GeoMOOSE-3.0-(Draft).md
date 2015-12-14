@@ -4,3 +4,4 @@ This is a draft/workspace for forming the RFC for changes to be included in the 
 1. Upgrade to OpenLayers 3.x series
 1. Upgrade to Dojo latest
 1. Cleanup Code Structure (OOP)
+1. Printing options.  Look at possible libraries and methods.  
