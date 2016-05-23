@@ -1,6 +1,6 @@
 Edit to suit your local environment. YMMV.
 
-#### Pull in the packages we need.
+### Pull in the packages we need.
     # GeoMoose Runtime Deps
     apt-get install \
         apache2 libapache2-mod-php5 \
