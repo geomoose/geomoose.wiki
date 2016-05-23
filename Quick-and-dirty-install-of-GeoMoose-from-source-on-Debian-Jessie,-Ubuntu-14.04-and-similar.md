@@ -18,6 +18,12 @@ Edit to suit your local environment. YMMV.
 ### Get the GeoMoose source.
     git clone --recursive https://github.com/geomoose/geomoose.git /srv/geomoose
 
+Note: by default this installs the latest development version of GeoMoose which may be unstable, to install a released version switch to appropriate branch or tag and update the submodules.  Released branches are named rx.y where x and y are the major and minor version numbers.  Released branches always point to the latest bugfix release for that branch.  Tags point to a specific release and are formatted as rx.y.z where x and y are as with branches and z is the patch level. e.g:
+
+    cd /srv/geomoose
+    git checkout r2.9.0
+    git submodule update --init --recursive
+
 ### Setup some symbolic links.
     cd /srv/geomoose/js
     ln -s ../services/php .
