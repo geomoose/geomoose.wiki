@@ -24,14 +24,16 @@ Note: by default this installs the latest development version of GeoMoose which 
     git checkout r2.9.0
     git submodule update --init --recursive
 
+### Build the JavaScript code.
+    cd /srv/geomoose/js/libs
+    ./build_js.sh
+
+Note: you need to rebuild the JavaScript code any time the code changes so that the optimized build (geomoose.html) contains the current code.  This could occur if you make changes yourself, or if you switch to a different branch or tag.
+
 ### Setup some symbolic links.
     cd /srv/geomoose/js
     ln -s ../services/php .
     ln -s geomoose.html index.html
-
-### Build the JavaScript code.
-    cd /srv/geomoose/js/libs
-    ./build_js.sh
 
 ### Setup local config files.
     cat > /srv/geomoose/conf/local_settings.ini <<EOF
