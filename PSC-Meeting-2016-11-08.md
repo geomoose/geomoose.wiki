@@ -39,7 +39,7 @@
   Several PSC members look to be able to be in Boston: theduckylittle, jklassen, EliL, BrianF, tchaddad. 
 We would expect to be at a 3.0 or 3.1 at the time of FOSS4G Boston, so would like to plan to have one or more of a BOF, PSC meeting, sprint or even a workshop, if possible.  
 
-  * **Action Items**
+  **Action Items**
     * Contact sharedgeo and look to setup Donation buttons for GM
     * theduckylittle will submit a 3.0 abstract to FOSS4G
     * theduckylittle and Brian will collaborate on a possible Workshop for FOSS4G Boston
