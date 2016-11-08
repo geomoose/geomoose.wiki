@@ -8,8 +8,6 @@
     * Any interest in coordinating a code sprint? Workshop? 
   * Set next PSC meeting date
 
-* **Log**: 
-
 * **Summary**
   * Attending:
     * theduckylittle, jklassen, jmckenna, BrianF, EliL, blammo, BrianF, tchaddad
@@ -32,7 +30,7 @@
 
   **Funding tidbits**
 
-  Figuring out funding pathways for users is an ongoing goal. One option is to use a 501c3 to collect donations to fund specific work on features or new development. Sharedgeo is well positioned to play this role, but there needs to be a little follow up. Looking at the QGIS model and adapting for the GM situation is one idea.
+  Figuring out funding pathways for users is an ongoing goal. One option is to use a 501c3 to collect donations to fund specific work on features or new development. SharedGeo is well positioned to play this role, but there needs to be a little follow up. Looking at the QGIS model and adapting for the GM situation is one idea.
 
   **FOSS4G 2017 in Boston**
 
