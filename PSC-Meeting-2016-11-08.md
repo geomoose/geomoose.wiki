@@ -12,11 +12,11 @@
 
 * **Summary**
   * Attending:
-    * theduckylittle, jklassen, jmckenna, BrianF, EliL, blammo, tchaddad
+    * theduckylittle, jklassen, jmckenna, BrianF, EliL, blammo, BrianF, tchaddad
   * Sends regrets:
   * Discussion
 
-    **GeoMoose 3.0. Plans, funding, and progress**
+**GeoMoose 3.0. Plans, funding, and progress**
 
 Some great progress made since the April meeting. Over the summer there was work done to take the 3.0 goals from the April planning meeting to put together a real proposal Focusing on exercising WxS and moving an increasing amount of logic into Javascript. theduckylittle started moving forward on modernizing the stack and getting a kick start on 3.0 development, and there is reason to believe that there will be a beta by the end of the year.
 
@@ -30,8 +30,10 @@ There will also be a style guide, and documentation on how to use pull requests 
 
 Check out the GM3 github repo for a peek at what's coming: https://github.com/geomoose/gm3
 
-  ** FOSS4G 2017 in Boston
-  
+**FOSS4G 2017 in Boston**
+
+Several PSC members look to be able to be in Boston: theduckylittle, jklassen, EliL, BrianF, tchaddad. 
+We would expect to be at a 3.0 or 3.1 at the time of FOSS4G Boston, so would like to plan to have one or more of a BOF, PSC meeting, sprint or even a workshop, if possible.  
 
 * **Action Items**
   * 
