@@ -6,7 +6,7 @@
   * FOSS4G 2017 in Boston
     * Who's going?
     * Any interest in coordinating a code sprint? Workshop? 
-  * Set next meeting date
+  * Set next PSC meeting date
 
 * **Log**: 
 
