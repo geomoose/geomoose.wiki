@@ -16,7 +16,7 @@
   * Sends regrets:
   * Discussion
 
-    ** GeoMoose 3.0. Plans, funding, and progress
+    **GeoMoose 3.0. Plans, funding, and progress**
 
 Some great progress made since the April meeting. Over the summer there was work done to take the 3.0 goals from the April planning meeting to put together a real proposal Focusing on exercising WxS and moving an increasing amount of logic into Javascript. theduckylittle started moving forward on modernizing the stack and getting a kick start on 3.0 development, and there is reason to believe that there will be a beta by the end of the year.
 
