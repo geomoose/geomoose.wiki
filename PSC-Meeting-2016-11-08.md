@@ -43,4 +43,4 @@ We would expect to be at a 3.0 or 3.1 at the time of FOSS4G Boston, so would lik
     * theduckylittle and Brian will collaborate on a possible Workshop for FOSS4G Boston
 
   **Next meeting**
-Sometime in early February there will be a doodling of dates.
+  Sometime in early February there will be a doodling of dates.
