@@ -11,7 +11,7 @@
 * **Summary**
   * Attending:
     * theduckylittle, jklassen, jmckenna, BrianF, EliL, blammo, BrianF, tchaddad
-  * Sends regrets:
+  * Sends regrets: N/A
   * Discussion
 
   **GeoMoose 3.0. Plans, funding, and progress**
@@ -24,7 +24,7 @@
     * React and Redux to do state management
     * OpenLayers 3 for Mapping
 
-  There will also be a style guide, and documentation on how to use pull requests and set up a dev environment on Windows. The new repository does not have any dependencies on submodules or any tools that don't work on Windows. 
+  There will also be a style guide, and documentation on how to use pull requests and set up a dev environment on Windows. The new repository does not have any dependencies on sub-modules or any tools that don't work on Windows. 
 
   Check out the GM3 github repo for a peek at what's coming: https://github.com/geomoose/gm3
 
@@ -41,3 +41,6 @@ We would expect to be at a 3.0 or 3.1 at the time of FOSS4G Boston, so would lik
     * Contact sharedgeo and look to setup Donation buttons for GM
     * theduckylittle will submit a 3.0 abstract to FOSS4G
     * theduckylittle and Brian will collaborate on a possible Workshop for FOSS4G Boston
+
+  **Next meeting**
+Sometime in early February there will be a doodling of dates.
