@@ -7,6 +7,8 @@
   3. Is there anyone we feel does a good job and we can emulate?
   4. Markdown is far more prelevant than RST. Has WYSIWYG editors and works nicely with GitHub. 
 3. Copyright assignment. What's the best practice for us?
+  1. MapServer Current License: https://github.com/mapserver/mapserver/blob/branch-7-0/README#L65
+  2. OpenLayers Current License: https://github.com/openlayers/openlayers/blob/master/LICENSE.md
 4. GeoMoose 3.0 Funding and Status Report.
   1. Money coming in, money going out, shout outs.
   2. What's working, what isn't, what's next.
