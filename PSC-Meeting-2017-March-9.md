@@ -15,3 +15,4 @@
 5. FOSS4G.
   1. Workshop Abstract
   2. Session Abstract
+  3. Likely or possible attendance and sprint or meeting possibilities.  
