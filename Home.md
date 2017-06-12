@@ -1,3 +1,2 @@
-Welcome to the geomoose wiki!
+Welcome to the GeoMoose wiki!
 
-* [PSC Meeting Notes](PSC-Meeting-Notes)
