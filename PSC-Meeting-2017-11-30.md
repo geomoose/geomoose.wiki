@@ -12,3 +12,4 @@
 3. User feedback? How are things going for everyone implementation wise?
  * Some features went away (WFS-T, radio buttons), some new features (works in mobile)
  * Users need reasons to switch/upgrade.  We should promote benefits
+ * Talk of linking to the multiple demos. 
