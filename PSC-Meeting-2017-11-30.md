@@ -10,3 +10,5 @@
  * [RFC 6](https://www.geomoose.org/rfc/rfc-6.html) passed but the website needs to be updated (see list, [archive](https://lists.osgeo.org/pipermail/geomoose-psc/2017-July/000551.html)).  
  * Ideas for a fundraiser
 3. User feedback? How are things going for everyone implementation wise?
+ * Some features went away (WFS-T, radio buttons), some new features (works in mobile)
+ * Users need reasons to switch/upgrade.  We should promote benefits
