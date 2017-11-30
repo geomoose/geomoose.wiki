@@ -8,4 +8,5 @@
  * I'd love to spend some cash to get a UI design revamp. Open to designers, ideas, budgets, etc.
  * Complete testing.  We have *some* tests but I'd like to round out what we have and try to be more complete, especially with services.
  * [RFC 6](https://www.geomoose.org/rfc/rfc-6.html) passed but the website needs to be updated (see list, [archive](https://lists.osgeo.org/pipermail/geomoose-psc/2017-July/000551.html)).  
+ * Ideas for a fundraiser
 3. User feedback? How are things going for everyone implementation wise?
