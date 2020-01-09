@@ -4,18 +4,23 @@
  * Recap of last year
 2. 3.5 release.  
  * There are a lot of fixes and a couple of enhancements in git that I think would make a worthwhile release.
-3. Adding publishing on NPM?  
+3. Email list activity
+ * The email list doesn't show the activity of the project very well
+ * Many people evaluate projects by the email list
+ * Lots of recent activity has been on GitHub but that is not very visible.  A handful of people are engaged there.  
+ * Our email list is where many of our users are
+4. Adding publishing on NPM?  
  * We've been building the npm package and hosting it on GeoMoose.org, but so far not publishing it on the npm registry proper.
-4. CDN
+5. CDN
  * Adding publishing on a CDN to allow people to use GeoMoose w/o installing?  This could be useful for those who want to throw up a quick map w/o server infrastructure or embed a map into another page.  (Personally, I have mixed feelings about this as I can't see wanting to inject JS code into one of my webpages from a domain I don't control).
-5. GeoMoose roadmap.  
+6. GeoMoose roadmap.  
  * Aside from squashing bugs and random enhancements, what do we want for 3.6, 4.0, ...?  
  * What do we want to do with issues that have been around for awhile (some since 3.0) that don't seem to be rising to the top of the list?  Do we need to seek out funding for them, drop them, leave them?  As is they tend to just get pushed to whatever the next milestone is if they don't make it into a particular release.
-6. FOSS4G 
+7. FOSS4G 
  * plans?
-7. If not FOSS4G 
+8. If not FOSS4G 
  * 1-2 days, like a Thursday-Friday, possibly out in Oregon? 
  * Open invite for anyone with GM interest but do an unconference type of thing.
-8. Docs  
+9. Docs  
 * Things like [316](https://github.com/geomoose/gm3/issues/316#event-2922565331) might be slipping through unnoticed.
 * There are probably more
