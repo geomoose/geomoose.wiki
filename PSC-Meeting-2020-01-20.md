@@ -1,6 +1,8 @@
 # Agenda
 1. OSGeo Budget request
  * Plans for this year
+   * Motion 1: request $2,500 from OSGeo for budget
+    * roughly $1,200 project expenses, $800 doc writing, and $500 group work session/code sprint/conference
  * Recap of last year
 2. 3.5 release.  
  * There are a lot of fixes and a couple of enhancements in git that I think would make a worthwhile release.
