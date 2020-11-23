@@ -57,12 +57,14 @@ In general it looks good - various clarifications were discussed and Brent will 
 **Considerations for 2021 budget:**
 * Any new costs for Travis / Github will likely mostly land in 2021 budget, as 2020 is almost over.
 
-PSC assistance
+### PSC assistance
 
-Duck has express a need for some assistance with PSC tasks such as meetings and whatnot. Tanya and Eli are both up for helping. Tanya suggests that we initiate an every other month schedule, and move to quarterly once we've caught up on our PSC task backlog.
+Duck has express a need for some assistance with PSC tasks such as meetings and whatnot. Tanya and Eli are both up for helping. Suggestion is that we initiate an every other month schedule, and move to quarterly once we've caught up on our PSC task backlog.
 
 The proposal would put our next PSC meeting toward the end of January 2021. Tentative agenda for that January meeting would be:
 
 - 2021 budget, 
--next steps on RFC (assuming vote is complete), and 
--other 2021 plans in general
+- next steps on RFC (assuming vote is complete), and 
+- other 2021 plans in general
+
+Tanya to send a placeholder to the list for the January 2021 meeting, and eventual Doodle.
