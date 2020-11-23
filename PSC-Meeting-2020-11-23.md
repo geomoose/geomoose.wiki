@@ -15,6 +15,10 @@ in no particular order:
 
 ***
 
-Release
+### Release
 
-The version is 3.6.3
+We are planning a release! 
+- The version is 3.6.3... 
+- Duck to check the diff to get a better idea of what is included. 
+- Jim has made 3.6.3 and 3.7.0 milestones.  Right now 3.6.3 just has [#601](https://github.com/geomoose/gm3/issues/601) and [609](https://github.com/geomoose/gm3/issues/609), so please add others as need be
+- We need to fix the documentation index, currently makes the project look very sparsely documented. Brent made good progress, but more needs to be done to daylight what exists
