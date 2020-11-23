@@ -1,11 +1,11 @@
 
-## GeoMoose PSC, 
-## November 23rd, 2020
+## GeoMoose PSC, November 23rd, 2020
 
-## Attending: Duck, Jim, Brent, Eli, Jeff, Tanya
+## Attending
+Duck, Jim, Brent, Eli, Jeff, Tanya
 
 ## Agenda 
-]in no particular order:
+in no particular order:
 
 - Time for a 3.6.3 (or 3.7.0) release?
 - CI builds/Travis .com move
