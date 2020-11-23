@@ -47,4 +47,12 @@ It is noted that while we don't necessarily have a large amount of outside contr
 
 Duck and Brent have put together: https://www.geomoose.org/rfc/rfc-8.html
 
-Various clarifications were discussed and Brent will take the lead to clean up the wording
+In general it looks good - various clarifications were discussed and Brent will take the lead to clean up the wording, and a thread will be open on the mailing list to finalize wording and lead to an eventual vote.
+
+### Budget 2020/2021
+
+**Consideration for 2020 budget:**
+*We have not yet used any of our 2020 budget, and so Eli is in favor of using some of our 2020 budget for release process, hosting, and system administration, as has been completed by Klassenjs for years. Duck stated that he has had some sponsored work this year to cover his time. 
+
+**Considerations for 2021 budget:**
+* Any new costs for Travis / Github will likely mostly land in 2021 budget, as 2020 is almost over.
