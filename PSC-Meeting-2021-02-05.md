@@ -68,4 +68,4 @@ The transition to Sphinx seems to have happened if we were aware of it or not, a
 
 ## Next PSC meeting
 
-Approx 6-8 eight weeks from today so early to mid April. The next one will be via Jitsi so we can discuss the plan for a demo of editing features, most likely at a T.
+Approx 6-8 eight weeks from today so early to mid April. The next one will be via Jitsi so we can discuss the plan for a demo of the upcoming editing features, to be held, most likely at an upcoming TCMUG meeting.
