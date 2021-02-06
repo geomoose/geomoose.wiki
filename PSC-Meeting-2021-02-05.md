@@ -30,9 +30,26 @@ Currently the demo will be based on using it with GeoServer, but there is also w
 ### Budget 2021
 
 Currently we have the default OSGeo of $500, and have not made a specific additional request. 
-https://wiki.osgeo.org/wiki/OSGeo_Budget_2021
-more info on the OSGeo list here:
-https://lists.osgeo.org/pipermail/board/2021-January/012866.html
 
-It is unclear if we have missed the opportunity to make a request for additional funds, so Eli and Tanya will try to follow up and find out
+- See: https://wiki.osgeo.org/wiki/OSGeo_Budget_2021
+- more info on the OSGeo list here: https://lists.osgeo.org/pipermail/board/2021-January/012866.html
 
+It is unclear if we have missed the opportunity to make a request for additional funds, so Eli and Tanya will try to follow up and find out the status, and also will get the dates for the fall window where a request for 2022 should be submitted. An early plan will help use react more quickly at the next opportunity.
+
+### Release
+
+Looks like we will be doing a short term release that bundles fixes from the fall that are already in master, followed by a major release in a couple of months, or whenever editing becomes available.
+
+#### minor release will contain
+Some translations, an extent bugfix, possibly the DDG Privacy extension fix, and a few other small items
+
+#### major release will contain
+editing!
+
+### GitHub switch from 'master' to 'main'
+
+This has been on the TODO list since the option came available, but has not yet been acted on. Thanks to Jim who made it happen during the meeting. All active repos have now been updated, and all inactive repos have now been archived.
+
+### Next meeting
+
+Approx 6-8 eight weeks from today so early to mid April.
