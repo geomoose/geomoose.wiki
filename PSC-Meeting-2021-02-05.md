@@ -1,10 +1,10 @@
 
 ## GeoMoose PSC, February 5th, 2021
 
-## Attending
+### Attending
 theduckylittle, klassenjs, brentfraser, elil, jmckenna, tchaddad
 
-## Agenda 
+### Agenda 
 in rough order covered:
 
 - Travis update
@@ -15,7 +15,7 @@ in rough order covered:
 - GitHub updates
 - Documentation updates
 
-## Next Meeting
+### Next Meeting
 Early to Mid-April, 2021
 ***
 
@@ -66,6 +66,6 @@ New version of Geomoose Docs can be found here: https://docs.geomoose.org/3.x/
 
 The transition to Sphinx seems to have happened if we were aware of it or not, and old versions are not currently accessible. klassenjs is taking a look to see if the GitHub switch affects links through out the docs, and is making those fixes. Still trying to decide how to make a frozen version of 2.x docs available for those who might need to access them. The repo for geomoose-utils was simply deleted.
 
-### Next PSC meeting
+## Next PSC meeting
 
 Approx 6-8 eight weeks from today so early to mid April. The next one will be via Jitsi so we can discuss the plan for a demo of editing features, most likely at a T.
