@@ -9,6 +9,9 @@ in no particular order:
 
 - Travis update
 - Editing update
+- Budget 2021
+- Next release(s)
+- GitHub updates
 
 
 ***
@@ -40,11 +43,8 @@ It is unclear if we have missed the opportunity to make a request for additional
 
 Looks like we will be doing a short term release that bundles fixes from the fall that are already in master, followed by a major release in a couple of months, or whenever editing becomes available.
 
-#### minor release will contain
-Some translations, an extent bugfix, possibly the DDG Privacy extension fix, and a few other small items
-
-#### major release will contain
-editing!
+- minor release will contain: Some translations, an extent bugfix, possibly the DDG Privacy extension fix, and a few other small items
+- major release will contain: editing!
 
 ### GitHub switch from 'master' to 'main'
 
