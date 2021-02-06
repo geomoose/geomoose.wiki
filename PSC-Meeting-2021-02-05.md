@@ -5,15 +5,17 @@
 Duck, Jim, Brent, Eli, Jeff, Tanya
 
 ## Agenda 
-in no particular order:
+in rough order:
 
 - Travis update
 - Editing update
 - Budget 2021
 - Next release(s)
+- Translations
 - GitHub updates
 
-
+## Next Meeting
+Early to Mid-April, 2021
 ***
 
 ### Travis
@@ -50,6 +52,10 @@ Looks like we will be doing a short term release that bundles fixes from the fal
 
 This has been on the TODO list since the option came available, but has not yet been acted on. Thanks to Jim who made it happen during the meeting. All active repos have now been updated, and all inactive repos have now been archived.
 
-### Next meeting
+### Translations
 
-Approx 6-8 eight weeks from today so early to mid April.
+After a little outreach by Eli we got several contributions of translations, which is great. Having translators add themselves to AUTHORS and make a PR seems to be working.
+
+### Next PSC meeting
+
+Approx 6-8 eight weeks from today so early to mid April. The next one will be via Jitsi so we can discuss the plan for a demo of editing features, most likely at a T.
