@@ -1,5 +1,27 @@
 # GeoMoose Project Steering Committee Meeting Minutes
 
+* From [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#psc-meeting-frequency--pattern](PSC-Meeting-2021-05-21)
+
+
+### PSC Meeting Frequency & Pattern
+
+Duck expressed interest in more frequent PSC meetings, of shorter duration, so following this logic, we'll try to establish a new pattern of monthly meetings on 3rd Fridays @ 8am Pacific 10am Central, 12pm Atlantic
+
+This makes the remaining 2021 meeting dates would tentatively be as follows:
+
+|Date |Topics to plan for 
+--- | --- 
+|June 18th|???|
+|July 16th|???|
+|August 20th|Prepare for MapServer 8.0 release planned Sept 3rd|
+|September 17th|???|
+|October 15th|???|
+|November 19th|OSGeo typically would need 2022 budget submitted by early December|
+|December 17th|???|
+
+Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
+
+
 * [PSC-Meeting-2021-05-21](PSC-Meeting-2021-05-21)
 * [PSC-Meeting-2021-02-05](PSC-Meeting-2021-02-05)
 * [PSC-Meeting-2020-11-23](PSC-Meeting-2020-11-23)
