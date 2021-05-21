@@ -1,4 +1,4 @@
-## GeoMoose PSC, February 5th, 2021
+## GeoMoose PSC, May 21st, 2021
 
 ### Attending
 theduckylittle, klassenjs, Brent88, elil, jmckenna, tchaddad, darkblue_b
@@ -7,8 +7,9 @@ theduckylittle, klassenjs, Brent88, elil, jmckenna, tchaddad, darkblue_b
 in rough order covered:
 
 - [Editing Update](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#editing)
-- Next release
-- Freenode situation
+- [Next Release](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21/_edit#next-release)
+- Freenode, and other communication options
+- PSC meeting frequency
 
 ### Next Meeting
 June 18th, 2021
@@ -22,29 +23,39 @@ Observation: 10 years of minutes in the wiki - wooohoo!
 
 Brent sent the following update about the status of the big editing enhancements to the PSC list:
 
-#### Code    
-- complete (thanks Dan!)
-- before release, resolve #636:( Discussion: Re-organization of Layer tools)
+> #### Code    
+> - complete (thanks Dan!)
+> - before release, resolve #636:( Discussion: Re-organization of Layer tools)
 
-#### Examples    
-- TBD: resolve #631
-- add ?mapbook= parameter capability
-- desire to add Docker container of GeoServer and data to gm3-demo-data
+> #### Examples    
+> - TBD: resolve #631
+> - add ?mapbook= parameter capability
+> - desire to add Docker container of GeoServer and data to gm3-demo-data
 
-#### Online demo    
-- TBD: add editing
-- desire no/minimal changes from Example
+> #### Online demo    
+> - TBD: add editing
+> - desire no/minimal changes from Example
 
-#### Docs
-- in progress (by Brent)
-- depends on Examples additions
+> #### Docs
+> - in progress (by Brent)
+> - depends on Examples additions
 
 Various tickets have been mentioned as needing resolution before the release:
 
-* 631 - Update examples add editing
-* 636 - Reorganization of layer tools
-* 640 - Print Inconsistency 
-* 643 - Add "Buffer All" functionality (merged)
-* 644 - Add Bounding Box and Z/Lon/Lat support to loc param (merged)
-* 645 - Add Mapbook hash parameter
+* [631 - Update examples add editing](https://github.com/geomoose/gm3/issues/631)
+* [636 - Reorganization of layer tools](https://github.com/geomoose/gm3/issues/636)
+* [640 - Print Inconsistency](https://github.com/geomoose/gm3/issues/640)
+* [643 - Add "Buffer All" functionality](https://github.com/geomoose/gm3/issues/643)
+* [644 - Add Bounding Box and Z/Lon/Lat support to loc param](https://github.com/geomoose/gm3/issues/644)
+* [645 - Add Mapbook hash parameter](https://github.com/geomoose/gm3/issues/645)
+
+### Next Release
+
+This will be 3.8 rather than a 4.0, and shoul happen roughly by May 31st (next week or so)
+
+4.0 may be later in the year, perhaps to coincide with Mapserver 8?
+
+Could be focused around support for / transition to OGCAPI?
+
+### PSC Communications
 
