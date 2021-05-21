@@ -6,7 +6,7 @@ theduckylittle, klassenjs, Brent88, elil, jmckenna, tchaddad, darkblue_b
 ### Agenda 
 in rough order covered:
 
-- Editing update
+- [Editing Update](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#editing)
 - Next release
 - Freenode situation
 
