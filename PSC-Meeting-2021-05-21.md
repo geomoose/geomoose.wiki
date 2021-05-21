@@ -62,7 +62,7 @@ This will be 3.8 rather than a 4.0, and shoul happen roughly by May 31st (next w
 * some are [simple to deal with](https://github.com/geomoose/gm3-demo-data/pull/7) e.g. the end of 'DUMP TRUE'
 * others are still not fully settled e.g. the security topics
 
-Could be focused around support for / transition to OGCAPI?
+4.0 Could be focused around support for / transition to OGCAPI, if that seems appropriate
 
 ### PSC Communications
 
