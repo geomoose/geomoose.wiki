@@ -8,7 +8,7 @@ in rough order covered:
 
 - [Editing Update](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#editing)
 - [Next Release](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21/_edit#next-release)
-- Freenode, and other communication options
+- [Freenode, and other communication options](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#psc-communications)
 - PSC meeting frequency
 
 ### Next Meeting
@@ -59,9 +59,16 @@ Other tickets mentioned, but not discussed in depth
 
 This will be 3.8 rather than a 4.0, and shoul happen roughly by May 31st (next week or so)
 
-4.0 may be later in the year, perhaps to coincide with Mapserver 8?
+4.0 may be later in the year, perhaps to coincide with Mapserver 8.0 in early September
+
+* to list all impacts of Mapserver 8.0 just yet, but generally there are 3 main areas: security changes, new MapServer config file, OGCAPI
+* some are [simple to deal with](https://github.com/geomoose/gm3-demo-data/pull/7) e.g. the end of 'DUMP TRUE'
+* others are still not fully settled e.g. 
 
 Could be focused around support for / transition to OGCAPI?
 
 ### PSC Communications
 
+Things have been happening in the [Freenode community](https://freenode.net/news/freenode-is-foss), and [the dust has not settled yet](https://www.theregister.com/2021/05/19/freenode_staff_resigns/). With the future unclear, it seems we should keep an eye on how things evolve while keeping future options open. 
+
+Jeff has registered several 
