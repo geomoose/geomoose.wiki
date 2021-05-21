@@ -52,9 +52,11 @@ Other tickets mentioned, but not discussed in depth
 * [592 - add xyz= hash parameter](https://github.com/geomoose/gm3/issues/692) 
 * [601 - Identify on WFS point and line layers not returning results](https://github.com/geomoose/gm3/issues/601)
 
-### Next Release
+### Next Release(s)
 
-This will be 3.8 rather than a 4.0, and shoul happen roughly by May 31st (next week or so)
+This will be 3.8 rather than a 4.0, and should happen roughly by May 31st (next week or so)
+
+3.8 milestones [listed here](https://github.com/geomoose/gm3/milestone/14)
 
 4.0 may be later in the year, perhaps to coincide with MapServer 8.0 in early September
 
