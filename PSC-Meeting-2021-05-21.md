@@ -22,20 +22,20 @@ Observation: 10 years of minutes in the wiki - wooohoo!
 
 Brent sent the following update about the status of the big editing enhancements to the PSC list:
 
-# Code    
+#### Code    
 - complete (thanks Dan!)
 - before release, resolve #636:( Discussion: Re-organization of Layer tools)
 
-* Examples    
+#### Examples    
 - TBD: resolve #631
 - add ?mapbook= parameter capability
 - desire to add Docker container of GeoServer and data to gm3-demo-data
 
-* Online demo    
+#### Online demo    
 - TBD: add editing
 - desire no/minimal changes from Example
 
-* Doc
+#### Docs
 - in progress (by Brent)
 - depends on Examples additions
 
