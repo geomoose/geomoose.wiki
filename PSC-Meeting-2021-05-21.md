@@ -9,7 +9,7 @@ in rough order covered:
 - [Editing Update](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#editing)
 - [Next Release](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21/_edit#next-release)
 - [Freenode, and other communication options](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#psc-communications)
-- PSC meeting frequency
+- [PSC meeting frequency](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21/_edit#psc-meeting-frequency--pattern)
 
 ### Next Meeting
 June 18th, 2021
@@ -21,21 +21,18 @@ Observation: 10 years of minutes in the wiki - wooohoo!
 
 ### Editing
 
-Brent sent the following update about the status of the big editing enhancements to the PSC list:
+Brent sent the following update about the status of the big editing enhancements to the PSC list on May 5th:
 
 > #### Code    
 > - complete (thanks Dan!)
 > - before release, resolve #636:( Discussion: Re-organization of Layer tools)
-
 > #### Examples    
 > - TBD: resolve #631
 > - add ?mapbook= parameter capability
 > - desire to add Docker container of GeoServer and data to gm3-demo-data
-
 > #### Online demo    
 > - TBD: add editing
 > - desire no/minimal changes from Example
-
 > #### Docs
 > - in progress (by Brent)
 > - depends on Examples additions
@@ -59,9 +56,9 @@ Other tickets mentioned, but not discussed in depth
 
 This will be 3.8 rather than a 4.0, and shoul happen roughly by May 31st (next week or so)
 
-4.0 may be later in the year, perhaps to coincide with Mapserver 8.0 in early September
+4.0 may be later in the year, perhaps to coincide with MapServer 8.0 in early September
 
-* to list all impacts of Mapserver 8.0 just yet, but generally there are 3 main areas: security changes, new MapServer config file, OGCAPI
+* to list all impacts of MapServer 8.0 just yet, but generally there are 3 main areas: security changes, new MapServer config file, OGCAPI
 * some are [simple to deal with](https://github.com/geomoose/gm3-demo-data/pull/7) e.g. the end of 'DUMP TRUE'
 * others are still not fully settled e.g. the security topics
 
@@ -77,3 +74,20 @@ Separate from the freenode topic, we had a small conversation about other ways t
 
 For now, no major changes to the standard practice have been decided, so carry on as usual folks!
 
+### PSC Meeting Frequency & Pattern
+
+Duck expressed interest in more frequent PSC meetings, of shorter duration, so following this logic, we'll try to establish a new pattern of monthly meetings on 3rd Fridays @ 8am Pacific 10am Central, 12pm Atlantic
+
+This makes the remaining 2021 meeting dates would tentatively be as follows:
+
+|Date |Topics to plan for 
+--- | --- 
+|June 18th|???|
+|July 16th|???|
+|August 20th|Prepare for MapServer 8.0 release planned Sept 3rd|
+|September 17th|???|
+|October 15th|???|
+|November 19th|OSGeo typically would need 2022 budget submitted by early December|
+|December 17th|???|
+
+Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
