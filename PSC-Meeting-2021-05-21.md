@@ -7,9 +7,9 @@ theduckylittle, klassenjs, Brent88, elil, jmckenna, tchaddad, darkblue_b
 in rough order covered:
 
 - [Editing Update](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#editing)
-- [Next Release](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21/_edit#next-release)
+- [Next Release](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#next-releases)
 - [Freenode, and other communication options](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21#psc-communications)
-- [PSC meeting frequency](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21/_edit#psc-meeting-frequency--pattern)
+- [PSC meeting frequency](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-05-21/#psc-meeting-frequency--pattern)
 
 ### Next Meeting
 June 18th, 2021
