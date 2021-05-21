@@ -37,7 +37,7 @@ Brent sent the following update about the status of the big editing enhancements
 > - in progress (by Brent)
 > - depends on Examples additions
 
-Various tickets have been mentioned as needing resolution before the release:
+Various tickets have been mentioned as needing resolution before the 3.8 release:
 
 * [631 - Update examples add editing](https://github.com/geomoose/gm3/issues/631)
 * [636 - Reorganization of layer tools](https://github.com/geomoose/gm3/issues/636)
