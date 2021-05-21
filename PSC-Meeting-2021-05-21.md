@@ -49,6 +49,12 @@ Various tickets have been mentioned as needing resolution before the release:
 * [644 - Add Bounding Box and Z/Lon/Lat support to loc param](https://github.com/geomoose/gm3/issues/644)
 * [645 - Add Mapbook hash parameter](https://github.com/geomoose/gm3/issues/645)
 
+Other tickets mentioned, but not discussed in depth
+
+* [564 - Set Initial Extent by Bounding Box](https://github.com/geomoose/gm3/issues/664)
+* [592 - add xyz= hash parameter](https://github.com/geomoose/gm3/issues/692) 
+* [601 - Identify on WFS point and line layers not returning results](https://github.com/geomoose/gm3/issues/601)
+
 ### Next Release
 
 This will be 3.8 rather than a 4.0, and shoul happen roughly by May 31st (next week or so)
