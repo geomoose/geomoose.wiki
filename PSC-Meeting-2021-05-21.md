@@ -55,18 +55,17 @@ Other tickets mentioned, but not discussed in depth
 ### Next Release(s)
 
 #### 3.8
-3.8 release should happen roughly by May 31st (next week or so)
-
-3.8 milestones [listed here](https://github.com/geomoose/gm3/milestone/14)
+* 3.8 release should happen roughly by May 31st (next week or so)
+* 3.8 milestones [listed here](https://github.com/geomoose/gm3/milestone/14)
 
 #### 4.0
-4.0 may be later in the year, perhaps to coincide with MapServer 8.0 in early September
+* 4.0 may be later in the year, perhaps to coincide with MapServer 8.0 in early September
 
 * difficult to list all impacts of MapServer 8.0 just yet, but generally: security changes, new MapServer config file, OGCAPI
-* some are [simple to deal with](https://github.com/geomoose/gm3-demo-data/pull/7) e.g. the end of 'DUMP TRUE'
+* some are simple to deal with e.g. [the end of 'DUMP TRUE'](https://github.com/geomoose/gm3-demo-data/pull/7) 
 * others are still not fully settled e.g. the security topics
 
-4.0 Could be focused around support for / transition to OGCAPI, if that seems appropriate
+* 4.0 Could be focused around support for / transition to OGCAPI, if that seems appropriate
 
 ### PSC Communications
 
