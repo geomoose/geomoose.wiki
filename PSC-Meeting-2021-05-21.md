@@ -13,3 +13,8 @@ in rough order covered:
 ### Next Meeting
 June 18th, 2021
 ***
+
+Observation: 10 years of minutes in the wiki - wooohoo!
+
+***
+
