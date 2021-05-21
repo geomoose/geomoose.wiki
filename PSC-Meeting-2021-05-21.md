@@ -63,7 +63,7 @@ This will be 3.8 rather than a 4.0, and shoul happen roughly by May 31st (next w
 
 * to list all impacts of Mapserver 8.0 just yet, but generally there are 3 main areas: security changes, new MapServer config file, OGCAPI
 * some are [simple to deal with](https://github.com/geomoose/gm3-demo-data/pull/7) e.g. the end of 'DUMP TRUE'
-* others are still not fully settled e.g. 
+* others are still not fully settled e.g. the security topics
 
 Could be focused around support for / transition to OGCAPI?
 
@@ -71,4 +71,9 @@ Could be focused around support for / transition to OGCAPI?
 
 Things have been happening in the [Freenode community](https://freenode.net/news/freenode-is-foss), and [the dust has not settled yet](https://www.theregister.com/2021/05/19/freenode_staff_resigns/). With the future unclear, it seems we should keep an eye on how things evolve while keeping future options open. 
 
-Jeff has registered several 
+Jeff has registered several channels on [libera.chat](https://libera.chat/), including #geomoose, which Jim can now access if it comes to it.
+
+Separate from the freenode topic, we had a small conversation about other ways to communicate between meetings (outside of IRC, the email list, and GitHub issue conversations). Other projects are using platforms like Gitter (QGIS, OpenDroneMap, etc), or Slack. No real clear favorite for folks emerged, though duck is considering setting up a GM Slack to see if it ends up being of use. 
+
+For now, no major changes to the standard practice have been decided, so carry on as usual folks!
+
