@@ -8,7 +8,7 @@ theduckylittle, klassenjs, brentfraser, elil, jmckenna, tchaddad
 in rough order covered:
 
 - Travis update
-- Editing update
+- [Editing Update](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-02-05#editing)
 - Budget 2021
 - Next release(s)
 - Translations
