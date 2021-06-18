@@ -11,7 +11,7 @@ This makes the remaining 2021 meeting dates would tentatively be as follows:
 
 |Date |Topics to plan for 
 --- | --- 
-|June 18th|???|
+|June 18th|More prep for 3.8 release, Docs & Demos|
 |July 16th|???|
 |August 20th|Prepare for MapServer 8.0 release planned Sept 3rd|
 |September 17th|???|
