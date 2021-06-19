@@ -21,3 +21,20 @@ July 16th, 2021
 Observation: Libera.chat seems to be working well 
 
 ***
+
+
+### Editing
+
+
+
+### Next Release
+
+
+
+### Multiple Mapbooks
+
+
+
+### Other Housekeeping
+
+
