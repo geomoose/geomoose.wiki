@@ -9,7 +9,7 @@ theduckylittle1, klassenjs, BrentFraser, EliL, jmckenna, Blammo, tchaddad
 ### Agenda 
 in rough order covered:
 
-- Editing Update: Code, Docs, Demos
+- [Editing Update: Code, Docs, Demos](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-06-18#editing)
 - Next Release
 - Discussion on multiple Mapbooks
 - Other housekeeping
