@@ -27,15 +27,23 @@ Observation: Libera.chat seems to be working well
 
 Code is nearly there, Brent is work on Docs (needs help), and we need to get the demo editing server up. Right now Brent is working on the editing docs, and wants to reference the Example editing demo so people can follow along with the setup. 
 
+We discussed a possible RFC for additions to the examples (would be primarily be helpful for clarity of what we are after, and tracking / accountability). We settled on starting with an "EPIC" Github issue - a longer ticket that tracks the work and the discussion
+so we have some documentation of our efforts. Will likely include a checklist of items that need to be worked on. 
+
 ### Next Release
 
-Seems the editing demo server is the biggest remaining item, though plenty of other tweaks are still happening. Most likely this will involve setup of a GeoServer instance that wipes itself every midnight, with a spatialite datastore to make wiping easy. Ducky will likely put together a docker image that does that, or  at least provide all the commands to build the VM.
+Seems the editing demo server is the biggest remaining item, though plenty of other tweaks are still happening. Most likely the editing server will simply involve setup of a GeoServer instance that wipes itself every midnight, with a spatialite datastore to make wiping easy. There will likely be a docker image that does that, or at least provides all the commands to build the VM.
 
 We'd also like to have some examples ready in time for the release. 
 
 ### Multiple Mapbooks
 
-We had a discussion about the need for a "mapbook=" parameter handling feature. Ducky is working on something along these lines, and thinks the work will be done within the next week. The aim is for at least 3 mapbooks, one for the demo, one for testing, and one for editing. The testing mapbook will contain a lot of the work captured by Brent in [#547](https://github.com/geomoose/gm3/issues/547). 
+We had a discussion about the need for a "mapbook=" parameter handling feature. Ducky is working on something along these lines, and thinks the work will be done within the next week. The aim is for at least 3 mapbooks, 
+- mapbook for the demo
+- mapbook for testing
+- mapbook for editing
+
+The testing mapbook will contain a lot of the work captured by Brent in [#547](https://github.com/geomoose/gm3/issues/547). 
 
 After the multiple mapbooks work is done, we can follow up on the editing examples.
 
