@@ -29,15 +29,17 @@ Code is nearly there, Brent is work on Docs (needs help), and we need to get the
 
 ### Next Release
 
-Seems editing demo server is the biggest remaining item, though plenty of other tweaks are still happening. 
+Seems editing demo server is the biggest remaining item, though plenty of other tweaks are still happening. We'd like to have some examples ready in time for the release. 
 
 ### Multiple Mapbooks
 
-We had a discussion about the need for a "mapbook=" parameter handling feature. 
+We had a discussion about the need for a "mapbook=" parameter handling feature. Ducky is working on something along these lines, and thinks the work will be done within the next week. The aim is for at least 3 mapbooks, one for the demo, one for testing, and one for editing. The testing mapbook will contain a lot of the work captured by Brent in [#547](https://github.com/geomoose/gm3/issues/547). 
+
+After the multiple mapbooks work is done, we can follow up on the editing examples.
 
 ### Other Housekeeping
 
-- We switched over to Libera.chat for this meeting, and everything went smoothly. Jeff shared that in case you care to reserve a nick, or want to send private messages on this platform, you do have to register. Command as follows:
+- We switched over to Libera.chat for this meeting, and everything went smoothly. Jeff shared that in case you care to reserve a nick, or want to send private messages on this platform, you do have to register it. Command as follows:
 
 `/msg nickserv register password email`
 
