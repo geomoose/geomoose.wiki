@@ -29,7 +29,9 @@ Code is nearly there, Brent is work on Docs (needs help), and we need to get the
 
 ### Next Release
 
-Seems editing demo server is the biggest remaining item, though plenty of other tweaks are still happening. We'd like to have some examples ready in time for the release. 
+Seems the editing demo server is the biggest remaining item, though plenty of other tweaks are still happening. Most likely this will involve setup of a GeoServer instance that wipes itself every midnight, with a spatialite datastore to make wiping easy. Ducky will likely put together a docker image that does that, or  at least provide all the commands to build the VM.
+
+We'd also like to have some examples ready in time for the release. 
 
 ### Multiple Mapbooks
 
