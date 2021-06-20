@@ -16,6 +16,7 @@ in rough order covered:
 
 ### Next Meeting
 July 16th, 2021
+
 ***
 
 Observation: Libera.chat seems to be working well 
@@ -25,7 +26,7 @@ Observation: Libera.chat seems to be working well
 
 ### Editing
 
-Code is nearly there, Brent is work on Docs (needs help), and we need to get the demo editing server up. Right now Brent is working on the editing docs, and wants to reference the Example editing demo so people can follow along with the setup. 
+Code is nearly there, Brent is work on Docs (needs help), and we need to get the demo editing server up. Right now Brent is working on the editing docs, and wants to reference the example editing demo so people can follow along with the setup. 
 
 We discussed a possible RFC for additions to the examples (would be primarily be helpful for clarity of what we are after, and tracking / accountability). We settled on starting with an "EPIC" Github issue - a longer ticket that tracks the work and the discussion
 so we have some documentation of our efforts. Will likely include a checklist of items that need to be worked on. 
@@ -38,18 +39,26 @@ We'd also like to have some examples ready in time for the release.
 
 ### Multiple Mapbooks
 
-We had a discussion about the need for a "mapbook=" parameter handling feature. Ducky is working on something along these lines, and thinks the work will be done within the next week. The aim is for at least 3 mapbooks, 
+We had a discussion about the need for a "mapbook=" parameter handling feature. Ducky is working on something along these lines, and thinks the work will be done within the next week. It will probably look something like:
+
+`getMapbook({default: "./mapbook.xml", option1: "...", option2: "..."}) `
+
+then a user can do "mapbook=option1", etc.
+
+The aim is for 3 mapbooks to be ready for the release:
 - mapbook for the demo
 - mapbook for testing
 - mapbook for editing
 
-The testing mapbook will contain a lot of the work captured by Brent in [#547](https://github.com/geomoose/gm3/issues/547). 
+The testing mapbook will contain a lot of the work captured by Brent in [#547 - Summary of current server protocol support](https://github.com/geomoose/gm3/issues/547). 
 
-After the multiple mapbooks work is done, we can follow up on the editing examples.
+Some good info on the editing option is captured in #631 - Discussion: Updating Examples to Add Editing](https://github.com/geomoose/gm3/issues/631). More should probably be captured in whatever the new EPIC issue is...
+
+After the multiple mapbooks work is done, we can follow up on the editing examples, and the release can follow soon after.
 
 ### Other Housekeeping
 
-- We switched over to Libera.chat for this meeting, and everything went smoothly. Jeff shared that in case you care to reserve a nick, or want to send private messages on this platform, you do have to register it. Command as follows:
+- We switched over to Libera.chat for this meeting, and everything seemed to go smoothly. Jeff shared that in case you care to reserve a nick, or want to send private messages on this platform, you do have to register it. Command as follows:
 
 `/msg nickserv register password email`
 
