@@ -52,7 +52,7 @@ The aim is for 3 mapbooks to be ready for the release:
 
 The testing mapbook will contain a lot of the work captured by Brent in [#547 - Summary of current server protocol support](https://github.com/geomoose/gm3/issues/547). 
 
-Some good info on the editing option is captured in #631 - Discussion: Updating Examples to Add Editing](https://github.com/geomoose/gm3/issues/631). More should probably be captured in whatever the new EPIC issue is...
+Some good info on the editing option is captured in [#631 - Discussion: Updating Examples to Add Editing](https://github.com/geomoose/gm3/issues/631). More should probably be captured in whatever the new EPIC issue is...
 
 After the multiple mapbooks work is done, we can follow up on the editing examples, and the release can follow soon after.
 
