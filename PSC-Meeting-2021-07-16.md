@@ -21,11 +21,17 @@ BrentFraser linked to the Epic issue that contains a summary of what still needs
 
 https://github.com/geomoose/gm3/issues/670
 
-Things have been busy the last few weeks, so we are still chipping away at these tasks, but Brents priority is to get https://github.com/geomoose/gm3/pull/671 merged so that he can move on to documentation and also so that others can try editing
+Things have been busy the last few weeks, so we are still chipping away at these tasks, but Brent's priority is to get https://github.com/geomoose/gm3/pull/671 merged so that he can move on to documentation and also so that others can try editing. Ducky says he should be able to review that pull request today so, great.
 
-Ducky says he should be able to review that pull request today so yay!
+Next priority is: 
+[#636 Discussion: Re-organization of Layer tools](https://github.com/geomoose/gm3/issues/636)
+followed by:
+[#645 Add a mapbook hash parameter](https://github.com/geomoose/gm3/issues/645)
 
-Next priority is 
-https://github.com/geomoose/gm3/issues/636
-followed by
-https://github.com/geomoose/gm3/issues/645
+There was a discussion about the edit tools layout, and duck clarified that currently:
+
+- The tools on the map represent the current state
+- The tools in the catalog get you to that state
+
+The mockups in https://github.com/geomoose/gm3/issues/636 show which tools are in which set (standard or edit) and what they all look like. More thinking needs to be done as to if both sets will appear in the catalog as in the example screenshot, or if the edit tools appear in the map when that set are triggered. Doing the latter would possibly be a cleaner look, but would also requires more of a re-write, so would take longer.
+
