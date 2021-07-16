@@ -30,9 +30,9 @@ followed by:
 
 We also checked in on: [#564 Set Initial Extent by Bounding Box](https://github.com/geomoose/gm3/issues/564) But it looks like this functionality is already available, so this is a docs issue, and Brent will circle back with an example to close the ticket.
 
-Details on [#564](https://github.com/geomoose/gm3/issues/564) solution:
+> Details on [#564](https://github.com/geomoose/gm3/issues/564) solution:
 
-There is a `MAP.ZOOM_TO_EXTENT` action in the map reducer. And a matching `mapActions.zoomToExtent` action that even supports projections. This is exposed through the app class (see application.js line 626)
+> There is a `MAP.ZOOM_TO_EXTENT` action in the map reducer. And a matching `mapActions.zoomToExtent` action that even supports projections. This is exposed through the app class (see application.js line 626)
 
 #### Edit Tools Layout
 
