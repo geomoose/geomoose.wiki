@@ -45,4 +45,6 @@ The mockups in [#636](https://github.com/geomoose/gm3/issues/636) show which too
 
 Action Item: Brent will create some further mockups that others can agree to, before Duck starts coding on this
 
+### Next Release
 
+Next PSC meeting is Augst 20th, that seems like a good time to have loose ends tied up, so a release can follow shortly after.
