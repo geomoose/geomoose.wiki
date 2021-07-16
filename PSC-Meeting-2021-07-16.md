@@ -37,3 +37,6 @@ There was a discussion about the edit tools layout see [#636](https://github.com
 
 The mockups in [#636](https://github.com/geomoose/gm3/issues/636) show which tools are in which set (standard or edit) and what they all look like. More thinking needs to be done as to if both sets will appear in the catalog as in the example screenshot, or if the edit tools appear in the map when that set are triggered. Doing the latter would possibly be a cleaner look, but would also requires more of a re-write, so would take longer.
 
+Action Item: Brent will create some further mockups that others can agree to, before Duck starts coding on this
+
+
