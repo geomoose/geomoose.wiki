@@ -23,8 +23,10 @@ https://github.com/geomoose/gm3/issues/670
 
 Things have been busy the last few weeks, so we are still chipping away at these tasks, but Brent's priority is to get [#671 mapbook-editing.xml updated](https://github.com/geomoose/gm3/pull/671) merged so that he can move on to documentation and also so that others can try editing. Ducky says he should be able to review that pull request today. Jim is +1 on [#671](https://github.com/geomoose/gm3/pull/671), so a merge should be imminent.
 
-- Next priority is: [#636 Discussion: Re-organization of Layer tools](https://github.com/geomoose/gm3/issues/636)
-- Followed by: [#645 Add a mapbook hash parameter](https://github.com/geomoose/gm3/issues/645)
+Priorities (in order):
+- [#47 Feature Editing](https://github.com/geomoose/gm3/issues/47)
+- [#636 Discussion: Re-organization of Layer tools](https://github.com/geomoose/gm3/issues/636)
+- [#645 Add a mapbook hash parameter](https://github.com/geomoose/gm3/issues/645)
 
 We also checked in on: [#564 Set Initial Extent by Bounding Box](https://github.com/geomoose/gm3/issues/564) But it looks like this functionality is already available, so this is a docs issue, and Brent will circle back with an example to close the ticket.
 
