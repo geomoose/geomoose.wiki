@@ -21,6 +21,7 @@ This makes the remaining 2021 meeting dates would tentatively be as follows:
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 
+* [PSC-Meeting-2021-07-16](PSC-Meeting-2021-07-16)
 * [PSC-Meeting-2021-06-18](PSC-Meeting-2021-06-18)
 * [PSC-Meeting-2021-05-21](PSC-Meeting-2021-05-21)
 * [PSC-Meeting-2021-02-05](PSC-Meeting-2021-02-05)
