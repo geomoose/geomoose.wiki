@@ -47,4 +47,4 @@ Action Item: Brent will create some further mockups that others can agree to, be
 
 ### Next Release
 
-Next PSC meeting is Augst 20th, that seems like a good time to have loose ends tied up, so a release can follow shortly after.
+Next PSC meeting is Augst 20th, that seems like a good time to have loose ends tied up, so a release can follow shortly after. This timing allows time for testing, and works for jmckenna with regards to packaging.
