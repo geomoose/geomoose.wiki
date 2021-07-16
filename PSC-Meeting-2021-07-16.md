@@ -25,7 +25,7 @@ Things have been busy the last few weeks, so we are still chipping away at these
 
 Priorities (in order):
 - [#47 Feature Editing](https://github.com/geomoose/gm3/issues/47)
-- [#636 Discussion: Re-organization of Layer tools](https://github.com/geomoose/gm3/issues/636)
+- [#636 Discussion: Re-organization of Layer tools](https://github.com/geomoose/gm3/issues/636) **discussed below...
 - [#645 Add a mapbook hash parameter](https://github.com/geomoose/gm3/issues/645)
 
 We also checked in on: [#564 Set Initial Extent by Bounding Box](https://github.com/geomoose/gm3/issues/564) But it looks like this functionality is already available, so this is a docs issue, and Brent will circle back with an example to close the ticket.
