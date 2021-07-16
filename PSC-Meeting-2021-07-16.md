@@ -34,6 +34,10 @@ We also checked in on: [#564 Set Initial Extent by Bounding Box](https://github.
 
 > There is a `MAP.ZOOM_TO_EXTENT` action in the map reducer. And a matching `mapActions.zoomToExtent` action that even supports projections. This is exposed through the app class (see application.js line 626)
 
+_**Action Item:** Duck will review and merge [#671](https://github.com/geomoose/gm3/pull/671) asap _
+_**Action Item:** Duck will finalize [#47](https://github.com/geomoose/gm3/issues/47) and [#645](https://github.com/geomoose/gm3/issues/645) _
+_**Action Item:** Brent will move on to finalizing Docs, pending resolution of [#636](https://github.com/geomoose/gm3/issues/636) as discussed below _
+
 #### Edit Tools Layout
 
 There was a discussion about the edit tools layout see [#636](https://github.com/geomoose/gm3/issues/636), and duck clarified that currently:
