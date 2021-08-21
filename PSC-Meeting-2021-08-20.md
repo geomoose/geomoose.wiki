@@ -38,8 +38,8 @@ The original EPIC issue is here for reference:
 
 Jim requests that people who have open issues that have been resolved, please confirm the fixes work and then close the issues. Heearing this, Brent closes:
 
-- [Issue 631](Issue 645](https://github.com/geomoose/gm3/issues/631)
-- [Issue 636](Issue 645](https://github.com/geomoose/gm3/issues/636)
+- [Issue 631](https://github.com/geomoose/gm3/issues/631)
+- [Issue 636](https://github.com/geomoose/gm3/issues/636)
 
 ### Editing Servers
 
