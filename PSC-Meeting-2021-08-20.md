@@ -19,8 +19,8 @@ September 17th, 2021
 
 Jim noted 2 remaining PRs that need finishing up:
 
-- [677 - Editing Tools](https://github.com/geomoose/gm3/pull/677), looks nice, but doesn't quite seem to be finished.
-- [678 - pxToLayout units](https://github.com/geomoose/gm3/pull/678) printing scales correctly for non-inch units not producing the correct results yet
+- [PR 677 - Editing Tools](https://github.com/geomoose/gm3/pull/677), looks nice, but doesn't quite seem to be finished.
+- [PR 678 - pxToLayout units](https://github.com/geomoose/gm3/pull/678) printing scales correctly for non-inch units not producing the correct results yet
 
 On the other hand:
 - [Issue 47](https://github.com/geomoose/gm3/issues/47) has been merged as [PR 675](https://github.com/geomoose/gm3/pull/675), setting a new record for the distance between issue # and PR #
@@ -47,6 +47,8 @@ The editing mapbook references local host for the server that hosts the editable
 ### Documentation
 
 Brent will add a PR for the editing doc he's got.  
+
+Brent also mentions that we need a doc on how to contribute to [the GeoMoose docs](https://github.com/geomoose/gm3/tree/main/docs). Something similar to the clarity of the [Mapserver doc for docs](https://mapserver.org/development/documentation.html) would be great.
 
 ### OSGeo AGM submission
 
