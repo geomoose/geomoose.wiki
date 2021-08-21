@@ -35,8 +35,8 @@ Jim requests that people who have open issues that have been resolved, please co
 
 ### Editing Servers
 
-- GeoServer: The plan is to have a Geoserver instance that the main editing demo will work against, 
-- TinyOWS: for people interested in TinyOWS implementation, jmckenna have a TinyOWS MapServer demo on [ms4w.dev](https://ms4w.dev/)
+- GeoServer: The plan is to have a Geoserver instance that the main editing demo will work against. Jim can set this up.
+- TinyOWS: for people interested in TinyOWS implementation, Jeff will have a TinyOWS MapServer demo on [ms4w.dev](https://ms4w.dev/)
 
 ### More on the Mapbook URL parameter
 
@@ -72,4 +72,4 @@ Jim notes that for 2020-2021, the GeoMoose project released 3.7.0, and mad a maj
 
 Eli notes that thanks to several community contributions, another big accomplishment for 2020-2021 is that GeoMoose now supports many more languages.
 
-Blammo is prepared to gather all the materials and update slides, but we need write a blurb that can be read highlighting all the awesomeness we want to communicate, and it would be good if a spokesperson / narrator for the video can step forward. Send send any ideas for video content, or even video snippets to Bob
+Blammo is prepared to gather all the materials and update slides, but we need to write a blurb that can be read highlighting all the awesomeness we want to communicate, and it would be good if a spokesperson / narrator for the video can step forward. Send send any ideas for video content, or even video snippets to Bob.
