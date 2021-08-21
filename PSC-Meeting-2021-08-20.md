@@ -55,14 +55,18 @@ Brent will add a PR for the editing doc he's got.
 
 Brent also mentions that we need a doc on how to contribute to [the GeoMoose docs](https://github.com/geomoose/gm3/tree/main/docs). Something similar to the clarity of the [Mapserver doc for docs](https://mapserver.org/development/documentation.html) would be great.
 
-### OSGeo AGM submission
+### OSGeo AGM Video and Slides submission
 
 Apparently OSGeo projects are supposed to submit a 1 minute video by August 30th for the AGM in October. Projects were sent a submission URL, so we will have to find ours if we want to meet the deadline. 
 
-The timeline for this is:
+The detail and timeline for Video is as follows:
+- Needs to cover 2020-2021 at minimum (period since last AGM), can include som 2019 if necessary
 - submit by Aug 30, then 
 - video goes live on September 10th, in time for FOSS4G attendees to see it ahead of the meeting at the conference
 - AGM is late October, and slides will also be presented there
 
 GeoMoose is Slide #50 in this slideshow that needs to be updated: [https://docs.google.com/presentation/d/1brbBb7-sKRI6U4dZ7LKnBT_-NnWzyS2TaZqVXzy8RDo/edit#slide=id.g1](https://docs.google.com/presentation/d/1brbBb7-sKRI6U4dZ7LKnBT_-NnWzyS2TaZqVXzy8RDo/edit#slide=id.g1)
 
+Blammo is prepared to gather all the materials and update slides, but we need write a blurb that can be read highlighting all the awesomeness we want to communicate, and it would be good if a spokesperson / narrator for the video can step forward. 
+
+Jim notes that for 2020-2021, the GeoMoose project released 3.7.0, and mad a major push on the whole editing thing. However editing isn't in an official release yet. It would be nice to cut a 3.8.0 before the video/slides need to be submitted. Maybe even knowing a 3.8.1 will be needed.
