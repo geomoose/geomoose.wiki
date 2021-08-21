@@ -9,6 +9,8 @@ BrentFraser, jmckenna, klassenjs, EliL, blammo, tchaddad
 ### Agenda 
 
 - Next Release: remaining issues
+  * Issues and PRs
+  * editing servers
 - OSGeo AGM submission
 
 ### Next Meeting
