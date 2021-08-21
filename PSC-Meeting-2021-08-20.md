@@ -11,7 +11,7 @@ BrentFraser, jmckenna, klassenjs, EliL, blammo, tchaddad
 - Next Release: remaining issues
   * [Issues and PRs](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20#next-release)
   * [Editing servers](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20#editing-servers)
-  * [?Mapbook= parameter](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20#multiple-mapbooks)
+  * [Multiple Mapbooks](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20#multiple-mapbooks)
 - OSGeo AGM Video and Slides submission
   * [2020-2021 accomplishments](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20#2020-2021-accomplishments)
   * [video champion](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20#video-champion)
