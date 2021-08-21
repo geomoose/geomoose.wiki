@@ -67,8 +67,8 @@ Apparently OSGeo projects are supposed to submit a 1 minute video by August 30th
 
 The detail and timeline for Video is as follows:
 - Needs to cover 2020-2021 at minimum (period since last AGM), can include som 2019 if necessary
-- submit by Aug 30, then 
-- video goes live on September 10th, in time for FOSS4G attendees to see it ahead of the meeting at the conference
+- Submit by Aug 30, (Bob has the submission URL?) then 
+- Video goes live on September 10th, in time for FOSS4G attendees to see it ahead of the meeting at the conference
 - AGM is late October, and slides will also be presented there
 
 ### 2020-2021 Accomplishments
