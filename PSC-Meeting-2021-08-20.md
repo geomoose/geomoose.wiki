@@ -47,11 +47,12 @@ The editing mapbook references local host for the server that hosts the editable
 
 ### Editing Servers
 
-The plan is to have a Geoserver instance that the main editing demo will work against, and for people interested in TinyOWS implementation, Jeff will 
+- GeoServer: The plan is to have a Geoserver instance that the main editing demo will work against, 
+- TinyOWS: for people interested in TinyOWS implementation, jmckenna have a TinyOWS MapServer demo on [ms4w.dev](https://ms4w.dev/)
 
 ### Documentation
 
-Brent will add a PR for the editing doc he's got.  
+Brent will add a PR for the editing documentation he has put together.  
 
 Brent also mentions that we need a doc on how to contribute to [the GeoMoose docs](https://github.com/geomoose/gm3/tree/main/docs). Something similar to the clarity of the [Mapserver doc for docs](https://mapserver.org/development/documentation.html) would be great.
 
@@ -71,4 +72,4 @@ Jim notes that for 2020-2021, the GeoMoose project released 3.7.0, and mad a maj
 
 Eli notes that thanks to several community contributions, another big accomplishment for 2020-2021 is that GeoMoose now supports many more languages.
 
-Blammo is prepared to gather all the materials and update slides, but we need write a blurb that can be read highlighting all the awesomeness we want to communicate, and it would be good if a spokesperson / narrator for the video can step forward. Send send any ideas for Video content, or even video snippets.
+Blammo is prepared to gather all the materials and update slides, but we need write a blurb that can be read highlighting all the awesomeness we want to communicate, and it would be good if a spokesperson / narrator for the video can step forward. Send send any ideas for video content, or even video snippets to Bob
