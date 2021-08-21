@@ -36,7 +36,7 @@ On the other hand:
 The original EPIC issue is here for reference:
 [https://github.com/geomoose/gm3/issues/670](https://github.com/geomoose/gm3/issues/670)
 
-Jim requests that people who have open issues that have been resolved, please confirm the fixes work and then close the issues. Heearing this, Brent closes:
+Jim requests that people who have open issues that have been resolved, please confirm the fixes work and then close the issues. So the following additional issues are now closed:
 
 - [Issue 631](https://github.com/geomoose/gm3/issues/631)
 - [Issue 636](https://github.com/geomoose/gm3/issues/636)
