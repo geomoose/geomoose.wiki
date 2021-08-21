@@ -33,6 +33,11 @@ The original EPIC issue is here for reference:
 
 Jim requests that people who have open issues that have been resolved, please confirm the fixes work and then close the issues.
 
+### Editing Servers
+
+- GeoServer: The plan is to have a Geoserver instance that the main editing demo will work against, 
+- TinyOWS: for people interested in TinyOWS implementation, jmckenna have a TinyOWS MapServer demo on [ms4w.dev](https://ms4w.dev/)
+
 ### More on the Mapbook URL parameter
 
 Brent asked for confirmation on how this solution is supposed to work. Jim gave examples of ?mapbook=default , ?mapbook=test and ?mapbook=editing, as in [https://demo.geomoose.org/3.x/desktop/?mapbook=test](https://demo.geomoose.org/3.x/desktop/?mapbook=test)
@@ -44,11 +49,6 @@ These 3 mapbooks (default, test, editing) are the ones currently in the repo.
 - the [test mapbook](https://demo.geomoose.org/3.x/desktop/?mapbook=test) is intended to hold all the examples of different service types
 
 The editing mapbook references local host for the server that hosts the editable layers (e.g. a geoserver on localhost), currently the live GM version does not have a geoserver set up, but users can test it locally if they have a server to test against
-
-### Editing Servers
-
-- GeoServer: The plan is to have a Geoserver instance that the main editing demo will work against, 
-- TinyOWS: for people interested in TinyOWS implementation, jmckenna have a TinyOWS MapServer demo on [ms4w.dev](https://ms4w.dev/)
 
 ### Documentation
 
