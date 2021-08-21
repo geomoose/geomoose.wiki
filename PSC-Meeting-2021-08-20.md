@@ -9,16 +9,18 @@ BrentFraser, jmckenna, klassenjs, EliL, blammo, tchaddad
 ### Agenda 
 
 - Next Release: remaining issues
-  * Issues and PRs
-  * Editing servers
-  * ?Mapbook= parameter
+  * [Issues and PRs](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20#next-release)
+  * [Editing servers](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20#editing-servers)
+  * [?Mapbook= parameter](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20#multiple-mapbooks)
 - OSGeo AGM Video and Slides submission
+  * 2020-2021 accomplishments
+  * video champion
 
 ### Next Meeting
 September 17th, 2021
 
 ***
-### Next Release: remaining issues
+### Next Release
 
 Jim noted 2 remaining PRs that need finishing up:
 
@@ -41,7 +43,7 @@ Jim requests that people who have open issues that have been resolved, please co
 - GeoServer: The plan is to have a Geoserver instance that the main editing demo will work against. Jim can set this up.
 - TinyOWS: for people interested in TinyOWS implementation, Jeff will have a TinyOWS MapServer demo on [ms4w.dev](https://ms4w.dev/)
 
-### More on the Mapbook URL parameter
+### Multiple Mapbooks
 
 Brent asked for confirmation on how this solution is supposed to work. Jim gave examples of ?mapbook=default , ?mapbook=test and ?mapbook=editing, as in [https://demo.geomoose.org/3.x/desktop/?mapbook=test](https://demo.geomoose.org/3.x/desktop/?mapbook=test)
 
