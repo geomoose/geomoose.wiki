@@ -30,13 +30,16 @@ Jim noted 2 remaining PRs that need finishing up:
 
 On the other hand:
 - [Issue 47](https://github.com/geomoose/gm3/issues/47) has been merged as [PR 675](https://github.com/geomoose/gm3/pull/675), setting a new record for the distance between issue # and PR #
-- [Issue 670](https://github.com/geomoose/gm3/issues/670) is mostly done, pending the re-org of layer controls PR, Brent has updated the Issue
 - [Issue 645](https://github.com/geomoose/gm3/issues/645) regarding ?mapbook= parameter is done. Allowed values are stored in app.js so no passing of arbitrary URLs
+- [Issue 670](https://github.com/geomoose/gm3/issues/670) is mostly done, pending the re-org of layer controls PR, Brent has updated the Issue
 
 The original EPIC issue is here for reference:
 [https://github.com/geomoose/gm3/issues/670](https://github.com/geomoose/gm3/issues/670)
 
-Jim requests that people who have open issues that have been resolved, please confirm the fixes work and then close the issues.
+Jim requests that people who have open issues that have been resolved, please confirm the fixes work and then close the issues. Heearing this, Brent closes:
+
+- [Issue 631](Issue 645](https://github.com/geomoose/gm3/issues/631)
+- [Issue 636](Issue 645](https://github.com/geomoose/gm3/issues/636)
 
 ### Editing Servers
 
