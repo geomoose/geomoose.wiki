@@ -82,6 +82,6 @@ Eli notes that thanks to several community contributions, another big accomplish
 
 ### Video champion
 
-GeoMoose is Slide #50 in this slideshow that needs to be updated: [https://docs.google.com/presentation/d/1brbBb7-sKRI6U4dZ7LKnBT_-NnWzyS2TaZqVXzy8RDo/edit#slide=id.g1](https://docs.google.com/presentation/d/1brbBb7-sKRI6U4dZ7LKnBT_-NnWzyS2TaZqVXzy8RDo/edit#slide=id.g1)
+GeoMoose is Slide #50 in [this slideshow](https://docs.google.com/presentation/d/1brbBb7-sKRI6U4dZ7LKnBT_-NnWzyS2TaZqVXzy8RDo/edit#slide=id.g1) which needs to be updated for the AGM. 
 
-Blammo is prepared to gather all the materials and update slides, but we need to write a blurb that can be read highlighting all the awesomeness we want to communicate, and it would be good if a spokesperson / narrator for the video can step forward. Send send any ideas for video content, or even video snippets to Bob.
+Blammo is prepared to gather all the materials and update slides, but we also need to write a blurb that can be narrated, highlighting all the awesomeness we want to communicate, and it would be good if a spokesperson / narrator for the video can step forward. Send send any ideas for video content, or even video snippets to Bob.
