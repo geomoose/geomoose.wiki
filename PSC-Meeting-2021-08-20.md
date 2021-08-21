@@ -10,8 +10,9 @@ BrentFraser, jmckenna, klassenjs, EliL, blammo, tchaddad
 
 - Next Release: remaining issues
   * Issues and PRs
-  * editing servers
-- OSGeo AGM submission
+  * Editing servers
+  * ?Mapbook= parameter
+- OSGeo AGM Video and Slides submission
 
 ### Next Meeting
 September 17th, 2021
