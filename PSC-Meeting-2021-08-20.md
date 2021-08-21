@@ -67,6 +67,8 @@ The detail and timeline for Video is as follows:
 
 GeoMoose is Slide #50 in this slideshow that needs to be updated: [https://docs.google.com/presentation/d/1brbBb7-sKRI6U4dZ7LKnBT_-NnWzyS2TaZqVXzy8RDo/edit#slide=id.g1](https://docs.google.com/presentation/d/1brbBb7-sKRI6U4dZ7LKnBT_-NnWzyS2TaZqVXzy8RDo/edit#slide=id.g1)
 
-Blammo is prepared to gather all the materials and update slides, but we need write a blurb that can be read highlighting all the awesomeness we want to communicate, and it would be good if a spokesperson / narrator for the video can step forward. 
+Jim notes that for 2020-2021, the GeoMoose project released 3.7.0, and mad a major push on the whole editing thing. However editing isn't in an official release yet. **It would be nice to cut a 3.8.0 before the video/slides need to be submitted**. _Maybe even knowing a 3.8.1 will be needed_. Brent is ok with merging the on-map editing controls as is, and we can always move the two comments to a new issue, so this seems like a realistic possibility.
 
-Jim notes that for 2020-2021, the GeoMoose project released 3.7.0, and mad a major push on the whole editing thing. However editing isn't in an official release yet. It would be nice to cut a 3.8.0 before the video/slides need to be submitted. Maybe even knowing a 3.8.1 will be needed.
+Eli notes that thanks to several community contributions, another big accomplishment for 2020-2021 is that GeoMoose now supports many more languages.
+
+Blammo is prepared to gather all the materials and update slides, but we need write a blurb that can be read highlighting all the awesomeness we want to communicate, and it would be good if a spokesperson / narrator for the video can step forward. Send send any ideas for Video content, or even video snippets.
