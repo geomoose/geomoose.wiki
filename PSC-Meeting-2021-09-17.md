@@ -17,9 +17,6 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the en
   * For reference a previous budget: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2020-01-20
 - Docs improvement, updates due to release
   * Maybe add to https://docs.geomoose.org/3.x/howto/add-vector-editing.html#using-vector-editing
-- Issue list
-  * https://github.com/geomoose/gm3/issues?utf8=%E2%9C%93&q=sort%3Aupdated-desc+
-  * Could use some reduction
 - Present 3.8+ somewhere
   * TCMUG
   * Too late for FOSS4G?
@@ -32,6 +29,9 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the en
 - Release process
   * We sort of discussed this
   * https://github.com/geomoose/gm3-admin/blob/main/howto-new-release.md
+- Issue list
+  * https://github.com/geomoose/gm3/issues?utf8=%E2%9C%93&q=sort%3Aupdated-desc+
+  * Could use some reduction
 
 ### Next Meeting
  [October 15th, 2021](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-10-15)
