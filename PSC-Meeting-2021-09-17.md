@@ -1,4 +1,4 @@
-## GeoMoose PSC, Spetember 17th, 2021
+## GeoMoose PSC, September 17th, 2021
 
 ### Location
 https://web.libera.chat/?channels=#geomoose
