@@ -15,7 +15,7 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the en
   * Translation
   * Code Sprint
   * For reference a previous budget: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2020-01-20
-- Docs improvement updates due to release
+- Docs improvement, updates due to release
 - Issue list
 - Present 3.8+ somewhere
   * TCMUG
