@@ -16,6 +16,7 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the en
   * Code Sprint
   * For reference a previous budget: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2020-01-20
 - Docs improvement, updates due to release
+  * Maybe add to https://docs.geomoose.org/3.x/howto/add-vector-editing.html#using-vector-editing
 - Issue list
 - Present 3.8+ somewhere
   * TCMUG
