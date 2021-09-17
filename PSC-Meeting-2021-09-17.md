@@ -21,6 +21,9 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle
   * Too late for FOSS4G?
   * jmckenna recently presented at GIS-IDEAS conference!  (hosted in Thailand) and FOSS4G-Asia (hosted in Nepal) soon
   * PDXOSGeo
+- Nabble
+  * Is sadly no longer
+  * Need something to (easily) search email archives
 
 
 ### Next Meeting
