@@ -34,4 +34,4 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the en
   * https://github.com/geomoose/gm3-admin/blob/main/howto-new-release.md
 
 ### Next Meeting
-October 15th, 2021
+ [October 15th, 2021](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-09-17)
