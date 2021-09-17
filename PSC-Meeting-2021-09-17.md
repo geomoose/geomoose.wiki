@@ -12,8 +12,9 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle
   * Hosting/sysadmin/admin/paperwork/maintenance/etc
   * Community building
   * Docs?
-  *Translation
-  *Code Sprint
+  * Translation
+  * Code Sprint
+  * For reference a previous budget: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2020-01-20
 - Docs improvement updates due to release
 - Issue list
 - Present 3.8+ somewhere
@@ -23,7 +24,7 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle
   * PDXOSGeo
 - Nabble
   * Is sadly no longer
-  * Need something to (easily) search email archives
+  * Need something to (easily) search email archives https://lists.osgeo.org/pipermail/geomoose-users/
 
 
 ### Next Meeting
