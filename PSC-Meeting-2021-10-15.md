@@ -4,7 +4,7 @@
 https://web.libera.chat/?channels=#geomoose
 
 ### Previous Meeting
-  * https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-09-17
+  * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-09-17
 
 ### Attending
 
