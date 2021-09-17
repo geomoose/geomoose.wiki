@@ -18,6 +18,8 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the en
 - Docs improvement, updates due to release
   * Maybe add to https://docs.geomoose.org/3.x/howto/add-vector-editing.html#using-vector-editing
 - Issue list
+  * https://github.com/geomoose/gm3/issues?utf8=%E2%9C%93&q=sort%3Aupdated-desc+
+  * Could use some reduction
 - Present 3.8+ somewhere
   * TCMUG
   * Too late for FOSS4G?
