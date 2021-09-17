@@ -4,7 +4,7 @@
 https://web.libera.chat/?channels=#geomoose
 
 ### Attending
-BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle
+BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the end of the meeting)
 
 ### Agenda 
 
