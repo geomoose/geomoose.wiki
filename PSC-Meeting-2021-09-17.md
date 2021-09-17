@@ -9,6 +9,18 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle
 ### Agenda 
 
 - Budget (soon)
+ * Hosting/sysadmin/admin/paperwork/maintenance/etc
+ * Community building
+ * Docs?
+ *Translation
+ *Code Sprint
+- Docs improvement updates due to release
+- Issue list
+- Present 3.8+ somewhere
+ * TCMUG
+ * Too late for FOSS4G?
+ * jmckenna recently presented at GIS-IDEAS conference!  (hosted in Thailand) and FOSS4G-Asia (hosted in Nepal) soon
+
 
 ### Next Meeting
 October 15th, 2021
