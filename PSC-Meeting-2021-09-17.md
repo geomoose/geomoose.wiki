@@ -29,7 +29,9 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the en
   * Is sadly no longer
   * Need something to (easily) search email archives https://lists.osgeo.org/pipermail/geomoose-users/
   * How about https://www.google.com/search?client=firefox-b-1-e&q=site%3Ahttps%3A%2F%2Flists.osgeo.org%2Fpipermail%2Fgeomoose-users%2F++FOSS4G
-
+- Release process
+  * We sort of discussed this
+  * https://github.com/geomoose/gm3-admin/blob/main/howto-new-release.md
 
 ### Next Meeting
 October 15th, 2021
