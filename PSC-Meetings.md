@@ -15,7 +15,7 @@ This makes the remaining 2021 meeting dates would tentatively be as follows:
 |July 16th|More prep for 3.8 release...|
 |August 20th|3.8 release in close proximity to this meeting, plus prepare for MapServer 8.0 ?|
 |September 17th|Post-release recap, and plans for fall|
-|October 15th|???|
+|October 15th|2022 budget planning, additional release outreach planning|
 |November 19th|OSGeo typically would need 2022 budget submitted by early December|
 |December 17th|???|
 
