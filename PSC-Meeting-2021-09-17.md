@@ -25,6 +25,7 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle
 - Nabble
   * Is sadly no longer
   * Need something to (easily) search email archives https://lists.osgeo.org/pipermail/geomoose-users/
+  * How about https://www.google.com/search?client=firefox-b-1-e&q=site%3Ahttps%3A%2F%2Flists.osgeo.org%2Fpipermail%2Fgeomoose-users%2F++FOSS4G
 
 
 ### Next Meeting
