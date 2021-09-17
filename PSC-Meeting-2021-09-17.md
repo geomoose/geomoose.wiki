@@ -3,6 +3,9 @@
 ### Location
 https://web.libera.chat/?channels=#geomoose
 
+### Previous Meeting
+  * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-08-20
+
 ### Attending
 BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the end of the meeting)
 
