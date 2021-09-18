@@ -42,9 +42,9 @@ https://docs.geomoose.org/3.x/howto/add-vector-editing.html#using-vector-editing
 ### Outreach
 GM 3.8.0 is out and we should tell people about it! jmckenna recently presented at GIS-IDEAS conference (hosted in Thailand) and will be presenting at FOSS4G-Asia (hosted in Nepal) soon. It may however be too late to present at Foss4g. 
 
-We could target presentations at meetups:
-  * TCMUG
-  * PDXOSGeo
+We could target presentations at these meetups:
+  * TCMUG - 2nd wednesday?
+  * PDXOSGeo - 3rd wednesday?
 
 We should discuss further on the list.
 
