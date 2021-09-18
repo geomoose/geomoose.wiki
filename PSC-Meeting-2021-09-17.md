@@ -13,7 +13,6 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, blammo (the en
 
 - Budget (soon)
 - Docs improvement, updates due to release
-  * Maybe add to https://docs.geomoose.org/3.x/howto/add-vector-editing.html#using-vector-editing
 - Present 3.8+ somewhere
   * TCMUG
   * Too late for FOSS4G?
@@ -44,3 +43,9 @@ Things to possibly include:
   * Translation
   * Code Sprint
 
+### Doc Improvements
+GM 3.8.0 is out now, and people are going to want to know all about the editing capabilities. BF has a great start on the docs for editing, but there is still work to do:
+- additional sections to complete
+- screenshots and gifs needed
+Primary page we are adding to is here:
+https://docs.geomoose.org/3.x/howto/add-vector-editing.html#using-vector-editing
