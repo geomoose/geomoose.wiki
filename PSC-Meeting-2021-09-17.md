@@ -54,9 +54,10 @@ Nabble is sadly no longer, so we need something to (easily) search email archive
 Examples of the best option at the moment (not really satisfactory):
   * https://www.google.com/search?client=firefox-b-1-e&q=site%3Ahttps%3A%2F%2Flists.osgeo.org%2Fpipermail%2Fgeomoose-users%2F++FOSS4G
 
+Suggestions for how to approach this problem welcome...
+
 ### Release Process
   * We sort of discussed  https://github.com/geomoose/gm3-admin/blob/main/howto-new-release.md
 
 ### Issue list
 The GM3 issue list could use some reduction. All issue owners should review and close any issues that are no longer relevant: https://github.com/geomoose/gm3/issues?utf8=%E2%9C%93&q=sort%3Aupdated-desc+
-  * Could use some reduction
