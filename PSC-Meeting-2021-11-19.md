@@ -8,8 +8,9 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Agenda 
 
-- Item 1
-  * Sub item 1
+- Issue Squashing
+  * Please review your issues and update them
+
 - Item 2
   * Sub item 1
 
