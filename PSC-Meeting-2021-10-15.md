@@ -14,6 +14,7 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle,
 - Budget
   * Motion 1: request $2,500 from OSGeo for budget
   * Roughly $1,500 project expenses, $500 doc writing, and $500 group work session/code sprint/conference
+  * Passed (EliL, theduckylittle, klassenjs, tchaddad, jmckenna)
 - List moderation help
   * Some messages go into a moderation queue
 - Meeting engagement level and duration
