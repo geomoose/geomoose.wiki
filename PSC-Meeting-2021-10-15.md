@@ -17,6 +17,8 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle,
   * Passed (+1 by EliL, theduckylittle, klassenjs, tchaddad, BrentFraser, and jmckenna expressing support)
 - List moderation help
   * Some messages go into a moderation queue
+  * theduckylittle clears these about once a month
+  * tchaddad will get access and check it out as well
 - Meeting engagement level and duration
   * Sometimes meeting engagement level seems low and there is too much time looking at blank IRC screen which can lead to multitasking (which can lead to less engagement and more blank screen staring)
   * This makes the meetings slow
