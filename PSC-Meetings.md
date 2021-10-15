@@ -5,7 +5,7 @@
 
 ### PSC Meeting Frequency & Pattern
 
-Duck expressed interest in more frequent PSC meetings, of shorter duration, so following this logic, we'll try to establish a new pattern of monthly meetings on 3rd Fridays @ 8am Pacific 10am Central, 12pm Atlantic
+Duck expressed interest in more frequent PSC meetings, of shorter duration, so following this logic, we'll try to establish a new pattern of monthly meetings on 3rd Fridays @ 8:30am Pacific 10:30am Central, 12:30pm Atlantic
 
 This makes the remaining 2021 meeting dates would tentatively be as follows:
 
@@ -21,6 +21,7 @@ This makes the remaining 2021 meeting dates would tentatively be as follows:
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 
+* [PSC-Meeting-2021-11-19](PSC-Meeting-2021-11-19)
 * [PSC-Meeting-2021-10-15](PSC-Meeting-2021-10-15)
 * [PSC-Meeting-2021-09-17](PSC-Meeting-2021-09-17)
 * [PSC-Meeting-2021-08-20](PSC-Meeting-2021-08-20)
