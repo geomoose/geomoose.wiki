@@ -23,6 +23,7 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle,
   * Sometimes meeting engagement level seems low and there is too much time looking at blank IRC screen which can lead to multitasking (which can lead to less engagement and more blank screen staring)
   * This makes the meetings slow
   * What do people think of single tasking and high engagement for a shorter duration?
+  * Some discussion and it was decided to try moving the meetings half an hour later (8:30am Pacific 10:30am Central)
 
 ### Next Meeting
  [November 19th, 2021](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-11-19)
