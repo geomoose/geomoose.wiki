@@ -7,14 +7,14 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-09-17
 
 ### Attending
-
+BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle, 
 
 ### Agenda 
 
 - Budget
   * Motion 1: request $2,500 from OSGeo for budget
   * Roughly $1,500 project expenses, $500 doc writing, and $500 group work session/code sprint/conference
-- Item 2
+- List moderation help
   * Sub item 1
 
 ### Next Meeting
