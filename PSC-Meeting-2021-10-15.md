@@ -11,8 +11,9 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Agenda 
 
-- Item 1
-  * Sub item 1
+- Budget
+  * Motion 1: request $2,500 from OSGeo for budget
+  * Roughly $1,500 project expenses, $500 doc writing, and $500 group work session/code sprint/conference
 - Item 2
   * Sub item 1
 
