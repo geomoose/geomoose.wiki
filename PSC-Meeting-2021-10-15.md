@@ -16,6 +16,10 @@ BrentFraser, jmckenna, klassenjs, EliL, tchaddad, theduckylittle,
   * Roughly $1,500 project expenses, $500 doc writing, and $500 group work session/code sprint/conference
 - List moderation help
   * Some messages go into a moderation queue
+- Meeting engagement level and duration
+  * Sometimes meeting engagement level seems low and there is too much time looking at blank IRC screen which can lead to multitasking (which can lead to less engagement and more blank screen staring)
+  * This makes the meetings slow
+  * What do people think of single tasking and high engagement for a shorter duration?
 
 ### Next Meeting
  [November 19th, 2021](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-11-19)
