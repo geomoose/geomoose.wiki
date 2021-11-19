@@ -8,6 +8,7 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Agenda 
 
+- Updates on dependency upgrades (Node 16, Babel 7, Jest 27)
 - Issue Squashing
   * Please review your issues and update them
 
