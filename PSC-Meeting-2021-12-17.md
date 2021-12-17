@@ -10,6 +10,7 @@ Dan excused, Brent excused
 
 - Issue management/clean up is very helpful.  Please help on this 
   * Makes current things more apparent
+  * Maybe note your top three issues
 
 - New release (3.8.1)
   * Maybe in January
