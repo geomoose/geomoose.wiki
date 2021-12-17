@@ -8,12 +8,15 @@ Dan excused, Brent excused
 
 ### Agenda 
 
-- Item 1
-  * note 1
+- Issue management/clean up is very helpful.  Please help on this 
+  * Makes current things more apparent
 
-- Item 2
-  * note 1
+- New release (3.8.1)
+  * Maybe in January
+  * Dependencies upgrades?
 
+- Item 3
+  * note 1
 
 ### Next Meeting
  
