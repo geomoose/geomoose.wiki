@@ -17,7 +17,7 @@ Dan excused, Brent excused, tchaddad, klassenjs, jmckenna, EliL,
      4. https://github.com/geomoose/gm3/issues/695, 
      5. auto-go would be awesome (but maybe is unlikely?), 
      6. Making the buffer all more efficient (if you buffer 500 taxlots, it then essentially does 500 selections at once rather than doing a union of those 500 geometries and a single selection). 
-     7. Some more advanced search options that can easily be integrated into the current search tools (i.e the default for the advanced search is OR which the user can't change, there's the ability to modify the javascript to AND, which by itself isn't very useful, but having an AND/OR drop-down that the user could select, with the admin being able to set the default, would be useful) - the key for this is for it to be able to be easily integrated with our current search tools, we don't want a separate advanced tool.
+     7. Some more advanced search options that can easily be integrated into the current search tools (i.e the default for the advanced search is OR which the user can't change, there's the ability to modify the javascript to AND, which by itself isn't very useful, but having an AND/OR drop-down that the user could select, with the admin being able to set the default, would be useful) - the key for this is for it to be able to be easily integrated with our current search tools, we don't want a separate advanced tool.  Jim points out that mostly, the select features tool has filled that though with the sorts and filters and editing the results table and then being able to use the remaining results as the source for another select.
 
 - OSGeo budget 
   * Seems this should have come up by now
