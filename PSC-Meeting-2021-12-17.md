@@ -10,7 +10,7 @@ Dan excused, Brent excused, tchaddad, klassenjs, jmckenna, EliL,
 
 - Issue management/clean up is very helpful.  Please help on this 
   * Makes current things more apparent
-  * Maybe note your top three issues
+  * Maybe note your top three issues: https://github.com/geomoose/gm3/issues/696, https://github.com/geomoose/gm3/issues/678
 
 - New release (3.8.1)
   * Maybe in January
