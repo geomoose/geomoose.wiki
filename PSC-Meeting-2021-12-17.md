@@ -41,4 +41,6 @@ Dan excused, Brent excused, tchaddad, klassenjs, jmckenna, EliL,
   * note 1
 
 ### Next Meeting
+  * continue on the same schedule?  (we didn't discuss)
+  * https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-01-21
  
