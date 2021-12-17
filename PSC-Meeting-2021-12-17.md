@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2021-11-19
 
 ### Attending
-Dan excused, Brent excused
+Dan excused, Brent excused, tchaddad, klassenjs, jmckenna, EliL, 
 
 ### Agenda 
 
