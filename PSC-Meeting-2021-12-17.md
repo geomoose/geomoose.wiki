@@ -10,7 +10,7 @@ Dan excused, Brent excused, tchaddad, klassenjs, jmckenna, EliL,
 
 - Issue management/clean up is very helpful.  Please help on this 
   * Makes current things more apparent
-  * Maybe note your top three issues: https://github.com/geomoose/gm3/issues/696, https://github.com/geomoose/gm3/issues/678
+  * Maybe note your top three issues: https://github.com/geomoose/gm3/issues/696, https://github.com/geomoose/gm3/issues/678, https://github.com/geomoose/gm3/issues/689, https://github.com/geomoose/gm3/issues/695, auto-go would be awesome (but maybe is unlikely?), Making the buffer all more efficient (if you buffer 500 taxlots, it then essentially does 500 selections at once rather than doing a union of those 500 geometries and a single selection). Some more advanced search options that can easily be integrated into the current search tools (i.e the default for the advanced search is OR which the user can't change, there's the ability to modify the javascript to AND, which by itself isn't very useful, but having an AND/OR drop-down that the user could select, with the admin being able to set the default, would be useful) - the key for this is for it to be able to be easily integrated with our current search tools, we don't want a separate advanced tool.
 
 - New release (3.8.1)
   * Maybe in January
