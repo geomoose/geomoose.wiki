@@ -5,16 +5,27 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Attending
 
+This meeting was performed asynchronously due to scheduling conflicts. The following have checked-in:
+ * Duck
 
 ### Agenda 
 
-- Item 1
-  * note 1
-- Item 2
-  * note 1
+- Top Three Issues Responses. Brent made a nice list of priority issues. Duck has also been picking at the recent tickets list.
+  * [Zoom to Layer Extent](https://github.com/geomoose/gm3/issues/303)
+    Anyone wish to volunteer to draft an RFC for this? We have a lot of layer types, Duck could develop this much faster if we had a chart that had the layer-type, and if that service provides a "get extent." Or are we okay with the user specifying it in the mapbook? 
+  * [Linking two dropdowns in the Search](https://github.com/geomoose/gm3/issues/538)
+    This will require revisiting some major assumptions to how the service-form generator works. Not impossible but this is likely a 8-12 hour project. Duck thinks it can be done without any breaking changes.
+  * [Bring back popups](https://github.com/geomoose/gm3/issues/467).
+    This is another one that Duck feels we should RFC. Do we want to simply have the callback functions listed in the ticket? Do we want this to work with just vector layers? Should we add support for something like JSON Grid / UTF Grid? Keep it focused on the MVT format layers? 
+- Direction setting
+  * Duck loves this idea! +100
+  * Mobile readiness. [This post has some great information about global user bases](https://pointieststick.com/2021/11/29/who-is-the-target-user/). In fact, this article as been in Duck's brain a lot over the last month or so. It really gives some interesting perspective on the field of modern devices. Maybe we should collect a set of screen shots to see what others are doing in the space to offer a mobile experience that users enjoy using. Adding touch events and additional CSS tricks are one-thing but actually creating an experience is a larger set of work. It also begs the question: Can we force a more rigid application in order to deliver a more reliable experience? Right now, site administrators can choose which elements to place in the UI, where, and how to style them. Is that still useful? Can we "enforce" more norms? This makes the application more deploy-and-go but will ultimately remove some of the freedoms from those who want to customize the interface but do not want to setup a NodeJS environment. This would definitely lead to a 4.0.
+   * Plug-in system. A lot has evolved with the React ecosystem since starting the project. But not everyone wants to be a React developer with a full NodeJS development environment. When are we losing the script? I think this begs a lot of the same questions as being more enabled for mobile.
+   * Additional projections. With the latest versions of OpenLayers this has become much more do-able. The ability to meet survey needs still is not there and using projections other than Web Mercator will break a large number of layers. There are sites in the wild using OpenLayers with EPSG:4326 as the projection. We could definitely do a spike on UTM support.
 - Item 3
   * note 1
 
 ### Next Meeting
-  * continue on the same schedule?  
+  * continue on the same schedule?
+     - Duck: Would prefer moving a week before or week after but can make 18 Feb 22 work.
   * https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-02-18
