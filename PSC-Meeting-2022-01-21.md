@@ -30,5 +30,5 @@ klassenjs: I'm seeing more demand for first class mobile support and ability to 
 
 ### Next Meeting
   * continue on the same schedule?
-     - Duck: Would prefer moving a week before or week after but can make 18 Feb 22 work.
+     - Duck: Would prefer moving a week before or week after but can make 18 Feb 22 work. (Is this for the year or for one month?)
   * https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-02-18
