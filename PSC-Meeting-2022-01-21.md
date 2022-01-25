@@ -7,6 +7,7 @@ https://web.libera.chat/?channels=#geomoose
 
 This meeting was performed asynchronously due to scheduling conflicts. The following have checked-in:
  * Duck
+ * klassenjs
 
 ### Agenda 
 
@@ -24,6 +25,8 @@ This meeting was performed asynchronously due to scheduling conflicts. The follo
    * Additional projections. With the latest versions of OpenLayers this has become much more do-able. The ability to meet survey needs still is not there and using projections other than Web Mercator will break a large number of layers. There are sites in the wild using OpenLayers with EPSG:4326 as the projection. We could definitely do a spike on UTM support.
 - Item 3
   * note 1
+
+klassenjs: I'm seeing more demand for first class mobile support and ability to embed GeoMoose (or a simplified GeoMoose interface) into other pages.  I'm ok with improving the demo apps and potentially creating a responsive demo app, but I'd hate to loose the embedding/customizing potential.  I feel maintaining the line between the demo/example applications and the GeoMoose library/framework is important.  I also think we should be documenting more of what can be done in app.js.  There have been a couple questions on the list lately that could easily be solved with some custom code in app.js.  Maybe we need a place where community contributed code snippets for things like this can live.
 
 ### Next Meeting
   * continue on the same schedule?
