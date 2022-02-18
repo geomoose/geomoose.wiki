@@ -2,7 +2,9 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Previous Meeting
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-01-21
-
+      * 1. Fixing "zoom to layer" for more map-source types, 
+      * 2. Linking Drop downs in service forms. (Probably having data-driven drop downs would be even better). 
+      * 3. Bringing back popups.
 ### Agenda
 
 * Development priorities - "big rocks" that do not necessarily push towards a new version.
