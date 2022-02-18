@@ -22,3 +22,10 @@ https://web.libera.chat/?channels=#geomoose
 
 ## Direction Setting
 
+Future vision, what might a "4.0" look like?
+
+* Mobile topic [from last month](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-01-21)
+
+
+
+
