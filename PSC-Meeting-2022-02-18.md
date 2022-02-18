@@ -16,6 +16,8 @@ Dan, Brent, tchaddad, klassenjs, EliL, jmckenna, ...
 ***
 ## Development Priorities
 
+* we should issue a clean 3.8.1 at least before considering a next major release 
+
 * Big Rocks
       * 1. Fixing "zoom to layer" for more map-source types, 
       * 2. Linking Drop downs in service forms. (Probably having data-driven drop downs would be even better). 
