@@ -5,6 +5,8 @@ https://web.libera.chat/?channels=#geomoose
       * 1. Fixing "zoom to layer" for more map-source types, 
       * 2. Linking Drop downs in service forms. (Probably having data-driven drop downs would be even better). 
       * 3. Bringing back popups.
+      * 4. Making filters (spatial and property based) consistent for every kind of rendering (grid, tab, map).
+      * 5. Change which layers are highlighted with identify.
 ### Agenda
 
 * Development priorities - "big rocks" that do not necessarily push towards a new version.
