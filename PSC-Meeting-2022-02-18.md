@@ -30,9 +30,9 @@ Dan, Brent, tchaddad, klassenjs, EliL, jmckenna, ...
 
 ## Direction Setting
 
-Future vision, what might a "4.0" look like?
+Future vision, what might a "4.0" look like?  OGCAPI, Plugin system, additional map projections, GeoMoose worrying less about "playing nice with others" and shifting back to being an application you can customize instead of an integrations kit, GeoMoose as framework or configuration app, complexity and capability of React+Redux and related in GeoMoose context, volunteer to write plugin RFC?, have a quick review the Issues marked "enhancement", 
 
-* Mobile topic [from last month](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-01-21)
+* Mobile topic [from last month](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-01-21) - divergent views here between importance of mobile (it is very large and important) and cost of mobile (loss of basic functionality even by unicorn 100M+ install apps).  Consider export options to Qfield, GeoPaparazzi, or similar (added after meeting).  
 
 * Where are the real world struggles and what have we seen actually used in the wild?
 
