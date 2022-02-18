@@ -3,6 +3,9 @@ https://web.libera.chat/?channels=#geomoose
 ### Previous Meeting
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-01-21
 
+### Attending
+Dan, Brent, tchaddad, klassenjs, EliL, jmckenna, ... 
+
 ### Agenda
 
 * Development priorities - "big rocks" that do not necessarily push towards a new version.
