@@ -2,15 +2,23 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Previous Meeting
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-01-21
-      * 1. Fixing "zoom to layer" for more map-source types, 
-      * 2. Linking Drop downs in service forms. (Probably having data-driven drop downs would be even better). 
-      * 3. Bringing back popups.
-      * 4. Making filters (spatial and property based) consistent for every kind of rendering (grid, tab, map).
-      * 5. Change which layers are highlighted with identify.
+
 ### Agenda
 
 * Development priorities - "big rocks" that do not necessarily push towards a new version.
 * Direction setting - future vision, what might a "4.0" look like.
   * Mobile topic from last month's meeting.
   * Where is the real world struggles and what have we seen actually used in the wild?
+
+***
+## Development Priorities
+
+* Big Rocks
+      * 1. Fixing "zoom to layer" for more map-source types, 
+      * 2. Linking Drop downs in service forms. (Probably having data-driven drop downs would be even better). 
+      * 3. Bringing back popups.
+      * 4. Making filters (spatial and property based) consistent for every kind of rendering (grid, tab, map).
+      * 5. Change which layers are highlighted with identify.
+
+## Direction Setting
 
