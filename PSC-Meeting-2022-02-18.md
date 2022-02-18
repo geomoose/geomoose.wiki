@@ -19,11 +19,11 @@ Dan, Brent, tchaddad, klassenjs, EliL, jmckenna, ...
 * we should issue a clean 3.8.1 at least before considering a next major release 
 
 * Big Rocks
-      * 1. Fixing "zoom to layer" for more map-source types, 
-      * 2. Linking Drop downs in service forms. (Probably having data-driven drop downs would be even better). 
-      * 3. Bringing back popups.
-      * 4. Making filters (spatial and property based) consistent for every kind of rendering (grid, tab, map).
-      * 5. Change which layers are highlighted with identify.
+  * 1. Fixing "zoom to layer" for more map-source types, 
+  * 2. Linking Drop downs in service forms. (Probably having data-driven drop downs would be even better). 
+  * 3. Bringing back popups.
+  * 4. Making filters (spatial and property based) consistent for every kind of rendering (grid, tab, map).
+  * 5. Change which layers are highlighted with identify.
 
 ## Direction Setting
 
