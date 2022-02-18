@@ -17,7 +17,7 @@ Dan, Brent, tchaddad, klassenjs, EliL, jmckenna, ...
 ***
 ## Development Priorities
 
-* we should issue a clean 3.8.1 at least before considering a next major release 
+* we should issue a clean 3.8.1 at least before considering a next major release, and in general should be more regularly dropping the patch releases.
 
 * Big Rocks
   * 1. Fixing "zoom to layer" for more map-source types, 
