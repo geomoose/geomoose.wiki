@@ -26,6 +26,8 @@ Future vision, what might a "4.0" look like?
 
 * Mobile topic [from last month](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-01-21)
 
+* Where are the real world struggles and what have we seen actually used in the wild?
+
 
 
 
