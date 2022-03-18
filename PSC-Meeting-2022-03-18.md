@@ -19,7 +19,7 @@ Dan, Brent, tchaddad, klassenjs, jmckenna, ..
 * general agreement that a change like the above will need docs and/or examples for how to configure
 * Singularity bug may be back - this could now be something that can be user configured, so we will try to confirm and open a new ticket for it
 
-## Development Priorities
+## Priorities
 
 * we should issue a clean 3.9 at least before considering a next major release, and in general should be more regularly dropping the patch releases.
 
@@ -28,3 +28,8 @@ Dan, Brent, tchaddad, klassenjs, jmckenna, ..
 * also need the configuration doc update for the 3.9 release
 
 ## Direction Setting
+
+* As a bit of a transition point, duck mentions that klassenjs has the position that we "Have a big library" which we sorta do. But in the wild it feels like no one has taken the library and run with it. So do we keep apps and library separate?
+* Jim still thinks there is value in having the apps and library separate
+* Brent thinks we need to document some kind of a GeoMoose  API, to encourage use of the GeoMoose library
+* Duck thinks this is a fair point: we used to have some sort of automated API generation
