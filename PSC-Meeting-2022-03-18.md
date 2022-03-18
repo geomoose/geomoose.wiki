@@ -19,4 +19,6 @@ Jim suggests that the "limit number of features buffered PR" implies we should c
 
 ## Development Priorities
 
+Duck mentioned that we have a pile of High level audit warnings right now that we would like to get fixed buuut it'll require an upgrade to Webpack 5 which we are not ready for. More to come on that topic...
+
 ## Direction Setting
