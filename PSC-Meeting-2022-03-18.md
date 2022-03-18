@@ -39,4 +39,5 @@ Dan, Brent, tchaddad, klassenjs, jmckenna, ..
 * Duck says it depends on how far we go - Could go as far as controlling the whole DOM and only letting the user drop in fragments to the configuration object For things like the header, etc. CSS would still be available. All the same options for the Application class would apply there just wouldn't be the slightly awkward DOM binding we do now 
 * Jim was hoping for something more flexible than that.  Like the library exposing catalog and map and whatnot and letting the app worry about overall layout
 * Duck Will do some digging and circle back on this 
-* Next on Duck's list (with no direction changes): **Fix how filters are handled for the results** (it should apply to everything) and fix the performance issues in the table by virtual-zing/windowing it
+* Next on Duck's list (with no direction changes): **Fix how filters are handled for the results** (it should apply to everything) and fix the performance issues in the table by virtual-zing/windowing it (sounds good to everyone else)
+
