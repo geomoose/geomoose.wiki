@@ -12,3 +12,6 @@ Dan, Brent, tchaddad, klassenjs, jmckenna, ..
 * Development priorities - "big rocks" that do not necessarily push towards a new version.
 * Direction setting - future vision, what might a "4.0" look like. 
 
+
+
+Jim suggests that the "limit number of features buffered PR" implies we should call the next release 3.9, and no one has objections to that
