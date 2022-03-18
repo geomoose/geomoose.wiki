@@ -12,6 +12,11 @@ Dan, Brent, tchaddad, klassenjs, jmckenna, ..
 * Development priorities - "big rocks" that do not necessarily push towards a new version.
 * Direction setting - future vision, what might a "4.0" look like. 
 
+***
+## Last call for 3.9
 
+Jim suggests that the "limit number of features buffered PR" implies we should call the next release 3.9, and no one has objections to that. See the PR for more info: https://github.com/geomoose/gm3/pull/715
 
-Jim suggests that the "limit number of features buffered PR" implies we should call the next release 3.9, and no one has objections to that
+## Development Priorities
+
+## Direction Setting
