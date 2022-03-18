@@ -30,6 +30,12 @@ Dan, Brent, tchaddad, klassenjs, jmckenna, ..
 ## Direction Setting
 
 * As a bit of a transition point, duck mentions that klassenjs has the position that we "Have a big library" which we sorta do. But in the wild it feels like no one has taken the library and run with it. So do we keep apps and library separate?
+* We could try to mature the "Library" half. Make it work as more independent react components. Keep refactoring to make Redux the best option but not wholly necessary. And the example applications would then require something like create-react-app.
+* OR we could drop the pretense and actually just sharpen the knife, deliver "an app" which can be customized but stamp out, say, a mobile and a desktop version
 * Jim still thinks there is value in having the apps and library separate
 * Brent thinks we need to document some kind of a GeoMoose  API, to encourage use of the GeoMoose library
 * Duck thinks this is a fair point: we used to have some sort of automated API generation
+* Jim is curious What a react/redux geomoose app would look like?  Could we provide an example that could be easily tweaked similar to what we do now?  Would it require a build step?
+* Duck says it depends on how far we go - Could go as far as controlling the whole DOM and only letting the user drop in fragments to the configuration object For things like the header, etc. CSS would still be available. All the same options for the Application class would apply there just wouldn't be the slightly awkward DOM binding we do now 
+* Jim was hoping for something more flexible than that.  Like the library exposing catalog and map and whatnot and letting the app worry about overall layout
+* Duck Will do some digging and circle back on this 
