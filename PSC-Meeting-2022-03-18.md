@@ -15,7 +15,7 @@ Dan, Brent, tchaddad, klassenjs, jmckenna, ..
 ***
 ## Last call for 3.9
 
-* Jim suggests that the "limit number of features buffered PR" implies we should call the next release 3.9, and no one has objections to that. See the PR for more info: https://github.com/geomoose/gm3/pull/715
+* Jim suggests that the "limit number of features buffered PR" AKA "Adjustable Buffer Count" implies we should call the next release 3.9, and no one has objections to that. See the PR for more info: https://github.com/geomoose/gm3/pull/715
 * general agreement that a change like the above will need docs and/or examples for how to configure
 * Singularity bug may be back - this could now be something that can be user configured, so we will try to confirm and open a new ticket for it
 
