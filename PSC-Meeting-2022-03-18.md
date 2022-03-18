@@ -4,10 +4,11 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-02-18
 
 ### Attending
-
+Dan, Brent, tchaddad, klassenjs, jmckenna, ..
 
 ### Agenda
 
-* Item 1
-* Item 2
+* closing tickets and last call for 3.8.1 or 3.9
+* Development priorities - "big rocks" that do not necessarily push towards a new version.
+* Direction setting - future vision, what might a "4.0" look like. 
 
