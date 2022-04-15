@@ -7,20 +7,22 @@
 
 Duck expressed interest in more frequent PSC meetings, of shorter duration, so following this logic, we'll try to establish a new pattern of monthly meetings on 3rd Fridays @ 8:30am Pacific 10:30am Central, 12:30pm Atlantic
 
-This makes the remaining 2021 meeting dates would tentatively be as follows:
+This makes the remaining 2022 meeting dates would tentatively be as follows:
 
 |Date |Topics to plan for 
 --- | --- 
-|June 18th|More prep for 3.8 release, Docs & Demos|
-|July 16th|More prep for 3.8 release...|
-|August 20th|3.8 release in close proximity to this meeting, plus prepare for MapServer 8.0 ?|
-|September 17th|Post-release recap, and plans for fall|
-|October 15th|Mapserver 8 fixes, 2022 budget planning, additional release outreach planning|
-|November 19th|OSGeo typically would need 2022 budget submitted by early December|
-|December 17th|Issue ranking, new release, Proj8|
+|May 20th|Mapserver 8 ?|
+|June 17th|...|
+|July 15th|...|
+|August 19th|... skip for summer break?|
+|September 16th|...|
+|October 21th|...|
+|November 18th|OSGeo typically would need 2022 budget submitted by early December|
+|December 16th|...|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 
+* [PSC-Meeting-2022-04-15](PSC-Meeting-2022-04-15)
 * [PSC-Meeting-2022-03-18](PSC-Meeting-2022-03-18)
 * [PSC-Meeting-2022-02-18](PSC-Meeting-2022-02-18)
 * [PSC-Meeting-2022-01-21](PSC-Meeting-2022-01-21)
