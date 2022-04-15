@@ -55,7 +55,7 @@ klassenj would like a **time-slider** (or way of dealing with temporal data), as
 
 blammo would like to explore the idea of **exposing a WMS/WFS catalog link **from within a active GeoMoose session.  Something configurable from the MapBook possibly.  Authors of services might not want to serve up every layer for example, or might want to see some sort of grouping for multiple catalogs. He has been doing a lot of CAD integration lately, and this would help with that sort of thing. some simple HTML development would also benefit.
 
-theduckylottle - consume a STAC catalog? klassenj points out this upcoming event: https://www.ogc.org/ogcevents/cloud-native-geospatial-outreach-event
+is that like **consume a STAC catalog**? klassenj points out this upcoming event: https://www.ogc.org/ogcevents/cloud-native-geospatial-outreach-event
 
 theduckylittle mentions that **freshening up the workshop** could help us as well, as a lot of people really use that as their introduction
 
