@@ -18,4 +18,6 @@ ELil, jmckenna, klassenjs, theduckylitte, tchaddad
 
 Please review the remaining 2022 meeting dates and advise on any changes or milestones we should be planning for: https://github.com/geomoose/geomoose/wiki/PSC-Meetings
 
+Review indicates that dates look ok, but we will drop the August meeting due to holiday conflicts and close proximity to SOTM and FOSS4G travel
+
 
