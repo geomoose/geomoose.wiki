@@ -29,16 +29,16 @@ blammo reported that SharedGeo's donation page has accumulated $3,100 in funds f
 
 **Discussion:**
 
-duck suggests that that money be used to sponsor "the entirely unlovable task of upgrading to the latest version of React, Redux, and OpenLayers" (see last month's discussion on that topic here: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-03-18)
+* duck suggests that that money be used to sponsor "the entirely unlovable task of upgrading to the latest version of React, Redux, and OpenLayers" (see last month's discussion on that topic here: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-03-18)
 
-blammo suggests "canvasing the lists for ideas, wishlist items, and the go from there.  Another thought might be to simply sequester a percentage from all donations towards CORE development/upkeep"
+* blammo suggests "canvasing the lists for ideas, wishlist items, and the go from there.  Another thought might be to simply sequester a percentage from all donations towards CORE development/upkeep"
 
-EliL suggests " community (aka "popular") items should be funded by specific funders
+* EliL suggests " community (aka "popular") items should be funded by specific funders
 unrestricted funds should go to drudge maintenance, upgrades, migrations, and other stuff that no one wil fund, or as matching funds"
 
-klassenj agrees with funding infrastructure work that often gets ignored 
+* klassenj agrees with funding infrastructure work that often gets ignored 
 
-Shared Geo is fine with whatever the PSC decides. We just need to need let SharedGeo know the specific  payee's and tasks/deliverables, and they can move forward from there.  The PSC can consider these funds as unencumbered and free of restriction (to the GeoMoose PSC).  
+Ultimately, SharedGeo is fine with whatever the PSC decides. We just need to need let SharedGeo know the specific  payee's and tasks/deliverables, and they can move forward from there.  The PSC can consider these funds as unencumbered and free of restriction (to the GeoMoose PSC).  
 
 ### Missing Features discussion
 
