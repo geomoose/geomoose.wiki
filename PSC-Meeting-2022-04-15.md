@@ -15,16 +15,16 @@ ELil, jmckenna, klassenjs, theduckylitte, tchaddad
 * Direction setting - future vision, what might a "4.0" look like. 
 
 ***
-## Calendar review 2022 dates
+### Calendar review 2022 dates
 
 Please review the remaining 2022 meeting dates and advise on any changes or milestones we should be planning for: https://github.com/geomoose/geomoose/wiki/PSC-Meetings
 
 Review indicates that dates look ok, but we will drop the August meeting due to holiday conflicts and close proximity to SOTM and FOSS4G travel
 
-## 3.9 issues reported since the 
+### 3.9 issues reported since the 
 Nothing major reported so congratulations on a great release!
 
-## SharedGeo Funds for GM
+### SharedGeo Funds for GM
 blammo reported that SharedGeo's donation page has accumulated $3,100 in funds for GeoMoose that can be used however the group votes. 
 
 Discussion:
