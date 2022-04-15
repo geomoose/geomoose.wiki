@@ -9,7 +9,8 @@ ELil, jmckenna, klassenjs, theduckylitte, tchaddad
 ### Agenda
 
 * Quick calendar review for 2022 dates, other housekeeping
-* Any 3.9 issues so far?
+* Review of any 3.9 release issues
+* Budget 
 * Development priorities - "big rocks" that do not necessarily push towards a new version.
 * Direction setting - future vision, what might a "4.0" look like. 
 
@@ -25,3 +26,5 @@ Nothing major reported so congratulations on a great release!
 
 ## SharedGeo Funds for GM
 blammo reported that SharedGeo's donation page has accumulated $3,100 in funds for GeoMoose that can be used however the group votes. 
+
+duck suggests that that money be used to sponsor "the entirely unlovable task of upgrading to the latest version of React, Redux, and OpenLayers" (see last month's discussion on that topic here: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-03-18)
