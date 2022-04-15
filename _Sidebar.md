@@ -2,4 +2,4 @@
 * [PSC Meeting Minutes](PSC-Meetings)
 * [Draft RFCs](Draft-RFCs)
 * [GeoMoose 2.x Install Guides](Quick-and-Dirty-Install-Guides)
-* [Glam& not-so-Glam Wishlist](Glam-and-not-so-Glam-Wishlist-items)
+* [Glam & not-so-Glam Wishlist](Glam-and-not-so-Glam-Wishlist-items)
