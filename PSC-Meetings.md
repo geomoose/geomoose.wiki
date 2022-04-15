@@ -11,7 +11,7 @@ This makes the remaining 2022 meeting dates would tentatively be as follows:
 
 |Date |Topics to plan for 
 --- | --- 
-|May 20th|Mapserver 8 ?|
+|May 20th|MapServer 8 ?|
 |June 17th|...|
 |July 15th|...|
 |August 19th|... skip for summer break?|
