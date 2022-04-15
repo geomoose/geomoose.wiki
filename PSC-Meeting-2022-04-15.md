@@ -68,7 +68,7 @@ blammo's other biggie wish item, is to **link in a 3D view** of some sort for in
 
 klassenj points out that this is sort of already there, as it is the same thing as **jump to external map** (duck confirms that this is working in GM 3.9)
 
-blammo is interested in a hand off to a respective 3D interface - The user would need to have their respective 3D interface handy and ready to link of course, not thinking about a full on 3D viewer (for GeoMoose - unless there are other like minds out there). We have a bunch of LIDAR and CAD modeling stuff for example that I would like to be able to link to and visualize in a 3D space.
+blammo is interested in a **hand off to a respective 3D interface** - The user would need to have their respective 3D interface handy and ready to link of course, not thinking about a full on 3D viewer (for GeoMoose - unless there are other like minds out there). We have a bunch of LIDAR and CAD modeling stuff for example that I would like to be able to link to and visualize in a 3D space.
 
 klassenj suggests something that integrates 2D datasets into a 3D environment better. Like merge OpenLayers and Potree and wrap it in GeoMoose but duck points out that that is sort of like Cesium
 
