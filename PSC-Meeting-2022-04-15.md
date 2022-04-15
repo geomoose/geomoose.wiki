@@ -10,9 +10,8 @@ ELil, jmckenna, klassenjs, theduckylitte, blammo, tchaddad
 
 * Quick calendar review for 2022 dates, other housekeeping
 * Review of any 3.9 release issues
-* Budget 
-* Development priorities - "big rocks" that do not necessarily push towards a new version.
-* Direction setting - future vision, what might a "4.0" look like. 
+* SharedGeo Funds for GM
+* Missing Features discussion 
 
 ***
 ### Calendar review 2022 dates
