@@ -28,3 +28,5 @@ Nothing major reported so congratulations on a great release!
 blammo reported that SharedGeo's donation page has accumulated $3,100 in funds for GeoMoose that can be used however the group votes. 
 
 duck suggests that that money be used to sponsor "the entirely unlovable task of upgrading to the latest version of React, Redux, and OpenLayers" (see last month's discussion on that topic here: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-03-18)
+
+blammo suggests "canvasing the lists for ideas, wishlist items, and the go from there.  Another thought might be to simply sequester a percentage from all donations towards CORE development/upkeep"
