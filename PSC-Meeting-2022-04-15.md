@@ -32,7 +32,7 @@ duck suggests that that money be used to sponsor "the entirely unlovable task of
 
 blammo suggests "canvasing the lists for ideas, wishlist items, and the go from there.  Another thought might be to simply sequester a percentage from all donations towards CORE development/upkeep"
 
-ELil suggests " community (aka "popular") items should be funded by specific funders
+EliL suggests " community (aka "popular") items should be funded by specific funders
 unrestricted funds should go to drudge maintenance, upgrades, migrations, and other stuff that no one wil fund, or as matching funds"
 
 klassenj agrees with funding infrastructure work that often gets ignored 
