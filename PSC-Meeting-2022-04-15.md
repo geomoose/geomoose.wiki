@@ -1,0 +1,21 @@
+https://web.libera.chat/?channels=#geomoose
+
+### Previous Meeting
+  * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-03-18
+
+### Attending
+??
+
+### Agenda
+
+* Quick calendar review for 2022 dates, other housekeeping
+* Any 3.9 issues so far?
+* Development priorities - "big rocks" that do not necessarily push towards a new version.
+* Direction setting - future vision, what might a "4.0" look like. 
+
+***
+## Calendar review 2022 dates
+
+Please review the remaining 2022 meeting dates and advise on any changes or milestones we should be planning for: https://github.com/geomoose/geomoose/wiki/PSC-Meetings
+
+
