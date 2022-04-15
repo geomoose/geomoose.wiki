@@ -43,6 +43,8 @@ Shared Geo is fine with whatever the PSC decides. We just need to need let Share
 
 theduckylittle opened up a brainstorming part of the agenda by asking "What feature(s) are we missing in comparison to the other "deploy and go" WebGISes?"
 
+_from previous in the discussion, duck's biggest bogey is **making the filters consistent** and **un-complicating the logic for custom services**. Right now, our render chain was written to allow for some really neat tricks (like multiple service results at the same time) but I don't think that is valuable. It'd be a big code change to unwind (since I've piled hack-on-hack) but there are some notable performance improvement opportunities there._
+
 jmckenna says he watches GeoMoose and MapBender closely and while MB is quite a heavy install, it is quite feature-rich and popular with european municipalities.
 
 Examples of MapBender features that are not in GM seem to include:
