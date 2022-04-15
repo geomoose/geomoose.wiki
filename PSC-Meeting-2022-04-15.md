@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-03-18
 
 ### Attending
-ELil, jmckenna, klassenjs, theduckylitte, blammo, tchaddad
+EliL, jmckenna, klassenjs, theduckylitte, blammo, tchaddad
 
 ### Agenda
 
@@ -61,7 +61,7 @@ theduckylittle mentions that **freshening up the workshop** could help us as wel
 
 tchaddad's pie in the sky project is some sort of **configurable catalog plugin** - e.g. link your GM to a specific catalog endpoint and let your users choose to add layers from there
 
-ELil thinks that GM is fairly feature complete.  Where I see could be improved is more complete version updates.  Often some aspects get dropped in new versions (e.g. **pop-ups**)
+EliL thinks that GM is fairly feature complete.  Where I see could be improved is more complete version updates.  Often some aspects get dropped in new versions (e.g. **pop-ups**)
 
 blammo's other biggie wish item, is to **link in a 3D view** of some sort for initializing a new view from a GeoMoose Lookup.   This is probably more of a small linking project unto itself, but with a starting connector for grabbing a 2D extent from, it would be easier to build location interfaces into other systems.
 
