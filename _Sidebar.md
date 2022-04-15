@@ -1,5 +1,5 @@
 * [Home](../wiki)
 * [PSC Meeting Minutes](PSC-Meetings)
 * [Draft RFCs](Draft-RFCs)
-* [GeoMoose 2.x Install Guides](Quick-and-Dirty-Install-Guides)
 * [Glam & not-so-Glam Wishlist](Glam-and-not-so-Glam-Wishlist-items)
+* [GM3 Workshop](https://github.com/geomoose/gm3/blob/main/docs/workshop/contents.rst)
