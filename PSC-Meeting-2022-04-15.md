@@ -10,7 +10,7 @@ EliL, jmckenna, klassenjs, theduckylitte, blammo, tchaddad
 
 * [Quick calendar review for 2022 dates](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-04-15#calendar-review-2022-dates), other housekeeping
 * [Review of any 3.9 release issues](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-04-15#39-issues-reported-since-the)
-* SharedGeo Funds for GM
+* [SharedGeo Funds for GM](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-04-15#sharedgeo-funds-for-gm)
 * Missing Features discussion 
 
 ***
@@ -20,7 +20,7 @@ Please review the remaining 2022 meeting dates and advise on any changes or mile
 
 Review indicates that dates look ok, but we will drop the August meeting due to holiday conflicts and close proximity to SOTM and FOSS4G travel
 
-### 3.9 issues reported since the 
+### 3.9 issues reported since Release
 * Nothing major reported so congratulations on an apparently great release!
 * duck is glad the upgrades went well for folks, since the webpack 5 upgrade did change the packaged products a bit
 
