@@ -39,3 +39,30 @@ unrestricted funds should go to drudge maintenance, upgrades, migrations, and ot
 klassenj agrees with funding infrastructure work that often gets ignored 
 
 Shared Geo is fine with whatever the PSC decides. We just need to need let SharedGeo know the specific  payee's and tasks/deliverables, and they can move forward from there.  The PSC can consider these funds as unencumbered and free of restriction (to the GeoMoose PSC).  
+
+### Missing Features discussion
+
+theduckylittle opened up a brainstorming part of the agenda by asking "What feature(s) are we missing in comparison to the other "deploy and go" WebGISes?"
+
+jmckenna says he watches GeoMoose and MapBender closely and while MB is quite a heavy install, it is quite feature-rich and popular with european municipalities.
+
+Examples of MapBender features that are not in GM seem to include:
+
+- "Zoom to Extent" 
+- opacity/transparency "slider
+- a "multiple projection" option
+
+klassenj would like a time-slider (or way of dealing with temporal data), as he is dealing with a lot of time series data lately. +1 from tchaddad on that item. theduckylittle says this is a full on "project"
+
+blammo would like to explore the idea of exposing a WMS/WFS catalog link from within a active GeoMoose session.  Something configurable from the MapBook possibly.  Authors of services might not want to serve up every layer for example, or might want to see some sort of grouping for multiple catalogs. 
+
+theduckylottle - consume a STAC catalog? klassenj points out this upcoming event: https://www.ogc.org/ogcevents/cloud-native-geospatial-outreach-event
+
+theduckylittle mentions that freshening up the workshop could help us as well, as a lot of people really use that as their introduction
+
+tchaddad's pie in the sky project is some sort of configurable catalog plugin - e.g. link your GM to a specific catalog endpoint and let your users choose to add layers from there
+
+
+
+
+
