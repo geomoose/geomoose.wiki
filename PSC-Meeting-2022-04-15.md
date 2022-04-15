@@ -37,3 +37,5 @@ ELil suggests " community (aka "popular") items should be funded by specific fun
 unrestricted funds should go to drudge maintenance, upgrades, migrations, and other stuff that no one wil fund, or as matching funds"
 
 klassenj agrees with funding infrastructure work that often gets ignored 
+
+Shared Geo is fine with whatever the PSC decides. We just need to need let SharedGeo know the specific  payee's and tasks/deliverables, and they can move forward from there.  The PSC can consider these funds as unencumbered and free of restriction (to the GeoMoose PSC).  
