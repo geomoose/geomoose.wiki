@@ -27,7 +27,7 @@ Nothing major reported so congratulations on a great release!
 ### SharedGeo Funds for GM
 blammo reported that SharedGeo's donation page has accumulated $3,100 in funds for GeoMoose that can be used however the group votes. 
 
-Discussion:
+**Discussion:**
 
 duck suggests that that money be used to sponsor "the entirely unlovable task of upgrading to the latest version of React, Redux, and OpenLayers" (see last month's discussion on that topic here: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-03-18)
 
@@ -48,31 +48,31 @@ jmckenna says he watches GeoMoose and MapBender closely and while MB is quite a 
 
 Examples of MapBender features that are not in GM seem to include:
 
-- "Zoom to Extent" 
-- opacity/transparency "slider
-- a "multiple projection" option
+- **Zoom to Extent** 
+- opacity/**transparency slider** (improvement over our current UI element)
+- a **change projection** option
 
-klassenj would like a time-slider (or way of dealing with temporal data), as he is dealing with a lot of time series data lately. +1 from tchaddad on that item. theduckylittle says this is a full on "project"
+klassenj would like a **time-slider** (or way of dealing with temporal data), as he is dealing with a lot of time series data lately. +1 from tchaddad on that item. theduckylittle says this is a full on "project"
 
-blammo would like to explore the idea of exposing a WMS/WFS catalog link from within a active GeoMoose session.  Something configurable from the MapBook possibly.  Authors of services might not want to serve up every layer for example, or might want to see some sort of grouping for multiple catalogs. He has been doing a lot of CAD integration lately, and this would help with that sort of thing. some simple HTML development would also benefit.
+blammo would like to explore the idea of **exposing a WMS/WFS catalog link **from within a active GeoMoose session.  Something configurable from the MapBook possibly.  Authors of services might not want to serve up every layer for example, or might want to see some sort of grouping for multiple catalogs. He has been doing a lot of CAD integration lately, and this would help with that sort of thing. some simple HTML development would also benefit.
 
 theduckylottle - consume a STAC catalog? klassenj points out this upcoming event: https://www.ogc.org/ogcevents/cloud-native-geospatial-outreach-event
 
-theduckylittle mentions that freshening up the workshop could help us as well, as a lot of people really use that as their introduction
+theduckylittle mentions that **freshening up the workshop** could help us as well, as a lot of people really use that as their introduction
 
-tchaddad's pie in the sky project is some sort of configurable catalog plugin - e.g. link your GM to a specific catalog endpoint and let your users choose to add layers from there
+tchaddad's pie in the sky project is some sort of **configurable catalog plugin** - e.g. link your GM to a specific catalog endpoint and let your users choose to add layers from there
 
-ELil thinks that GM is fairly feature complete.  Where I see could be improved is more complete version updates.  Often some aspects get dropped in new versions (e.g. pop-ups)
+ELil thinks that GM is fairly feature complete.  Where I see could be improved is more complete version updates.  Often some aspects get dropped in new versions (e.g. **pop-ups**)
 
-blammo's other biggie wish item, is to link in a 3D view of some sort for initializing a new view from a GeoMoose Lookup.   This is probably more of a small linking project unto itself, but with a starting connector for grabbing a 2D extent from, it would be easier to build location interfaces into other systems.
+blammo's other biggie wish item, is to **link in a 3D view** of some sort for initializing a new view from a GeoMoose Lookup.   This is probably more of a small linking project unto itself, but with a starting connector for grabbing a 2D extent from, it would be easier to build location interfaces into other systems.
 
-klassenj points out that this is sort of already there, as it is the same thing as jump to external map (duck confirms that this is working in GM 3.9)
+klassenj points out that this is sort of already there, as it is the same thing as **jump to external map** (duck confirms that this is working in GM 3.9)
 
-blammo is interested in a hand off to a respective 3D interface - The user would need to have thier respective 3D interface handy and ready to link of course, not thinking about a full on 3D viewer (for GeoMoose - unless there are other like minds out there). We have a bunch of LIDAR and CAD modeling stuff for example that I would like to be able to link to and visualize in a 3D space.
+blammo is interested in a hand off to a respective 3D interface - The user would need to have their respective 3D interface handy and ready to link of course, not thinking about a full on 3D viewer (for GeoMoose - unless there are other like minds out there). We have a bunch of LIDAR and CAD modeling stuff for example that I would like to be able to link to and visualize in a 3D space.
 
 klassenj suggests something that integrates 2D datasets into a 3D environment better. Like merge OpenLayers and Potree and wrap it in GeoMoose but duck points out that that is sort of like Cesium
 
-tchaddad - one of the less talked about GM strengths are the printing options - so some sort of improved legend printing might be a useful target 
+tchaddad - one of the less talked about GM strengths are the printing options - so some sort of **improved legend printing** might be a useful target 
 
 Possible follow-up from this discussion: create a wiki page for tracking both the glamorous and un-glamorous wishlist items so that when funds are available we have a ready bucket to pull from
 
