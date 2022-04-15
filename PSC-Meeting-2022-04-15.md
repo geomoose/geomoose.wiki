@@ -9,7 +9,7 @@ EliL, jmckenna, klassenjs, theduckylitte, blammo, tchaddad
 ### Agenda
 
 * [Quick calendar review for 2022 dates](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-04-15#calendar-review-2022-dates), other housekeeping
-* Review of any 3.9 release issues
+* [Review of any 3.9 release issues](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-04-15#39-issues-reported-since-the)
 * SharedGeo Funds for GM
 * Missing Features discussion 
 
