@@ -76,7 +76,7 @@ klassenj suggests something that integrates 2D datasets into a 3D environment be
 
 tchaddad - one of the less talked about GM strengths are the printing options - so some sort of **improved legend printing** might be a useful target 
 
-_**Possible follow-up from this discussion:**_ create a wiki page for tracking both the glamorous and un-glamorous wishlist items so that when funds are available we have a ready bucket to pull from
+_**Possible follow-up from this discussion:**_ create a wiki page for tracking both the [glamorous and un-glamorous wishlist items](Glam-and-not-so-Glam-Wishlist-items) so that when funds are available we have a ready bucket to pull from
 
 Meeting adjourned at 1 hour - see you next month!
 
