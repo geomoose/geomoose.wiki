@@ -56,7 +56,7 @@ Examples of MapBender features that are not in GM seem to include:
 
 klassenj would like a **time-slider** (or way of dealing with temporal data), as he is dealing with a lot of time series data lately. +1 from tchaddad on that item. theduckylittle says this is a full on "project"
 
-blammo would like to explore the idea of **exposing a WMS/WFS catalog link **from within a active GeoMoose session.  Something configurable from the MapBook possibly.  Authors of services might not want to serve up every layer for example, or might want to see some sort of grouping for multiple catalogs. He has been doing a lot of CAD integration lately, and this would help with that sort of thing. some simple HTML development would also benefit.
+blammo would like to explore the idea of **exposing a WMS/WFS catalog link ** from within a active GeoMoose session.  Something configurable from the MapBook possibly.  Authors of services might not want to serve up every layer for example, or might want to see some sort of grouping for multiple catalogs. He has been doing a lot of CAD integration lately, and this would help with that sort of thing. some simple HTML development would also benefit.
 
 is that like **consume a STAC catalog**? klassenj points out this upcoming event: https://www.ogc.org/ogcevents/cloud-native-geospatial-outreach-event
 
