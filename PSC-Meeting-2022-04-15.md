@@ -49,7 +49,6 @@ theduckylittle opened up a brainstorming part of the agenda by asking "What feat
 * jmckenna says he watches GeoMoose and MapBender closely and while MB is quite a heavy install, it is quite feature-rich and popular with european municipalities.
 
 * Examples of MapBender features that are not in GM seem to include:
-
 - **Zoom to Extent** 
 - opacity/**transparency slider** (improvement over our current UI element)
 - a **change projection** option
