@@ -49,9 +49,9 @@ theduckylittle opened up a brainstorming part of the agenda by asking "What feat
 * jmckenna says he watches GeoMoose and MapBender closely and while MB is quite a heavy install, it is quite feature-rich and popular with european municipalities.
 
 * Examples of MapBender features that are not in GM seem to include:
-- **Zoom to Extent** 
-- opacity/**transparency slider** (improvement over our current UI element)
-- a **change projection** option
+    - **Zoom to Extent** 
+    - opacity/**transparency slider** (improvement over our current UI element)
+    - a **change projection** option
 
 * klassenj would like a **time-slider** (or way of dealing with temporal data), as he is dealing with a lot of time series data lately. +1 from tchaddad on that item. theduckylittle says this is a full on "project"
 
