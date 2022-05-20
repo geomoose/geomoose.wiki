@@ -11,6 +11,7 @@ theduckylittle, blammo, EliL, jmckenna, tchaddad
 * open issue priorities
 * continued discussion of SharedGeo funds use
 * continued future directions brainstorming
+* MapServer 8?
 * etc
 
 ***
