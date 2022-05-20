@@ -4,11 +4,13 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-04-15
 
 ### Attending
-EliL, jmckenna, tchaddad
+theduckylittle, EliL, jmckenna, tchaddad
 
 ### Agenda
 
-* item 1
+* open issue priorities
+* continued discussion of SharedGeo funds use
+* continued future directions brainstorming
 * item 2
 
 ***
