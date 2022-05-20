@@ -37,7 +37,9 @@ The two big ideas out there are 1) Major version house keeping, 2) Using it as b
 
 See a discussion on the designer option on the mailing list here: https://lists.osgeo.org/pipermail/geomoose-psc/2022-April/000965.html
 
-More info on the designer ask:  screens that mock up what the catalog should look like, how the  grid should present itself, and how the map should interact. Bonus would be a: Cohesive font and color palette. That makes it way into the map as well
+More info on the designer ask:  screens that mock up what the catalog should look like, how the  grid should present itself, and how the map should interact. Bonus would be a: Cohesive font and color palette. That makes it way into the map as well. 
+
+klassenjs mentions that his only concern with a designer is that things stay flexible and aren't oversimplified.  Simplified is good, cleaner is good, as long as the more complex stuff is still possible.
 
 
 ## More on Future directions
