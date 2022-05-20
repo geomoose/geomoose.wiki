@@ -20,6 +20,17 @@ Please review the remaining 2022 meeting dates and advise on any changes or mile
 
 ## Open issue priorities
 
+New issues reported recently:
+- https://github.com/geomoose/gm3/issues/727
+- https://github.com/geomoose/gm3/issues/728
+- https://github.com/geomoose/gm3/issues/730
+
+theduckylittle says that for 727, I'm +1 on adding a warning that things should be in 4326 because maintaining a full EPSG library and doing all the reprojection is... difficult at best, impossible at the most cynical, and doing "automatic reprojection" leaves people unsatisfied. 
+
+Also, 728 seems like an easy and practical thing to add.
+
+duck is also willing to (Re)attack the consistency among service offerings once we fix/simplify the filter structure. Most of the issues are related problems but stuffing in new operation/calls/translators to the different servers and then changing the filter structure will make more work doing the former.
+
 ## SharedGeo funds discussion
 
 ## More on Future directions
