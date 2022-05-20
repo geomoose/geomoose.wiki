@@ -35,11 +35,14 @@ For 730: duck is also willing to (Re)attack the consistency among service offeri
 
 The two big ideas out there are 
 
-1. Major version house keeping, 
+1. Major version house-keeping, 
 2. Using it as bootstrap money to bring in a designer
 
 ### Discussion on Option 1:
 
+Major version house-keeping seems to be a perpetual need so EliL always thinks it is a good idea with unrestricted funds. Duck mentions that this janitorial task is fairly obvious but would require a pile of time from him and Jim. Particularly Jim for his testing acumen. EliL has much respect for klassenj's testing skills: "rivals me for random button combinations that do weird things, true testing accumen!"
+
+We didn't get to an action item here, possibly due to lack of time / focus. Safe to say it is still a big need, always there. 
 
 ### Discussion on Option 2:
 
@@ -57,7 +60,7 @@ tchaddad mentions some examples of applying a custom color scheme would be great
 
 EliL (paraphrasing) suggests (paraphrasing) we branch out and name our color schemes "GeoMoose, GeoElk, GeoWhale,...."
 
-Action item would be to continue brainstorming the designer idea as a wiki page that could become the work plan
+Action item would be to continue brainstorming the designer idea as a wiki page that could become the work plan?
 
 Ducky points out that for us to go this route  RFC-1 would say that is a list-based vote item. So we will want to create an RFC and then once the details are recorded and agreed, we can vote on the RFC via the mailing list.
 
