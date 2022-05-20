@@ -38,12 +38,14 @@ The two big ideas out there are
 1. Major version house keeping, 
 2. Using it as bootstrap money to bring in a designer
 
-Discussion on Option 1:
+### Discussion on Option 1:
 
+
+### Discussion on Option 2:
 
 See an initial discussion on the designer option on the mailing list here: https://lists.osgeo.org/pipermail/geomoose-psc/2022-April/000965.html
 
-More info on the designer ask:  
+More info on the designer ask:  A better "Walk up" experience so to speak, the goal is a cleaner UI
 
 * screens that mock up what the catalog should look like, 
 * how the  grid should present itself, and how the map should interact. 
@@ -54,6 +56,10 @@ klassenjs mentions that his only concern with a designer is that things stay fle
 tchaddad mentions some examples of applying a custom color scheme would be great (as someone who always needs to turn everything blue for ocean related work)
 
 EliL (paraphrasing) suggests (paraphrasing) we branch out and name our color schemes "GeoMoose, GeoElk, GeoWhale,...."
+
+Action item would be to continue brainstorming the designer idea as a wiki page that could become the work plan
+
+Ducky points out that for us to go this route  RFC-1 would say that is a list-based vote item. So we will want to create an RFC and then once the details are recorded and agreed, we can vote on the RFC via the mailing list.
 
 ## More on Future directions
 
