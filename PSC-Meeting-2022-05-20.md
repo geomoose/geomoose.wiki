@@ -11,7 +11,7 @@ theduckylittle, blammo, EliL, jmckenna, tchaddad
 * open issue priorities
 * continued discussion of SharedGeo funds use
 * continued future directions brainstorming
-* item 2
+* etc
 
 ***
 ### Calendar review 2022 dates
