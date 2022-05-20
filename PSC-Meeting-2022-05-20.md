@@ -33,7 +33,9 @@ duck is also willing to (Re)attack the consistency among service offerings once 
 
 ## SharedGeo funds discussion
 
-See a proposed use as discussed on the mailing list here: https://lists.osgeo.org/pipermail/geomoose-psc/2022-April/000965.html
+The two big ideas out there are 1) Major version house keeping, 2) Using it as bootstrap money to bring in a designer
+
+See a discussion on the designer option on the mailing list here: https://lists.osgeo.org/pipermail/geomoose-psc/2022-April/000965.html
 
 
 ## More on Future directions
