@@ -10,6 +10,7 @@ blammo, jmckenna, tchaddad, klassenjs, theduckylittle, EliL
 
 * Release of 3.10, followup
 * Upcoming 3.11 (maybe this is really 4.0?)
+* Code style changes
 
 ***
 
@@ -39,3 +40,6 @@ And so far, Duck hasn't had to change a single line of code in app.js to make it
 There was some discussion about setting up a new branch on demo.geomoose.org, and how best to do that.
 
 
+### Code style changes
+
+Duck would like to switch to the new stricter linters. He will update the style guide to reflect the proposed changes and we will then have a vote on the list. He will also likely do it on the new 3.11 work so that it all comes together as one thing, rather than doing it on the main and then trying to merge.
