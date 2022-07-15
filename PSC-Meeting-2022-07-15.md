@@ -42,4 +42,6 @@ There was some discussion about setting up a new branch on demo.geomoose.org, an
 
 ### Code style changes
 
+See this previous thread on the mailing list: https://lists.osgeo.org/pipermail/geomoose-psc/2022-July/000989.html
+
 Duck would like to switch to the new stricter linters. He will update the style guide to reflect the proposed changes and we will then have a vote on the list. He will also likely do it on the new 3.11 work so that it all comes together as one thing, rather than doing it on the main and then trying to merge.
