@@ -49,6 +49,8 @@ Duck would like to switch to the new stricter linters. He will update the style 
 
 ### "Round of Design" idea from back in May
 
+See an initial discussion on the designer option on the mailing list here: https://lists.osgeo.org/pipermail/geomoose-psc/2022-April/000965.html
+
 Duck would still love to do this but has not had much time to engage on it yet. Did some minimal inital outreach but no bites yet. Seems like we can kick this to winter and revisit then, but the general priorities for this item remain:
 
 A better "Walk up" experience so to speak, the goal is a cleaner UI
