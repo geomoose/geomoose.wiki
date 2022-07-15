@@ -14,3 +14,19 @@ TBD
 * FOSS4G 2022 reports if any...
 
 ***
+
+### Any 3.10.1 followup
+
+TBD
+
+### Upcoming 3.11 (Is this officially 4.0?)
+
+TBD
+
+### Code style changes
+
+TBD
+
+### FOSS4G 2022 reports if any...
+
+TBD
