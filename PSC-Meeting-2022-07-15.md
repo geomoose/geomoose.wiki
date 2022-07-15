@@ -9,7 +9,7 @@ blammo, jmckenna, tchaddad, klassenjs, theduckylittle, EliL
 ### Agenda
 
 * Release of 3.10, followup
-* Upcoming 3.11 (!!)
+* Upcoming 3.11 (maybe this is really 4.0?)
 
 ***
 
