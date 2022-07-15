@@ -12,8 +12,8 @@ This makes the remaining 2022 meeting dates would tentatively be as follows:
 |Date |Topics to plan for 
 --- | --- 
 |May 20th|MapServer 8 ?|
-|June 17th|...|
-|July 15th|Plan for FOSS4G release timing?|
+|June 17th|_**Meeting cancelled**_|
+|July 15th|Discussion of 3.11/4.0|
 |August 19th|Conflicts with SOTM and FOSS4G - NO Meeting in August|
 |September 16th|...|
 |October 21th|...|
