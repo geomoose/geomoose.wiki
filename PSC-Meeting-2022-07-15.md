@@ -12,6 +12,7 @@ blammo, jmckenna, tchaddad, klassenjs, theduckylittle, EliL
 * Upcoming 3.11 (maybe this is really 4.0?)
 * Code style changes
 * "Round of Design" idea from back in May
+* MapServer 8 update
 
 ***
 
@@ -58,3 +59,9 @@ A better "Walk up" experience so to speak, the goal is a cleaner UI
 * screens that mock up what the catalog should look like,
 * how the grid should present itself, and how the map should interact.
 * Bonus would be a: Cohesive font and color palette. That makes it way into the map as well.
+
+### MapServer 8 update
+
+An unofficial beta is available public beta2 is almost ready, that will contain docs, announcement
+
+jmckenna spent  much effort for beta1 to upgrade all CI process, on Travis and GitHub action, and also enable PHP unit testing for mapscript. Each mapscript object is now tested, for every build, on Travis and GitHub action, for PHP. All running smoothly now. This was a much needed, large and valuable effort so big thanks to Jeff for that work.
