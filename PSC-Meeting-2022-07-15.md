@@ -11,6 +11,7 @@ blammo, jmckenna, tchaddad, klassenjs, theduckylittle, EliL
 * Release of 3.10, followup
 * Upcoming 3.11 (maybe this is really 4.0?)
 * Code style changes
+* "Round of Design" idea from back in May
 
 ***
 
@@ -42,6 +43,16 @@ There was some discussion about setting up a new branch on demo.geomoose.org, an
 
 ### Code style changes
 
-See this previous thread on the mailing list: https://lists.osgeo.org/pipermail/geomoose-psc/2022-July/000989.html
+See this previous thread on the mailing list: https://lists.osgeo.org/pipermail/geomoose-psc/2022-June/000985.html
 
 Duck would like to switch to the new stricter linters. He will update the style guide to reflect the proposed changes and we will then have a vote on the list. He will also likely do it on the new 3.11 work so that it all comes together as one thing, rather than doing it on the main and then trying to merge.
+
+### "Round of Design" idea from back in May
+
+Duck would still love to do this but has not had much time to engage on it yet. Did some minimal inital outreach but no bites yet. Seems like we can kick this to winter and revisit then, but the general priorities for this item remain:
+
+A better "Walk up" experience so to speak, the goal is a cleaner UI
+
+* screens that mock up what the catalog should look like,
+* how the grid should present itself, and how the map should interact.
+* Bonus would be a: Cohesive font and color palette. That makes it way into the map as well.
