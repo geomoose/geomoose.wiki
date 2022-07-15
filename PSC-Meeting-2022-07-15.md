@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-05-20
 
 ### Attending
-theduckylittle, blammo, jmckenna, tchaddad, klassenjs
+blammo, jmckenna, tchaddad, klassenjs, theduckylittle, EliL
 
 ### Agenda
 
@@ -22,7 +22,7 @@ Jeff calls attention to upcoming PROJ_LIB versus PROJ_DATA changes:
 https://github.com/OSGeo/PROJ/pull/3253
 
 
-### Upcoming 3.11 (!!)
+### Upcoming 3.11 (maybe this is really 4.0?)
 
 Big changes:
 -  Migrating to the latest versions of React & Family. React 18 actually better supports our "multi root" or "multi portal" model of working with DOM trees.
@@ -36,6 +36,6 @@ That query refactor will also, or should mostly, eliminate the various service->
 This will also make it so that filters set in the grid are honored on the map and in the results list.
 And so far, Duck hasn't had to change a single line of code in app.js to make it work. Or any of the services.
 
-
+There was some discussion about setting up a new branch on demo.geomoose.org, and how best to do that.
 
 
