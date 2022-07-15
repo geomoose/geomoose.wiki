@@ -22,6 +22,8 @@ This makes the remaining 2022 meeting dates would tentatively be as follows:
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 
+* [PSC-Meeting-2022-09-16](PSC-Meeting-2022-09-16)
+* _No August June 2022 meeting planned due to conflict with FOSS4G_
 * [PSC-Meeting-2022-07-15](PSC-Meeting-2022-07-15)
 * _June 2022 meeting was cancelled_
 * [PSC-Meeting-2022-05-20](PSC-Meeting-2022-05-20)
