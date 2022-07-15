@@ -13,5 +13,29 @@ theduckylittle, blammo, jmckenna, tchaddad, klassenjs
 
 ***
 
+### Release of 3.10, followup
+
+3.10 was pretty small changeset wise, and there are 2 bugs remaining. A 3.10.1 will likely be ready next week to resolve those.
+Jeff has added 3.10 to the MS4W base installer
+
+Jeff calls attention to upcoming PROJ_LIB versus PROJ_DATA changes:
+https://github.com/OSGeo/PROJ/pull/3253
+
+
+### Upcoming 3.11 (!!)
+
+Big changes:
+-  Migrating to the latest versions of React & Family. React 18 actually better supports our "multi root" or "multi portal" model of working with DOM trees.
+- Then adopted the Redux Toolkit which makes some opinionated changes to the way redux actions work but it eliminates a lot of repetitive code and makes asynchronous actions work better.
+- That enabled me to re-work how the query subsystem works (aka, the Service Manager). Almost all of the query-related code is now OUT of the map and isolated into smaller more testable bits.
+- I got real froggy and updated the "waiting state" of the ServiceManager and now has an animated SVG geomoose logo that "jumps" while loading your results. :')
+
+See https://github.com/theduckylittle/gm3/pull/3 for some details
+
+That query refactor will also, or should mostly, eliminate the various service->service->service issues with changing tools.
+This will also make it so that filters set in the grid are honored on the map and in the results list.
+And so far, Duck hasn't had to change a single line of code in app.js to make it work. Or any of the services.
+
+
 
 
