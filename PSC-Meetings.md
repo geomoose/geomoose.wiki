@@ -11,11 +11,11 @@ This makes the remaining 2022 meeting dates would tentatively be as follows:
 
 |Date |Topics to plan for 
 --- | --- 
-|May 20th|MapServer 8 ?|
+|May 20th|...|
 |June 17th|_**Meeting cancelled**_|
 |July 15th|Discussion of 3.11/4.0|
 |August 19th|Conflicts with SOTM and FOSS4G - NO Meeting in August|
-|September 16th|...|
+|September 16th|MapServer 8 !|
 |October 21th|...|
 |November 18th|OSGeo typically would need 2022 budget submitted by early December|
 |December 16th|...|
