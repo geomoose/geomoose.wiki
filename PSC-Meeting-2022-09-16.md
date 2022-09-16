@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-07-15
 
 ### Attending
-TBD
+Brentfraser, jmckenna, klassenjs, theduckylittle, tchaddad
 
 ### Agenda
 
