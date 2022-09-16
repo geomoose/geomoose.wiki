@@ -46,7 +46,7 @@ Duck thinks Features API would be a good add, and relatively simple, but we need
 
 So overall, this is on the radar, and plenty of PSC +1 support expressed
 
-jmckenna also forwards this link: https://eccc-msc.github.io/open-data/msc-geomet/readme_en/ for general interest
+BrentFraser also forwards this link: https://eccc-msc.github.io/open-data/msc-geomet/readme_en/ for general interest
 
 ### Side discussion on STAC and MapServer 8
 
