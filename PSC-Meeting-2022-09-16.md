@@ -36,13 +36,13 @@ There are a few feature requests to finish up, and they will be addressed in thi
 
 And all of this comes without needing to change anything in app.js or mapbook.xml
 
-BrentFraser asks if any changes are needed for the user doc, and duck mentions that It would probably be good to add some additional how-tos: e.g. there is a new loading screen for services written in a way to make it so it can be overriden by the user. At least, that was the intention and it would be good to follow through on that and make sure that users know what can be done with this capability...
+- BrentFraser asks if any changes are needed for the user doc, and duck mentions that It would probably be good to add some additional how-tos: e.g. there is a new loading screen for services written in a way to make it so it can be overriden by the user. At least, that was the intention and it would be good to follow through on that and make sure that users know what can be done with this capability...
 
 ### OGCAPI Support
 
-Jmckenna asks if there are any thoughts on consuming the new OGCAPI: Features (WFS3) now coming out of MapServer 8.0 ?  Asks that we please keep that on back burner (especially as there may be a big bug in it now, when using database connections [there is a ticket for that] ).  Good to mention here, as lots using GeoMoose as their front-end for MapServer.
+- Jmckenna asks if there are any thoughts on consuming the new OGCAPI: Features (WFS3) now coming out of MapServer 8.0 ?  Asks that we please keep that on back burner (especially as there may be a big bug in it now, when using database connections [there is a ticket for that] ).  Good to mention here, as lots using GeoMoose as their front-end for MapServer.
 
-Duck thinks Features API would be a good add, and relatively simple, but we need to see if OL has a CQL translator for the filters. If not it's a bit larger scope of work.
+- Duck thinks Features API would be a good add, and relatively simple, but we need to see if OL has a CQL translator for the filters. If not it's a bit larger scope of work.
 
 So overall, this is on the radar, and plenty of PSC +1 support expressed
 
@@ -60,7 +60,7 @@ BrentFraser also forwards this link: https://eccc-msc.github.io/open-data/msc-ge
 
 ### Code style changes
 
-Duck says he needs to write a proposal. Duck barely sleeps and his todo list length doesn't seem to change. Duck still needs to write the proposal to adopt prettier.
+- Duck says he needs to write a proposal. Duck barely sleeps and his todo list length doesn't seem to change. Duck still needs to write the proposal to adopt prettier.
 
 ### FOSS4G 2022 reports if any...
 
