@@ -64,4 +64,8 @@ Duck says he needs to write a proposal. Duck barely sleeps and his todo list len
 
 ### FOSS4G 2022 reports if any...
 
-TBD
+For MapServer tidbits see:
+- https://lists.osgeo.org/pipermail/mapserver-dev/2022-August/016859.html
+- https://lists.osgeo.org/pipermail/mapserver-dev/2022-August/016865.html
+
+duck mentions being interested in  Ivan's efforts with Gleo
