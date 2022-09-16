@@ -11,7 +11,7 @@ BrentFraser, jmckenna, klassenjs, theduckylittle, tchaddad
 * Any 3.10 followup
 * Upcoming 3.11 (Is this officially 4.0?)
 * OGCAPI Support
-* Side discussion on STAC and Mapserver 8
+* Side discussion on STAC and MapServer 8
 * Code style changes
 * FOSS4G 2022 reports if any...
 
@@ -48,7 +48,7 @@ So overall, this is on the radar, and plenty of PSC +1 support expressed
 
 jmckenna also forwards this link: https://eccc-msc.github.io/open-data/msc-geomet/readme_en/ for general interest
 
-### Side discussion on STAC and Mapserver 8
+### Side discussion on STAC and MapServer 8
 
 * duck asks: Will MapServer list raster layers as STAC yet?
 * klassenjs: Off the wall, It'd be nice to be able to add a layer to GeoMoose from STAC.
@@ -60,7 +60,7 @@ jmckenna also forwards this link: https://eccc-msc.github.io/open-data/msc-geome
 
 ### Code style changes
 
-TBD
+Duck says he needs to write a proposal. Duck barely sleeps and his todo list length doesn't seem to change. Duck still needs to write the proposal to adopt prettier.
 
 ### FOSS4G 2022 reports if any...
 
