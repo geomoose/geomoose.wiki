@@ -25,6 +25,8 @@ Lots of exciting stuff: all the major libraries have been upgraded to nearly the
 
 It adds some major internal fixes and simplifications: The entire layer-query stack has been rewritten to be a substantially simpler, more understandable to read, and more consistent. We're using redux-toolkit now to standardize how actions and reducers are structured. It reduced 100s of lines of broiler plate *and* efficiently enabled us to use selectors (a redux "cached" query). Those selectors let the map, grid, and list of features now have a single source of truth for what should be rendered based on the users filters.
 
+The grid gets a bunch of improvements but the biggest one is virtualization. That means only the feature visible in the rows are rendered. It's like a 100x faster to render especially on larger datasets.
+
 Items like the sort issue reported here https://github.com/geomoose/gm3/issues/740 are definitely fixed in the 3.11 branch.
 
 ### Code style changes
