@@ -27,6 +27,10 @@ It adds some major internal fixes and simplifications: The entire layer-query st
 
 The grid gets a bunch of improvements but the biggest one is virtualization. That means only the feature visible in the rows are rendered. It's like a 100x faster to render especially on larger datasets.
 
+Lots of little CSS tweaks to make things more consistent and a new better "loading" screen for service results.
+
+There are a few feature requests to finish up, and theey will be addressed in this branch.
+
 Items like the sort issue reported here https://github.com/geomoose/gm3/issues/740 are definitely fixed in the 3.11 branch.
 
 ### Code style changes
