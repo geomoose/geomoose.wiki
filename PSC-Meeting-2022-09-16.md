@@ -10,6 +10,8 @@ BrentFraser, jmckenna, klassenjs, theduckylittle, tchaddad
 
 * Any 3.10 followup
 * Upcoming 3.11 (Is this officially 4.0?)
+* OGCAPI Support
+* Side discussion on STAC and Mapserver 8
 * Code style changes
 * FOSS4G 2022 reports if any...
 
@@ -40,7 +42,21 @@ BrentFraser asks if any changes are needed for the user doc, and duck mentions t
 
 Jmckenna asks if there are any thoughts on consuming the new OGCAPI: Features (WFS3) now coming out of MapServer 8.0 ?  Asks that we please keep that on back burner (especially as there may be a big bug in it now, when using database connections [there is a ticket for that] ).  Good to mention here, as lots using GeoMoose as their front-end for MapServer.
 
-Duck thinks Features API would be a good add, and relatively simple, but we need to see if OL has a CQL translator for the filters.
+Duck thinks Features API would be a good add, and relatively simple, but we need to see if OL has a CQL translator for the filters. If not it's a bit larger scope of work.
+
+So overall, this is on the radar, and plenty of PSC +1 support expressed
+
+jmckenna also forwards this link: https://eccc-msc.github.io/open-data/msc-geomet/readme_en/ for general interest
+
+### Side discussion on STAC and Mapserver 8
+
+* duck asks: Will MapServer list raster layers as STAC yet?
+* klassenjs: Off the wall, It'd be nice to be able to add a layer to GeoMoose from STAC.
+* klassenjs: MapServer would need a lot of additional information to fully fill in a STAC item.
+* duck clarifies: for GM, being able to do <group title="whatever" type="stac-catalog" src="[stac url]"> would be an increasingly useful feature. There would still be some limits on what we could support. Some STAC catalogs are just locations of COGs. And we don't do direct COG streaming for a variety of really good reasons.
+* jmckenna observes that COG-MapServer questions are increasing in frequency, so demand is there
+* klassenjs observes  it would be nice to at least detect WMS resource links in a stac item. It could be a real mess reading the whole stac catalog at startup too.  I've got stac catalogs with 10,000s of items that are several levels deep.
+* duck mentions that The "importing a catalog with 10k items" is a risk factor for the admin. COG preview in stac-browser performance is exactly why I don't want to add it to GeoMoose. I've done a few TIFF-in-the-browser implementations and it has been a rough-experience at best. CPU fan / system locking at worst.
 
 ### Code style changes
 
