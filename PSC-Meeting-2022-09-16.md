@@ -8,20 +8,24 @@ Brentfraser, jmckenna, klassenjs, theduckylittle, tchaddad
 
 ### Agenda
 
-* Any 3.10.1 followup
+* Any 3.10 followup
 * Upcoming 3.11 (Is this officially 4.0?)
 * Code style changes
 * FOSS4G 2022 reports if any...
 
 ***
 
-### Any 3.10.1 followup
+### Any 3.10 followup
 
-TBD
+theduckylittle did an unadvertised 3.10.1 release that resolved a few lingering 3.10 bugs. jmckenna will be adding 3.10.1 to ms4w page. Many other good issues recently submitted by chughes will also be addressed but likely in 3.11
 
 ### Upcoming 3.11 (Is this officially 4.0?)
 
-TBD
+Lots of exciting stuff: all the major libraries have been upgraded to nearly their latest versions. OpenLayers was on 6.14 and will need revisited as there were breaking changes in 6.15 (but 7.x is closely related to 6.15 so it shouldn't be a big jump to get to there).
+
+It adds some major internal fixes and simplifications: The entire layer-query stack has been rewritten to be a substantially simpler, more understandable to read, and more consistent. We're using redux-toolkit now to standardize how actions and reducers are structured. It reduced 100s of lines of broiler plate *and* efficiently enabled us to use selectors (a redux "cached" query). Those selectors let the map, grid, and list of features now have a single source of truth for what should be rendered based on the users filters.
+
+Items like the sort issue reported here https://github.com/geomoose/gm3/issues/740 are definitely fixed in the 3.11 branch.
 
 ### Code style changes
 
