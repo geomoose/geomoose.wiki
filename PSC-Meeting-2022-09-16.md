@@ -29,9 +29,10 @@ The grid gets a bunch of improvements but the biggest one is virtualization. Tha
 
 Lots of little CSS tweaks to make things more consistent and a new better "loading" screen for service results.
 
-There are a few feature requests to finish up, and theey will be addressed in this branch.
-
 Items like the sort issue reported here https://github.com/geomoose/gm3/issues/740 are definitely fixed in the 3.11 branch.
+There are a few feature requests to finish up, and they will be addressed in this branch. 
+
+And all of this comes without needing to change anything in app.js or mapbook.xml
 
 ### Code style changes
 
