@@ -14,6 +14,7 @@ TBD
     * Adopted with PSC support by Dan, Tanya, Jim, Brent, and Eli
 * Use some of our existing budget to complete work
     * Eli proposed $1,000 to Jim for sys admin work, reviews, and pipeline work, $500 to Jeff for packaging, $500 to Brent for documentation (and service testing), and $500 to Dan for documentation. 
+    * Motion passed with support by Tanya, Dan, Jim, Brent and Eli.  (People abstained on votes pertaining to themselves)
 
 
 ***
