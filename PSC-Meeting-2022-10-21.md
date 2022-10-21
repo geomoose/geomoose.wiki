@@ -8,7 +8,7 @@ TBD
 
 ### Agenda
 
-* Upcoming 3.11 (Is this officially 4.0?)
-* Start thinking about 2023 (budget, etc)
+* Upcoming 3.11 (Is this 4.0?)
+* Start thinking about 2023 budget, etc
 
 ***
