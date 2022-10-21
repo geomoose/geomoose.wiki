@@ -6,7 +6,7 @@ https://web.libera.chat/?channels=#geomoose
 ### Attending
 TBD
 
-### Agenda
+### Agenda (and Minutes)
 
 * Upcoming 3.11 (Is this 4.0?)
 * Start thinking about 2023 budget, etc
