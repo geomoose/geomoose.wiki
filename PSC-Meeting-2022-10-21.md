@@ -24,7 +24,7 @@ We need to take a vote on the spending for 2022, and also propose a new budget f
 
 * Discussion of 2023 Budget:
     * ducky notes that we never were able to match for a designer in 2022, so we will push that option forward into 2023 as a goal
-    * general breakout for OSGeo funds for 2023 might be ,500 project expenses, 00 doc writing, and 00 group work session/code sprint/conference
+    * general breakout for OSGeo funds for 2023 might be 1,500 project expenses, 500 doc writing, and 500 group work session/code sprint/conference
     * We also have some funds over at SharedGeo, and these would be the funds we might use for a designer
 * 2023 Budget Proposal & vote
     * Tanya proposed adopting the same budget as 2022, $2,500. 
