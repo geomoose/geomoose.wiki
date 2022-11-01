@@ -16,10 +16,11 @@ This makes the remaining 2022 meeting dates would tentatively be as follows:
 |September 16th|MapServer 8 !|
 |October 21th|Start thinking about 2023?|
 |November 18th|OSGeo typically would need 2022 budget submitted by early December|
-|December 16th|...|
+|December 16th|Holiday party???|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 
+* [PSC-Meeting-2022-11-18](PSC-Meeting-2022-11-18)
 * [PSC-Meeting-2022-10-21](PSC-Meeting-2022-10-21)
 * [PSC-Meeting-2022-09-16](PSC-Meeting-2022-09-16)
 * _No August 2022 meeting planned due to conflict with FOSS4G_
