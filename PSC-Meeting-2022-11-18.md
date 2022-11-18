@@ -8,6 +8,8 @@ jmckenna, klassenjs, Elii, tchaddad
 
 ### Agenda
 
-* U
+* Cofirmation of 2022 budget expenditures
+* Other topics as needed
+* Do we need a December meeting?
 
 ***
