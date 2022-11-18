@@ -28,3 +28,5 @@ Jmckenna announced that he has been asked to give a short MapServer virtual talk
 ### December meeting
 
 Currently scheduled for December 16th, we decided that this meeting is not critical, so have hereby cancelled the December meeting, see you all in January 2023!
+
+Meeting Adjourned 11:20am PST
