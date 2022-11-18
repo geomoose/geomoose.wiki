@@ -13,10 +13,10 @@ This makes the remaining 2022 meeting dates would tentatively be as follows:
 --- | --- 
 |January 20th, 2023|Happy New Year!|
 |February 17th, 2023|???|
-|March 17th, 2023|Please wear green to this meeting|
+|March 17th, 2023|_Please wear green to this meeting_|
 |April 21st, 2023|???|
 |May 19th, 2023|???|
-|June 16th, 2023|???|
+|June 16th, 2023|FOSS4G happens in June 2023 - see https://2023.foss4g.org/schedule/ |
 |July 21st, 2023 |???|
 |August 18th|??? |
 |September 15th|???|
