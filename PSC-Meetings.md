@@ -21,7 +21,7 @@ This makes the remaining 2022 meeting dates would tentatively be as follows:
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 
 * [PSC-Meeting-2023-01-20](PSC-Meeting-2023-01-20)
-* _No December meeting, see you in the New Year!
+* _No December meeting, see you in the New Year!_
 * [PSC-Meeting-2022-11-18](PSC-Meeting-2022-11-18)
 * [PSC-Meeting-2022-10-21](PSC-Meeting-2022-10-21)
 * [PSC-Meeting-2022-09-16](PSC-Meeting-2022-09-16)
