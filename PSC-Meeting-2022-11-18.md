@@ -23,6 +23,8 @@ BrentFraser is also ok with the funding plan. This means that Eli can move ahead
 
 No other topics raised
 
+Jmckenna announced that he has been asked to give a short MapServer virtual talk for FOSS4G-Thailand, at an ungodly hour next week. His slides already include GeoMooose so he will be sure to promote it then!
+
 ### December meeting
 
 Currently scheduled for December 16th, we decided that this meeting is not critical, so have hereby cancelled the December meeting, see you all in January 2023!
