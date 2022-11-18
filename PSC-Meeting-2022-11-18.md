@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-10-21
 
 ### Attending
-jmckenna, klassenjs, Elii, tchaddad
+jmckenna, klassenjs, Elii, tchaddad, blammo
 
 ### Agenda
 
@@ -13,3 +13,16 @@ jmckenna, klassenjs, Elii, tchaddad
 * Do we need a December meeting?
 
 ***
+
+### Confirmation of 2022 budget expenditures
+
+Jmckenna was not present last month, but we used this time to confirm that he is ok with the 2022 budget allocation we arrived at in October. 
+BrentFraser is also ok with the funding plan. This means that Eli can move ahead with sending our spending request to the OSGeo Treasurer
+
+### Other topics as Needed
+
+No other topics raised
+
+### December meeting
+
+Currently scheduled for December 16th, we decided that this meeting is not critical, so have hereby cancelled the December meeting, see you all in January 2023!
