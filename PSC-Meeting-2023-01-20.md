@@ -20,6 +20,9 @@ https://web.libera.chat/?channels=#geomoose
 
 
 ### Update on last year's budget expenditures (Eli)
+
+Last year's budget expenditures (2500) went  to contributors for various work. 
+
 ### 2023 budget request
 ### Review meeting schedule and topics
 ### Review project functions
