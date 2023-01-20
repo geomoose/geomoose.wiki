@@ -23,6 +23,7 @@ https://web.libera.chat/?channels=#geomoose
 ### 2023 budget request
 ### Review meeting schedule and topics
 ### Review project functions
+### Roadmap check-in
 ### Other topics as needed
 
 
