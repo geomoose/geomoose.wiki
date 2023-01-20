@@ -48,15 +48,15 @@ We have an issues list but no formal roadmap. jmckenna reminds us all to keep mi
 Discussion on things that could be added:
 - go through our old wiki/website/etc and delete or at least mark as outdated things that are out of date.
 - geoserver integration (GeoServer integration work probably deserves an issue with maybe a checklist in it)
--  More testing and more docs as always
-- testing with Selenium IDE / pytest
+- demo of OGC-API and STAC capabilities of Mapserver 8
+- More testing and more docs as always
+
 
 published Roadmap: we need to just make sure outdated stuff is marked as such or deleted.
 
 ### Other topics as needed
-- Browser testing
+- Browser testing --> brent has been testing with Selenium IDE / pytest
 - MapServer 8 changes that might improve GM interactions
 - updating the Editing demo (served by Jeff)
-
 
 Meeting Adjourned ##:##am PST
