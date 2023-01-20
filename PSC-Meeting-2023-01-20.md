@@ -46,8 +46,9 @@ People seem to think things are going well, so we will keep doing what we are do
 We have an issues list but no formal roadmap. jmckenna reminds us all to keep milestones updated as users actually follow these via Github. Also, a reminder that our PSC discussions last year generated a wishlist: https://github.com/geomoose/geomoose/wiki/Glam-and-not-so-Glam-Wishlist-items which we should consider updating from time to time.
 
 Discussion on things that could be added:
-
-
+- go through our old wiki/website/etc and delete or at least mark as outdated things that are out of date.
+- geoserver integration 
+-  More testing and more docs as always
 
 ### Other topics as needed
 
