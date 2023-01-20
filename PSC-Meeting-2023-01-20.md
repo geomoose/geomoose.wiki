@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-11-18
 
 ### Attending
-EliL, jmkenna, klassenjs_, theduckylittle, tchaddad
+EliL, jmkenna, klassenjs_, theduckylittle, tchaddad, brent
 
 ### Agenda
 
@@ -21,9 +21,17 @@ EliL, jmkenna, klassenjs_, theduckylittle, tchaddad
 
 ### Update on last year's budget expenditures (Eli)
 
-Last year's budget expenditures (2500) went  to contributors for various work. Eli completed his work with the OSGeo Treasurer, and wanted to check i to confirm if everyone received payment. Confirmation that theduckylittle has received payment, but jmkenna & klassenjs_ both have not, having been thrown off a little by the Paypal or ACH options. EliL encourages folks to check into other payment options from OSGeo.  It's likely they can cut a check if needed.  If anyone doesn't want to receive payment due to type, we can provide that feedback but we should also update our records. 
+Last year's budget expenditures (2500) went  to contributors for various work. Eli completed his work with the OSGeo Treasurer, and wanted to check i to confirm if everyone received payment. Confirmation that theduckylittle has received payment, but jmckenna & klassenjs_ both have not, having been thrown off a little by the Paypal or ACH options. EliL encourages folks to check into other payment options from OSGeo.  It's likely they can cut a check if needed.  If anyone doesn't want to receive payment due to type, we can provide that feedback but we should also update our records. jmckenna comments that check is much better to avoid transfer costs if possible.
 
 ### 2023 budget request
+
+We have requested the same budget as last year ($2,500). Today is the last day to submit anything different. 
+
+See our request here: https://wiki.osgeo.org/wiki/OSGeo_Budget_2023#OSGeo_Projects
+
+
+
+
 ### Review meeting schedule and topics
 ### Review project functions
 ### Roadmap check-in
