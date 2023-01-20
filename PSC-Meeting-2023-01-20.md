@@ -54,7 +54,8 @@ Discussion on things that could be added:
 published Roadmap: we need to just make sure outdated stuff is marked as such or deleted.
 
 ### Other topics as needed
-Browser testing seems to be a an important topic. Also  MapServer 8 changes that might improve GM interactions
+- Browser testing
+- MapServer 8 changes that might improve GM interactions
 
 
 Meeting Adjourned ##:##am PST
