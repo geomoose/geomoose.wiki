@@ -12,6 +12,7 @@ https://web.libera.chat/?channels=#geomoose
 * 2023 budget request https://wiki.osgeo.org/wiki/OSGeo_Budget_2023#OSGeo_Projects (Eli)
 * Review meeting schedule and topics (Tanya, probably)
 * Review project functions ([Dan's email](https://lists.osgeo.org/pipermail/geomoose-psc/2023-January/001020.html) prompted this item - We've all sort of found roles and I think it is mostly working, do we want to review it?) (all)
+* lots of activity the last few weeks - roadmap check in
 * Other topics as needed
 
 
