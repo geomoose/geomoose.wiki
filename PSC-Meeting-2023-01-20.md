@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2022-11-18
 
 ### Attending
-
+EliL, jmkenna, klassenjs_, theduckylittle, tchaddad
 
 ### Agenda
 
@@ -21,7 +21,7 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Update on last year's budget expenditures (Eli)
 
-Last year's budget expenditures (2500) went  to contributors for various work. 
+Last year's budget expenditures (2500) went  to contributors for various work. Eli completed his work with the OSGeo Treasurer, and wanted to check i to confirm if everyone received payment. Confirmation that theduckylittle has received payment, but jmkenna & klassenjs_ both have not, having been thrown off a little by the Paypal or ACH options. EliL encourages folks to check into other payment options from OSGeo.  It's likely they can cut a check if needed.  If anyone doesn't want to receive payment due to type, we can provide that feedback but we should also update our records. 
 
 ### 2023 budget request
 ### Review meeting schedule and topics
