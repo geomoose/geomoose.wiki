@@ -56,6 +56,7 @@ published Roadmap: we need to just make sure outdated stuff is marked as such or
 ### Other topics as needed
 - Browser testing
 - MapServer 8 changes that might improve GM interactions
+- updating the Editing demo (served by Jeff)
 
 
 Meeting Adjourned ##:##am PST
