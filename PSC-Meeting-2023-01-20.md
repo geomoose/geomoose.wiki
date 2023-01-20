@@ -43,6 +43,12 @@ People seem to think things are going well, so we will keep doing what we are do
 
 3.11 has been coming along nicely, there has been quite a bit of testing (thank you Chris!) with more to be done before any release. 
 
+We have an issues list but no formal roadmap. jmckenna reminds us all to keep milestones updated as users actually follow these via Github. Also, a reminder that our PSC discussions last year generated a wishlist: https://github.com/geomoose/geomoose/wiki/Glam-and-not-so-Glam-Wishlist-items which we should consider updating from time to time.
+
+Discussion on things that could be added:
+
+
+
 ### Other topics as needed
 
 
