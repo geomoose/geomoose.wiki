@@ -29,18 +29,20 @@ We have requested the same budget as last year ($2,500). Today is the last day t
 
 See our request here: https://wiki.osgeo.org/wiki/OSGeo_Budget_2023#OSGeo_Projects
 
-
-
+Seems all are ok with the request as submitted, so no changes discussed.
 
 ### Review meeting schedule and topics
 
-Meetin schedule will remain the same, and topics for future meetings will be planned on the wiki
+Meeting schedule will remain the same, and topics for future meetings will be planned on the wiki
 
 ### Review project functions
 
 People seem to think things are going well, so we will keep doing what we are doing
 
 ### Roadmap check-in
+
+3.11 has been coming along nicely, there has been quite a bit of testing (thank you Chris!) with more to be done before any release. 
+
 ### Other topics as needed
 
 
