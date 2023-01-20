@@ -33,7 +33,13 @@ See our request here: https://wiki.osgeo.org/wiki/OSGeo_Budget_2023#OSGeo_Projec
 
 
 ### Review meeting schedule and topics
+
+Meetin schedule will remain the same, and topics for future meetings will be planned on the wiki
+
 ### Review project functions
+
+People seem to think things are going well, so we will keep doing what we are doing
+
 ### Roadmap check-in
 ### Other topics as needed
 
