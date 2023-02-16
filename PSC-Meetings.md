@@ -13,8 +13,8 @@ This makes the remaining 2023 meeting dates would tentatively be as follows:
 --- | --- 
 |January 20th, 2023|Happy New Year!|
 |February 17th, 2023|???|
-|March 17th, 2023|_Please wear green to this meeting_|
-|April 21st, 2023|???|
+|March 17th, 2023|_Shamrocks_|
+|April 21st, 2023|_Earth Day tomorrow_|
 |May 19th, 2023|???|
 |June 16th, 2023|FOSS4G happens in June 2023 - see https://2023.foss4g.org/schedule/ |
 |July 21st, 2023 |???|
@@ -27,6 +27,7 @@ This makes the remaining 2023 meeting dates would tentatively be as follows:
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 
 ### 2023
+* [PSC-Meeting-2023-02-17](PSC-Meeting-2023-02-17)
 * [PSC-Meeting-2023-01-20](PSC-Meeting-2023-01-20)
 ### 2022
 * _No December meeting, see you in the New Year!_
