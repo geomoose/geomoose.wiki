@@ -22,6 +22,9 @@ Did everything get in on time? All good?
 
 ### Roadmap check in (all)
 
-There are milestones for [3.11](https://github.com/geomoose/gm3/issues?q=is%3Aissue+is%3Aclosed+milestone%3A3.11.0), 3.12, 4.0
+Check-in on:
+- [milestones for 3.11](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.11.0), 
+- [milestones for 3.12](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.12.0), 
+- [milestones for 4.0](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A4.0.0)
 
 ### Other Topics (all)
