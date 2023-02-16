@@ -9,12 +9,11 @@ https://web.libera.chat/?channels=#geomoose
 ### Agenda
 
 * Budget check-in (Eli)
-* lots of activity the last few weeks - roadmap check in
-* Other topics as needed
-
+* Roadmap check in (all)
+* Updates on Issues (all)
+* Other topics as needed (all)
 
 ***
-
 
 ### Budget Update (Eli)
 
@@ -22,9 +21,15 @@ Did everything get in on time? All good?
 
 ### Roadmap check in (all)
 
-Check-in on:
-- [milestones for 3.11](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.11.0), 
-- [milestones for 3.12](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.12.0), 
-- [milestones for 4.0](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A4.0.0)
+We got asked about our roadmap, which is not particularly visible. We have a smattering of stuff scattered about in PSC minutes and also the [Glam-and-not-so-Glam-Wishlist-items](https://github.com/geomoose/geomoose/wiki/Glam-and-not-so-Glam-Wishlist-items).
+
+Should we stand up a more concrete roadmap page on the wiki?
+
+### Updates on Issues (all)
+
+Lots of activity the last few weeks - Here is an opportunity to check-in on things:
+- [Issues for 3.11](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.11.0), 
+- [Issues for 3.12](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.12.0), 
+- [Issues for 4.0](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A4.0.0)
 
 ### Other Topics (all)
