@@ -21,7 +21,7 @@ Did everything get in on time? All good?
 
 ### Roadmap check in (all)
 
-We got asked about our roadmap, which is not particularly visible. We have a smattering of stuff scattered about in PSC minutes and also the [Glam-and-not-so-Glam-Wishlist-items](https://github.com/geomoose/geomoose/wiki/Glam-and-not-so-Glam-Wishlist-items).
+[We got asked about our roadmap](https://github.com/geomoose/gm3/issues/759), which is not particularly visible. We have a smattering of stuff scattered about in PSC minutes and also the [Glam-and-not-so-Glam-Wishlist-items](https://github.com/geomoose/geomoose/wiki/Glam-and-not-so-Glam-Wishlist-items).
 
 Should we stand up a more concrete roadmap page on the wiki?
 
