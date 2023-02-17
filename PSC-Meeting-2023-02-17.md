@@ -19,13 +19,15 @@ jmkenna, klassenjs, tchaddad, theduckylittle
 
 Did everything get in on time? All good?
 
+jmckenna and klassenjs both give thumbs-up on their hanging items from last month.
+
 [It's not clear](https://wiki.osgeo.org/wiki/Board_Meeting_2023-01-30) that OSGeo has actually approved [their budget for 2023](https://wiki.osgeo.org/wiki/OSGeo_Budget_2023) yet, but we assume that will happen soon.
 
 ### Roadmap check in (all)
 
 [We got asked about our roadmap](https://github.com/geomoose/gm3/issues/759), which is not particularly visible. We have a smattering of stuff scattered about in PSC minutes and also the [Glam-and-not-so-Glam-Wishlist-items](https://github.com/geomoose/geomoose/wiki/Glam-and-not-so-Glam-Wishlist-items).
 
-Should we stand up a more concrete roadmap page on the wiki?
+Sounds like we can stand up a more concrete roadmap page on the wiki?
 
 ### Updates on Issues (all)
 
@@ -36,10 +38,18 @@ Lots of activity the last few weeks - Here is an opportunity to check-in on thin
 
 For the upcoming 3.11 release, here is the status of the remaining open issues:
 
-#804 - may or may not get fixed for release. It's fiddly to make the decision about what to do when new data is coming but old data is there for the same service.
-
-#794 - we believe this is fixed
+- Issue 804 - may or may not get fixed for release. It's fiddly to make the decision about what to do when new data is coming but old data is there for the same service.
+- Issue 794 - we believe this is fixed
+- Issue 760 - grid hover is fixed in one of theducklittle's local branches
+- Issue 754 - is hereby moved to 3.12
+- Issue 748 - is a documentation ticket, and we have a template based on other work done
+- Issue 747 - has been solved, and can move from 4.0 to 3.11
+- Issue 703 - Is a map bug that is still being hunted down
+- Issue 588 - would ideally be solved when we bring on a designer, but until then, if someone has an opinion  that can be mocked up we can try to implement a shorter-term fix
+- Issue 542 & 772 - are both linked to WFS and need some testing 
 
 ### Other Topics (all)
 
-kalssenjs wants to discuss PR squashing process. lots of discussion with a few main takeaway points:
+kalssenjs wants to discuss about Git workflow. Specifically the PR squashing process. lots of discussion with a few main takeaway points:
+
+- it is easy to get lost in all the rebase-ing as to what has actually changed - especially w.r.t. comments in the PR thread.
