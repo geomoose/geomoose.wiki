@@ -32,4 +32,10 @@ Lots of activity the last few weeks - Here is an opportunity to check-in on thin
 - [Issues for 3.12](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.12.0), 
 - [Issues for 4.0](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A4.0.0)
 
+For the upcoming 3.11 release, here is the status of the remaining open issues:
+
+#804 - may or may not get fixed for release. It's fiddly to make the decision about what to do when new data is coming but old data is there for the same service.
+
+#794 - we believe this is fixed
+
 ### Other Topics (all)
