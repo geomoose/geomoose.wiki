@@ -43,6 +43,8 @@ Other things that would be good include:
 2. OGC Features API support would be cool for editing... but the bespoke implementation (pygeoapi) only does reading and querying.
 3. hire a graphic designer to give us a nicer skin.
 
+Of these Features API could show up in 3.12, but STAC / dynamic catalog support would need to be a 4.0 thing
+
 ### Updates on Issues (all)
 
 Lots of activity the last few weeks - Here is an opportunity to check-in on things:
@@ -72,4 +74,5 @@ kalssenjs wants to discuss about Git workflow. Specifically the PR squashing pro
 
 - it is easy to get lost in all the rebase-ing as to what has actually changed - especially w.r.t. comments in the PR thread.
 - duck's workflow is: git fetch upstream main ; git rebase upstream/main ; (do stuff) ; git push
-- 
+- jim on PR Squash:  prefer the PR to merge - but cleaning up the commit history of the branch before the merge is good which involves rebase/squash but is more nuanced that the squash all thing the github button does
+- duck is fine with us including a merge request when we merge in a PR, but we should enforce only having meaningful commits in the PRs themselves
