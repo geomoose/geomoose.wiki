@@ -43,7 +43,7 @@ Other things that would be good include:
 
 Of these Features API could show up in 3.12, but STAC / dynamic catalog support would need to be a 4.0 thing
 
-Action Item: figure out where this page should live, make it so, point to it from multiple locations
+**Action Item:** _figure out where this page should live, make it so, point to it from multiple locations_
 
 ### Updates on Issues (all)
 
