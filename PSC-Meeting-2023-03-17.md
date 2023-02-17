@@ -5,6 +5,7 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Attending
 
+peeps
 
 ### Agenda
 
