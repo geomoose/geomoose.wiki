@@ -32,21 +32,23 @@ Sounds like we can stand up a more concrete roadmap page on the wiki?
 ### Updates on Issues (all)
 
 Lots of activity the last few weeks - Here is an opportunity to check-in on things:
-- [Issues for 3.11](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.11.0), 
-- [Issues for 3.12](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.12.0), 
+- [Issues for 3.11](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.11.0)
+- [Issues for 3.12](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.12.0)
 - [Issues for 4.0](https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A4.0.0)
 
 For the upcoming 3.11 release, here is the status of the remaining open issues:
 
-- Issue 804 - may or may not get fixed for release. It's fiddly to make the decision about what to do when new data is coming but old data is there for the same service.
-- Issue 794 - we believe this is fixed
-- Issue 760 - grid hover is fixed in one of theducklittle's local branches
-- Issue 754 - is hereby moved to 3.12
-- Issue 748 - is a documentation ticket, and we have a template based on other work done
-- Issue 747 - has been solved, and can move from 4.0 to 3.11
-- Issue 703 - Is a map bug that is still being hunted down
-- Issue 588 - would ideally be solved when we bring on a designer, but until then, if someone has an opinion  that can be mocked up we can try to implement a shorter-term fix
-- Issue 542 & 772 - are both linked to WFS and need some testing 
+- [Issue 804](https://github.com/geomoose/gm3/issues/804) may or may not get fixed for release. It's fiddly to make the decision about what to do when new data is coming but old data is there for the same service.
+- [Issue 794](https://github.com/geomoose/gm3/issues/794) should be reviewed as we believe this is fixed
+- [Issue 760](https://github.com/geomoose/gm3/issues/760) grid hover is fixed in one of theduckylittle's local branches
+- [Issue 754](https://github.com/geomoose/gm3/issues/754) is hereby moved to 3.12
+- [Issue 748](https://github.com/geomoose/gm3/issues/748) is a documentation ticket, and we have a template based on other work done
+- [Issue 747](https://github.com/geomoose/gm3/issues/747) has been solved, and can move from 4.0 to 3.11
+- [Issue 703](https://github.com/geomoose/gm3/issues/703) Is a map bug that is still being hunted down
+- [Issue 588](https://github.com/geomoose/gm3/issues/588) - would ideally be solved when we bring on a designer, but until then, if someone has an opinion  that can be mocked up we can try to implement a shorter-term fix
+- [Issue 542](https://github.com/geomoose/gm3/issues/542) & [Issue 772](https://github.com/geomoose/gm3/issues/772) - are both linked to WFS and need some testing (maybe @brentfraser can take a look?)
+
+Overall this is looking pretty good as we meander towards a 3.11 release
 
 ### Other Topics (all)
 
