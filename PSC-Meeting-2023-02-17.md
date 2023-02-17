@@ -29,7 +29,7 @@ jmckenna and klassenjs both give thumbs-up on their hanging items from last mont
 
 Sounds like we can stand up a more concrete roadmap page on the wiki. The general idea would be that the github issues/milestones are the short term roadmap.  The 4.0 milestone is sort of the long term roadmap, but that starts getting fuzzy.
 
-duck would like to move 4.0 to being more opinionated and "take over the page" a bit more. I don't think we've seen any particular uptake in the ability to embed geomoose in other sites. Neither from support questions on the list or any demos we've seen in the wild. So sliding back into the more-like-2.x-era and grab a bit more of the DOM to ourselves would: 
+duck would like to move 4.0 to being more opinionated and "take over the page" a bit more. We haven't seen any particular uptake in the ability to embed geomoose in other sites. Neither from support questions on the list or any demos we've seen in the wild. So sliding back into the more-like-2.x-era and grab a bit more of the DOM to ourselves would: 
 
 1. Give us more widgets to offer the user since we could prescribe how they're used together. 
 2. Decrease load times because we can render everything in a ReactDOM context. 
@@ -64,7 +64,7 @@ For the upcoming 3.11 release, here is the status of the remaining open issues:
 - [Issue 588](https://github.com/geomoose/gm3/issues/588) - would ideally be solved when we bring on a designer, but until then, if someone has an opinion  that can be mocked up we can try to implement a shorter-term fix
 - [Issue 542](https://github.com/geomoose/gm3/issues/542) & [Issue 772](https://github.com/geomoose/gm3/issues/772) - are both linked to WFS and need some testing (maybe @brentfraser can take a look?)
 
-Overall this is looking pretty good as we meander towards a 3.11 release - issues 703 and 588 bieing the biggest items still needing solutions.  
+Overall this is looking pretty good as we meander towards a 3.11 release - issues 703 and 588 being the biggest items still needing solutions.  
 
 We do also have [Issue 791](https://github.com/geomoose/gm3/issues/791) which is a lot of documentation work to do. tchaddad will take a stab at the re-org part of that issue, and then there will need to be a second pass on figuring out what docs to mark as out-of-date, so that things aren't too confusing...
 
