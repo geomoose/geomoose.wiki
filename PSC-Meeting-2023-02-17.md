@@ -19,6 +19,8 @@ jmkenna, klassenjs, tchaddad, theduckylittle
 
 Did everything get in on time? All good?
 
+[It's not clear](https://wiki.osgeo.org/wiki/Board_Meeting_2023-01-30) that OSGeo has actually approved [their budget for 2023](https://wiki.osgeo.org/wiki/OSGeo_Budget_2023) yet, but we assume that will happen soon.
+
 ### Roadmap check in (all)
 
 [We got asked about our roadmap](https://github.com/geomoose/gm3/issues/759), which is not particularly visible. We have a smattering of stuff scattered about in PSC minutes and also the [Glam-and-not-so-Glam-Wishlist-items](https://github.com/geomoose/geomoose/wiki/Glam-and-not-so-Glam-Wishlist-items).
