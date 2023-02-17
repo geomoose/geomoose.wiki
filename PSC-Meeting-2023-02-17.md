@@ -39,3 +39,5 @@ For the upcoming 3.11 release, here is the status of the remaining open issues:
 #794 - we believe this is fixed
 
 ### Other Topics (all)
+
+kalssenjs wants to discuss PR squashing process. lots of discussion with a few main takeaway points:
