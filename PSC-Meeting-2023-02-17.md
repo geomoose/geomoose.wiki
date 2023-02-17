@@ -76,3 +76,5 @@ kalssenjs wants to discuss about Git workflow. Specifically the PR squashing pro
 - duck's workflow is: git fetch upstream main ; git rebase upstream/main ; (do stuff) ; git push
 - jim on PR Squash:  prefer the PR to merge - but cleaning up the commit history of the branch before the merge is good which involves rebase/squash but is more nuanced that the squash all thing the github button does
 - duck is fine with us including a merge request when we merge in a PR, but we should enforce only having meaningful commits in the PRs themselves
+
+And with that we adjourned @ 11:59 pacifc time. See everyone next month!
