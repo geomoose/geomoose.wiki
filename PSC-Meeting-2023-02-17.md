@@ -48,7 +48,9 @@ For the upcoming 3.11 release, here is the status of the remaining open issues:
 - [Issue 588](https://github.com/geomoose/gm3/issues/588) - would ideally be solved when we bring on a designer, but until then, if someone has an opinion  that can be mocked up we can try to implement a shorter-term fix
 - [Issue 542](https://github.com/geomoose/gm3/issues/542) & [Issue 772](https://github.com/geomoose/gm3/issues/772) - are both linked to WFS and need some testing (maybe @brentfraser can take a look?)
 
-Overall this is looking pretty good as we meander towards a 3.11 release
+Overall this is looking pretty good as we meander towards a 3.11 release - issues 703 and 588 bieing the biggest items still needing solutions.  
+
+We do also have [Issue 791](https://github.com/geomoose/gm3/issues/791) which is a lot of documentation work to do. tchaddad will take a stab at the re-org part of that issue, and then there will need to be a second pass on figuring out what docs to mark as out-of-date, so that things aren't too confusing...
 
 ### Other Topics (all)
 
