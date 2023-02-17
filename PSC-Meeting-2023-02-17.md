@@ -27,8 +27,6 @@ jmckenna and klassenjs both give thumbs-up on their hanging items from last mont
 
 [We got asked about our roadmap](https://github.com/geomoose/gm3/issues/759), which is not particularly visible. The current wiki/web pages we have for roadmap seem out of date. We have a smattering of stuff scattered about in PSC minutes and also the [Glam-and-not-so-Glam-Wishlist-items](https://github.com/geomoose/geomoose/wiki/Glam-and-not-so-Glam-Wishlist-items).
 
-The current wiki/web pages we have for roadmap seem out of date.
-
 Sounds like we can stand up a more concrete roadmap page on the wiki. The general idea would be that the github issues/milestones are the short term roadmap.  The 4.0 milestone is sort of the long term roadmap, but that starts getting fuzzy.
 
 duck would like to move 4.0 to being more opinionated and "take over the page" a bit more. I don't think we've seen any particular uptake in the ability to embed geomoose in other sites. Neither from support questions on the list or any demos we've seen in the wild. So sliding back into the more-like-2.x-era and grab a bit more of the DOM to ourselves would: 
