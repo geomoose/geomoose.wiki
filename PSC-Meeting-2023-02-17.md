@@ -70,11 +70,12 @@ We do also have [Issue 791](https://github.com/geomoose/gm3/issues/791) which is
 
 ### Other Topics (all)
 
-kalssenjs wants to discuss about Git workflow. Specifically the PR squashing process. lots of discussion with a few main takeaway points:
+kalssenjs wants to discuss our Git workflows. Specifically the PR squashing process. Lots of discussion with a few main takeaway points:
 
 - it is easy to get lost in all the rebase-ing as to what has actually changed - especially w.r.t. comments in the PR thread.
 - duck's workflow is: git fetch upstream main ; git rebase upstream/main ; (do stuff) ; git push
 - jim on PR Squash:  prefer the PR to merge - but cleaning up the commit history of the branch before the merge is good which involves rebase/squash but is more nuanced that the squash all thing the github button does
 - duck is fine with us including a merge request when we merge in a PR, but we should enforce only having meaningful commits in the PRs themselves
+- coke vs. pepsi
 
 And with that we adjourned @ 11:59 pacifc time. See everyone [next month](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2023-03-17)!
