@@ -13,7 +13,7 @@ This makes the remaining 2023 meeting dates would tentatively be as follows:
 --- | --- 
 |January 20th, 2023|Happy New Year!|
 |February 17th, 2023|Day before a long weekend in the U.S. (how productive can we be?)|
-|March 17th, 2023|_**Shamrocks and Leprechauns**_|
+|March 17th, 2023|_Shamrocks & Leprechauns_|
 |April 21st, 2023|_Earth Day tomorrow_|
 |May 19th, 2023|???|
 |June 16th, 2023|FOSS4G happens in June 2023 - see https://2023.foss4g.org/schedule/ |
