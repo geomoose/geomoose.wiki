@@ -15,8 +15,7 @@ klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna, BrentFraser
 ***
 
 ### 3.11 release items
-
-xyz
+Last month we check in on 3.11 and there were 10 open issues at the time.  
 
 ### Item 2
 
