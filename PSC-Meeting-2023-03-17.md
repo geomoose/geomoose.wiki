@@ -16,6 +16,9 @@ klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna, BrentFraser
 
 ### 3.11 release items
 Last month we check in on 3.11 and there were 10 open issues at the time.  
+* Two WFS issues remain https://github.com/geomoose/gm3/issues/542 and https://github.com/geomoose/gm3/issues/772
+* Testing is fairly manual on these.  
+
 
 ### Item 2
 
