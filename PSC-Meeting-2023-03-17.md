@@ -5,7 +5,7 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Attending
 
-klassenjs, theduckylittle, EliL
+klassenjs, theduckylittle, EliL, tchaddadd
 
 ### Agenda
 
