@@ -9,12 +9,12 @@ klassenjs, theduckylittle, EliL, tchaddadd
 
 ### Agenda
 
-* Item 1
 * 3.11 release items
+* Item 2
 
 ***
 
-### Item 1
+### 3.11 release items
 
 xyz
 
