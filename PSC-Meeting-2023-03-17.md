@@ -10,7 +10,7 @@ peeps
 ### Agenda
 
 * Item 1
-* Item 2
+* I3.11 release items
 
 ***
 
