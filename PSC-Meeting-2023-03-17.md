@@ -10,7 +10,7 @@ klassenjs, theduckylittle, EliL
 ### Agenda
 
 * Item 1
-* I3.11 release items
+* 3.11 release items
 
 ***
 
