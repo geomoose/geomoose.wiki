@@ -10,7 +10,7 @@ klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna, BrentFraser
 ### Agenda
 
 * 3.11 release items
-* Item 2
+* Docker hub ending free team org
 
 ***
 
