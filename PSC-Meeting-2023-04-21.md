@@ -1,0 +1,23 @@
+https://web.libera.chat/?channels=#geomoose
+
+### Previous Meeting
+  * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2023-03-17
+
+### Attending
+
+klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna, BrentFraser
+
+### Agenda
+
+* Item 1
+* Item 2
+
+***
+
+### Item 1
+* note 1
+* note 2
+
+### Item 2
+* note 1
+* note 2
