@@ -25,3 +25,4 @@ klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna
 * Is STAC or WFS better option?
 * What about metadata link instead (to add datasets to other programs)
 * See also, https://radiantearth.github.io/stac-browser/#/
+* This might be a little site specific and out of the GeoMoose realm
