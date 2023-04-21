@@ -5,11 +5,11 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Attending
 
-klassenjs, theduckylittle, EliL, tchaddadd, jmckenna
+klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna, BrentFraser
 
 ### Agenda
 
-* Item 1
+* Can we identify the critical bugs for 3.11?
 * Item 2
 
 ***
