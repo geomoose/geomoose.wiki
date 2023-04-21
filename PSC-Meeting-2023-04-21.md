@@ -29,4 +29,7 @@ klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna
 * This might be a little site specific and out of the GeoMoose realm
 
 ### GeoMoose DOI
-* 
+* See also, https://lists.osgeo.org/pipermail/projects/2023-April/000353.html
+* jmckenna familiar from MapServer
+*tchaddad will join with jmckenna to work on this
+
