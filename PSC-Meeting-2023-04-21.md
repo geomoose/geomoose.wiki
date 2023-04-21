@@ -10,7 +10,7 @@ klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna, BrentFraser
 ### Agenda
 
 * Can we identify the critical bugs for 3.11?
-* Item 2
+* STAC/WFS catalog generation from GeoMoose
 * GeoMoose DOI 
 * Item 4
 
