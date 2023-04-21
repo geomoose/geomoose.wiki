@@ -11,6 +11,8 @@ klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna, BrentFraser
 
 * Can we identify the critical bugs for 3.11?
 * Item 2
+* GeoMoose DOI 
+* Item 4
 
 ***
 
