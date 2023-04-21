@@ -20,6 +20,8 @@ klassenjs, theduckylittle, EliL, tchaddadd, blammo, jmckenna
 * Open list is short, https://github.com/geomoose/gm3/issues?q=is%3Aissue+milestone%3A3.11.0+is%3Aopen
 * Issues [542](https://github.com/geomoose/gm3/issues/542), [772](https://github.com/geomoose/gm3/issues/772), [809](https://github.com/geomoose/gm3/issues/809) and [824](https://github.com/geomoose/gm3/issues/824) are likely candidates for attention.  Maybe the print issues, [810](https://github.com/geomoose/gm3/issues/810) and [819](https://github.com/geomoose/gm3/issues/819)
 
-### Item 2
-* note 1
-* note 2
+### STAC/WFS catalog generation from GeoMoose
+* Should GeoMoose be generating or consuming this? Different ideas.  If consuming, at the mapbook or user runtime level?
+* Is STAC or WFS better option?
+* What about metadata link instead (to add datasets to other programs)
+* See also, https://radiantearth.github.io/stac-browser/#/
