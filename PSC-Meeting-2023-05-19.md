@@ -30,6 +30,8 @@ Of these we think we can incorporate a wording change to resolve 820 before rele
 
 +1 from klassenjs,  EliL, tchaddadd, BrentFraser, blammo, jmckenna
 
-Given this vote klassenjs will proceed with the release
+Given this vote klassenjs will proceed with the release (following https://github.com/geomoose/gm3-admin/blob/main/howto-new-release.md)
 
 Meeting adjourned 11:43am Pacific
+
+1hr Post- PSC-meeting: release notes are here: [https://www.geomoose.org/releases/3.11.0.html#release](https://www.geomoose.org/releases/3.11.0.html#release) (thank you klassenjs!) 
