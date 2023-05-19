@@ -5,10 +5,13 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Attending
 
-klassenjs,  EliL, tchaddadd, blammo, jmckenna
+klassenjs,  EliL, tchaddadd, BrentFraser
 
 ### Regrets
 theduckylittle
+
+### online, but inactive
+blammo, jmckenna
 
 ### Agenda
 
@@ -21,5 +24,7 @@ theduckylittle
 Jim thinks that we should release what we have as 3.11. There are outstanding issues, but it's been a really long time at this point but what we have is an improvement over 3.10, and we don't want to hold those improvements up forever waiting for perfect.
 
 The following PR's still have open questions, so we would release without them being resolved:
-- [https://github.com/geomoose/gm3/pull/820](https://github.com/geomoose/gm3/pull/820)
-- [https://github.com/geomoose/gm3/pull/787](https://github.com/geomoose/gm3/pull/787)
+- Results Summary: [https://github.com/geomoose/gm3/pull/820](https://github.com/geomoose/gm3/pull/820)
+- Map Source Projection & WFS: [https://github.com/geomoose/gm3/pull/787](https://github.com/geomoose/gm3/pull/787)
+
+
