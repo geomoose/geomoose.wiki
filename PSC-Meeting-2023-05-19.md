@@ -5,13 +5,10 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Attending
 
-klassenjs,  EliL, tchaddadd, BrentFraser
+klassenjs,  EliL, tchaddadd, BrentFraser, blammo, jmckenna
 
 ### Regrets
 theduckylittle
-
-### online, but inactive
-blammo, jmckenna
 
 ### Agenda
 
@@ -27,4 +24,9 @@ The following PR's still have open questions, so we would release without them b
 - Results Summary: [https://github.com/geomoose/gm3/pull/820](https://github.com/geomoose/gm3/pull/820)
 - Map Source Projection & WFS: [https://github.com/geomoose/gm3/pull/787](https://github.com/geomoose/gm3/pull/787)
 
+Of these we think we can incorporate a wording change to resolve 820 before release, but 787 will seed to wait until theduckylittle can do some testing. BrentFraser will add the relevant services to test against to the PR, to make this easier.
+
+### Release vote
+
++1 from klassenjs,  EliL, tchaddadd, BrentFraser, blammo
 
