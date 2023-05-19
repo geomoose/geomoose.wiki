@@ -28,5 +28,8 @@ Of these we think we can incorporate a wording change to resolve 820 before rele
 
 ### Release vote
 
-+1 from klassenjs,  EliL, tchaddadd, BrentFraser, blammo
++1 from klassenjs,  EliL, tchaddadd, BrentFraser, blammo, jmckenna
 
+Given this vote klassenjs will proceed with the release
+
+Meeting adjourned 11:43am Pacific
