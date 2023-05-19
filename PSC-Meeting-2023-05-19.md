@@ -12,8 +12,10 @@ theduckylittle
 
 ### Agenda
 
-* Item 1
-* Item 2
-* Item 3
+* Release of 3.11
 
 ***
+
+### Release of 3.11
+
+Jim thinks that we should release what we have as 3.11. There are outstanding issues, but it's been a really long time at this point but what we have is an improvement over 3.10, and we don't want to hold those improvements up forever waiting for perfect.
