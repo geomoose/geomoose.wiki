@@ -16,7 +16,7 @@ tchaddad, Elil, jmckenna, theduckylitte
      3. https://github.com/geomoose/gm3/issues/818
 * Measure tool improvements:
    * Open question: How should we handle truncated digits? E.g. if we are given three segment lengths of 1.552, 1.554, 1.554, we display 1.55, 1.55, 1.55. Should the total be 4.65 or 4.66?
-* Have done the GeoMoose slides for the OSGeo AGM? https://docs.google.com/presentation/d/1Ev7RrX_L4fmsRPcu36Z1aMgvoRyLdOpY8dH6Pf4FTxE/edit
+* Have we done the GeoMoose slides for the OSGeo AGM? https://docs.google.com/presentation/d/1Ev7RrX_L4fmsRPcu36Z1aMgvoRyLdOpY8dH6Pf4FTxE/edit
 * Google Domains transition will effect Geomoose.*
 * planning for 2nd half of 2023
 * offtopic: is HTTP/2 desirable in our space?
