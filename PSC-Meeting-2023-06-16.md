@@ -39,4 +39,8 @@ Everyone agrees surprises are bad, duck thinks he can see a way forward, will re
 
 ### Measure tool improvements!
 
-Lincoln county is excited about these
+Lincoln county is excited about these. One open question was: How should we handle truncated digits? E.g. if we are given three segment lengths of 1.552, 1.554, 1.554, we display 1.55, 1.55, 1.55. Should the total be 4.65 or 4.66?
+
+the "proper" thing to do with measurements is full precision and round the last one all the while using appropriate units. Everyone seems in agreement on this, so that's where we will go
+
+Other than this, everyone should check the new improvements out - very nice!
