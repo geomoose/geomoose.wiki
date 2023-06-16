@@ -3,9 +3,10 @@ https://web.libera.chat/?channels=#geomoose
 ### Previous Meeting
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2023-05-19
 
+
 ### Attending
 
-xyz
+tchaddad, Elil, jmckenna, theduckylitte
 
 ### Agenda
 
@@ -23,14 +24,6 @@ xyz
 ***
 
 https://web.libera.chat/?channels=#geomoose
-
-### Previous Meeting
-  * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2023-05-19
-
-### Attending
-
-tchaddad, Elil, jmckenna, theduckylitte
-
 
 ### post-Release of 3.11 topics
 
