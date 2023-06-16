@@ -60,7 +60,7 @@ Maybe make a screenshot/dump of the domain in case we have to move it.  The regi
 
 jmckenna is looking for thoughts on this topic (was raised as an MS4W issue). klassenjs is pro http2: Is this a question of if HTTP2 is enabled on our servers or a question of if we've optimized GeoMoose for best loading over HTTP2?. Both! 
 
-If it's not enabled on the *.geomoose.org it is an oversight.
+If it's not enabled on the *.geomoose.org it is an oversight. (This has been checked, and in fact it is enabled on *.geomoose.org...)
 
 The speed and savings aren't as high as advertised but they aren't zero. I usually have it enabled on servers and anything served from a cloud bucket (S3, GCS, Azure) has it enabled.
 
