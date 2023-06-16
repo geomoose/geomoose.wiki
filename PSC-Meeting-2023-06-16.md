@@ -21,6 +21,7 @@ tchaddad, Elil, jmckenna, theduckylitte, klassenjs, blammo
 * GeoMoose slides for the OSGeo AGM? https://docs.google.com/presentation/d/1Ev7RrX_L4fmsRPcu36Z1aMgvoRyLdOpY8dH6Pf4FTxE/edit
 * Google Domains transition will effect Geomoose.*
 * planning for 2nd half of 2023
+* AGM Slides for Local Chapter and GeoMoose.  I edited thema couple of months ago when the call came out, but a couple of things may have changed since then.
 * offtopic: is HTTP/2 desirable in our space?
 * etc
 
