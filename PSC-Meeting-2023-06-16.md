@@ -71,3 +71,5 @@ jmckenna will plan to add http2 to MS4W 5
 ### Next month
 
 Let's think about what we want to get done in the second half of 2023!
+
+Meeting adjourned 11:59AM Pacific time
