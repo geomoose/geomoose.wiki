@@ -58,4 +58,16 @@ Maybe make a screenshot/dump of the domain in case we have to move it.  The regi
 
 ### offtopic: is HTTP/2 desirable in our space?
 
-jmckenna is looking for thoughts on this topic (was raised as an MS4W issue). klassenjs is pro http2: Is this a question of if HTTP2 is enabled on our servers or a question of if we've optimized GeoMoose for best loading over HTTP2?
+jmckenna is looking for thoughts on this topic (was raised as an MS4W issue). klassenjs is pro http2: Is this a question of if HTTP2 is enabled on our servers or a question of if we've optimized GeoMoose for best loading over HTTP2?. Both! 
+
+If it's not enabled on the *.geomoose.org it is an oversight.
+
+The speed and savings aren't as high as advertised but they aren't zero. I usually have it enabled on servers and anything served from a cloud bucket (S3, GCS, Azure) has it enabled.
+
+I'm not sure as much about optimizing for HTTP/2.  I think the general consensus is don't consolidate as much as webpack does by default (1 file) but don't go crazy and leave everything separate either. For apache, it is just (1) having HTTPS already setup and (2) telling it it's ok to use it. (HTTP/3 is a bit of a mess though).
+
+jmckenna will plan to add http2 to MS4W 5
+
+### Next month
+
+Let's think about what we want to get done in the second half of 2023!
