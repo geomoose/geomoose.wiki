@@ -14,6 +14,7 @@ xyz
    * Open question: How should we handle truncated digits? E.g. if we are given three segment lengths of 1.552, 1.554, 1.554, we display 1.55, 1.55, 1.55. Should the total be 4.65 or 4.66?
 * Google Domains transition will effect Geomoose.*
 * planning for 2nd half of 2023
+* offtopic: is HTTP/2 desirable in our space?
 * etc
 
 ***
