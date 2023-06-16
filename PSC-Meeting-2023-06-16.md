@@ -6,7 +6,7 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Attending
 
-tchaddad, Elil, jmckenna, theduckylitte
+tchaddad, Elil, jmckenna, theduckylitte, klassenjs, blammo
 
 ### Agenda
 
