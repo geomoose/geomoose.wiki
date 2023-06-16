@@ -14,7 +14,7 @@ tchaddad, Elil, jmckenna, theduckylitte, klassenjs, blammo
      1.  https://github.com/geomoose/gm3/issues/835
      2.  Mobile
      3. https://github.com/geomoose/gm3/issues/818
-* Measure tool improvements:
+* Measure tool improvements!
    * Open question: How should we handle truncated digits? E.g. if we are given three segment lengths of 1.552, 1.554, 1.554, we display 1.55, 1.55, 1.55. Should the total be 4.65 or 4.66?
 
 * planning for 2nd half of 2023
@@ -30,7 +30,12 @@ https://web.libera.chat/?channels=#geomoose
 
 ### post-Release of 3.11 topics
 
-Error in the desktop demo: https://github.com/geomoose/gm3/issues/835
-Mobile Demo is currently borken
+* Error in the desktop demo: https://github.com/geomoose/gm3/issues/835
+* Mobile Demo is currently broken... duck will take a look
+* Some request for mobile enhancements - tchaddad will add issues to the tracker
+* Elil raises https://github.com/geomoose/gm3/issues/818 for discussion.  theduckylittle: I'm sorta ambivalent. Lazy dev does not want to change the code. Consistency me says "This will require clobbering some events in the life cycle that might make other bugs." UX me says, "I get it.""
+Everyone agrees surprises are bad, duck thinks he can see a way forward, will report back...
 
-Some request for mobile enhancements - tchaddad will add issues to the tracker
+### Measure tool improvements!
+
+Lincoln county is excited about these
