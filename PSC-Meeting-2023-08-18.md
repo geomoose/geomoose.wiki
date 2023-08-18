@@ -6,13 +6,14 @@ https://web.libera.chat/?channels=#geomoose
 
 ### Attending
 klassenjs, Brentfraser, jmckenna, tchaddad, theduckylittle
-
+### Regrets
+EliL
 
 ### Agenda
 
-* Apologies for not hosting a July meeting!
-* new Release? what PRs? (Jim)
-* Docs page on Protocols
+* Apologies for not hosting a July meeting! (tchaddad)
+* new Release? what PRs? (klassenjs)
+* Docs page on Protocols (Brentfraser)
 
 
 ***
