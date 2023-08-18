@@ -5,24 +5,25 @@ https://web.libera.chat/?channels=#geomoose
 
 
 ### Attending
-
+klassenjs, Brentfraser, jmckenna, tchaddad, theduckylittle
 
 
 ### Agenda
 
-* add your items here!
+* Apologies for not hosting a July meeting!
+* new Release? what PRs? (Jim)
 
 
 ***
 
 https://web.libera.chat/?channels=#geomoose
 
-### Item 1
+### Apologies for not hosting a July meeting!
+tchaddad spaced entirely
 
+### new Release? what PRs? (Jim)
 
-### Item 2
-
-etc.
+We could release now with what has already been merged, but #787 is slated for 3.12, do we want to deal with it now?
 
 ### Next month
 
