@@ -15,11 +15,11 @@ This makes the remaining 2023 meeting dates would tentatively be as follows:
 |February 17th, 2023|Day before a long weekend in the U.S. (how productive can we be?)|
 |March 17th, 2023|_Shamrocks & Leprechauns_|
 |April 21st, 2023|_Earth Day tomorrow_|
-|May 19th, 2023|Released GM 3.11!|
+|May 19th, 2023|Released GM 3.11|
 |June 16th, 2023|FOSS4G happens in June 2023 - see https://2023.foss4g.org/schedule/ |
 |July 21st, 2023 |No meeting in July (Happy Summer!)|
 |August 18th|Release of 3.12|
-|September 15th|Some good future planning!|
+|September 15th|Some good future planning|
 |October 20th|???|
 |November 17th|OSGeo Budget requests due|
 |December 15th|Holiday party!|
