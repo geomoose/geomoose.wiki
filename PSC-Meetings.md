@@ -29,6 +29,7 @@ Certain months may have to adjusted if major conflicts arise, but we will try to
 ### 2023
 * [PSC-meeting-2023-09-15](PSC-Meeting-2023-09-15)
 * [PSC-meeting-2023-08-18](PSC-Meeting-2023-08-18)
+* _No July meeting, enjoy summer!_
 * [PSC-Meeting-2023-06-16](PSC-Meeting-2023-06-16)
 * [PSC-Meeting-2023-05-19](PSC-Meeting-2023-05-19)
 * [PSC-Meeting-2023-04-21](PSC-Meeting-2023-04-21)
