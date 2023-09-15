@@ -5,7 +5,7 @@ https://web.libera.chat/?channels=#geomoose
 
 
 ### Attending
-tchaddad
+klassenjs, jmckenna, tchaddad, theduckylittle
 
 ### Regrets
 EliL
