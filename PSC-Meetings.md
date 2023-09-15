@@ -18,7 +18,7 @@ This makes the remaining 2023 meeting dates would tentatively be as follows:
 |May 19th, 2023|Released GM 3.11!|
 |June 16th, 2023|FOSS4G happens in June 2023 - see https://2023.foss4g.org/schedule/ |
 |July 21st, 2023 |No meeting in July (Happy Summer!)|
-|August 18th|??? |
+|August 18th|Release of 3.12|
 |September 15th|???|
 |October 20th|???|
 |November 17th|OSGeo Budget requests due|
@@ -27,6 +27,7 @@ This makes the remaining 2023 meeting dates would tentatively be as follows:
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 
 ### 2023
+* [PSC-meeting-2023-09-15](PSC-Meeting-2023-09-15)
 * [PSC-meeting-2023-08-18](PSC-Meeting-2023-08-18)
 * [PSC-Meeting-2023-06-16](PSC-Meeting-2023-06-16)
 * [PSC-Meeting-2023-05-19](PSC-Meeting-2023-05-19)
