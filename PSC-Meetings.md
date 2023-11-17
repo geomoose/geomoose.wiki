@@ -27,6 +27,7 @@ This makes the remaining 2023 meeting dates would tentatively be as follows:
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 
 ### 2023
+* [PSC-meeting-2023-11-17](PSC-Meeting-2023-11-17)
 * [PSC-meeting-2023-10-20](PSC-Meeting-2023-10-20)
 * [PSC-meeting-2023-09-15](PSC-Meeting-2023-09-15)
 * [PSC-meeting-2023-08-18](PSC-Meeting-2023-08-18)
