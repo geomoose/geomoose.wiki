@@ -9,6 +9,8 @@ tchaddad, jmckenna, klassenjs, theduckylittle
 ### Agenda 
 
 * Budget proposal to OSGEO board for 2024
-* Reminder to get 2023 reimbursements in!
 
 ***
+https://web.libera.chat/?channels=#geomoose
+
+### Budget proposal to OSGEO board for 2024
