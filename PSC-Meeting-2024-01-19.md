@@ -8,12 +8,31 @@ https://web.libera.chat/?channels=#geomoose
 
 ## Agenda 
 
+* Meeting Time / Date revisit for 2024
 * Budget proposal to OSGEO board for 2024
 * Reminder to get 2023 reimbursements in!
 * SharedGeo request from bblammo
 * Registering on discourse
 
 ***
+### Meeting Time / Date revisit for 2024
+The proposed 2024 meeting dates would tentatively be as follows:
+
+|Date |Topics to plan for 
+--- | --- 
+|January 19th, 2024|Happy New Year!|
+|February 16th, 2024|???|
+|March 15th, 2024|???|
+|April 19th, 2024|???|
+|May 17th, 2024|???|
+|June 21st, 2024|???|
+|July 19th, 2024 |???|
+|August 16th, 2024|???|
+|September 20th, 2024|???|
+|October 18th, 2024|???|
+|November 15th, 2024|start thinking about 2024|
+|December 13th, 2024|???|
+
 ### Budget proposal to OSGEO board for 2024
 
 At the December meeting we proposed and agreed (4 PSC members with +1) the following budget for 2024:
