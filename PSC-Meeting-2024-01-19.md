@@ -17,6 +17,11 @@ https://web.libera.chat/?channels=#geomoose
 ### Budget proposal to OSGEO board for 2024
 ### Reminder to get 2023 reimbursements in!
 ### SharedGeo request from bblammo
+
+There is still a SharedGeo fund earmarked for the GeoMoose project available in the amount of $3,126.87.  In an effort to clean up their corporate books SharedGeo would like to formally pass the funds on to the GeoMoose project. It is getting to the point of use it or lose it. The funds can be sent to OSGeo directly. SharedGeo just needs a plan for it’s eventual draw down by the project.
+
+Let's come up with what we want to tell SharedGeo.
+
 ### OSGeo Discourse
 
 OSGeo has set up [discourse.osgeo.org](http://discourse.osgeo.org/), which is now available for any groups wishing to make use of it. Discourse is a forum option, that has been used with good results in the OpenStreetMap community, and has been requested by some as an option from OSGeo for a while as part of lowering the barrier of entry for a new generation. 
