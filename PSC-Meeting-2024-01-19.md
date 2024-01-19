@@ -14,3 +14,7 @@ https://web.libera.chat/?channels=#geomoose
 * Registering on discourse
 
 ***
+### Budget proposal to OSGEO board for 2024
+### Reminder to get 2023 reimbursements in!
+### SharedGeo request from bblammo
+### Registering on Discourse
