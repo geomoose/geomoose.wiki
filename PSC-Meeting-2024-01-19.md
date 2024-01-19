@@ -15,12 +15,28 @@ https://web.libera.chat/?channels=#geomoose
 
 ***
 ### Budget proposal to OSGEO board for 2024
+
+At the December meeting we proposed and agreed (4 PSC members with +1) the following budget for 2024:
+
+* $1,000 to Jim for sys admin work, reviews, and pipeline work
+* $500 to Jeff for packaging
+* $500 to Brent for documentation (and service testing)
+* $500 to Dan for documentation
+* $1,500 for a Code Sprint
+
+We need to follow up and send this information to the OSGeo board, who will be having a budget meeting later this month. 
+The OSGeo proposed budget is here: [OSGeo 2024 Budget wiki](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024)
+It may be sufficient to edit the wiki page and then follow up with an email to the Treasurer?
+
 ### Reminder to get 2023 reimbursements in!
+
+Action Item: everyone who needs reimbursement should coordinate with Eli and submit payment information to OSGeo Treasurer (?)
+
 ### SharedGeo request from bblammo
 
 There is still a SharedGeo fund earmarked for the GeoMoose project available in the amount of $3,126.87.  In an effort to clean up their corporate books SharedGeo would like to formally pass the funds on to the GeoMoose project. It is getting to the point of use it or lose it. The funds can be sent to OSGeo directly. SharedGeo just needs a plan for it’s eventual draw down by the project.
 
-Let's come up with what we want to tell SharedGeo.
+**_Let's come up with what we want to tell SharedGeo._**
 
 ### OSGeo Discourse
 
@@ -30,7 +46,7 @@ Discourse has some ability to function in a mailing list mode, for those who pre
 
 If we want to move our mailing list currently hosted on OSGeo Mailman to OSGeo Discourse, we need to put in a trac ticket – [OSGeo TRAC](https://trac.osgeo.org/osgeo)
 
-#### References
+#### Discourse References
 * [https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8](https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8) 
 * [https://meta.discourse.org/t/set-up-reply-by-email-with-pop3-polling/14003](https://meta.discourse.org/t/set-up-reply-by-email-with-pop3-polling/14003)
 
