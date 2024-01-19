@@ -28,15 +28,17 @@ We need to follow up and send this information to the OSGeo board, who will be h
 The OSGeo proposed budget is here: [OSGeo 2024 Budget wiki](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024)
 It may be sufficient to edit the wiki page and then follow up with an email to the Treasurer?
 
+**_Action Item:_** Notify OSGeo of our 2024 Budget request
+
 ### Reminder to get 2023 reimbursements in!
 
-Action Item: everyone who needs reimbursement should coordinate with Eli and submit payment information to OSGeo Treasurer (?)
+_**Action Item:**_ everyone who needs reimbursement should coordinate with Eli and submit payment information to OSGeo Treasurer (?)
 
 ### SharedGeo request from bblammo
 
 There is still a SharedGeo fund earmarked for the GeoMoose project available in the amount of $3,126.87.  In an effort to clean up their corporate books SharedGeo would like to formally pass the funds on to the GeoMoose project. It is getting to the point of use it or lose it. The funds can be sent to OSGeo directly. SharedGeo just needs a plan for it’s eventual draw down by the project.
 
-**_Let's come up with what we want to tell SharedGeo._**
+**_Action Item:_** Let's come up with what we want to tell SharedGeo.
 
 ### OSGeo Discourse
 
@@ -45,6 +47,8 @@ OSGeo has set up [discourse.osgeo.org](http://discourse.osgeo.org/), which is no
 Discourse has some ability to function in a mailing list mode, for those who prefer to continue mailing list behavior, and posts will appear in the forum, however it's not clear that forum posts will propagate back to the mailing list (may be user opt in only).
 
 If we want to move our mailing list currently hosted on OSGeo Mailman to OSGeo Discourse, we need to put in a trac ticket – [OSGeo TRAC](https://trac.osgeo.org/osgeo)
+
+**_Action Item:_** Decide on what to do about Discourse
 
 #### Discourse References
 * [https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8](https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8) 
