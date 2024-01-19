@@ -21,11 +21,11 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |Date |Topics to plan for 
 --- | --- 
 |January 19th, 2024|Happy New Year!|
-|February 16th, 2024|???|
+|February 16th, 2024|Sprint Planning, Annual Report|
 |March 15th, 2024|???|
 |April 19th, 2024|???|
 |May 17th, 2024|???|
-|June 21st, 2024|???|
+|June 21st, 2024|Revisit Discourse topic|
 |July 19th, 2024 |???|
 |August 16th, 2024|???|
 |September 20th, 2024|???|
