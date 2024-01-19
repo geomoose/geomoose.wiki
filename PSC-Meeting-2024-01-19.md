@@ -12,7 +12,7 @@ https://web.libera.chat/?channels=#geomoose
 * Budget proposal to OSGEO board for 2024
 * Reminder to get 2023 reimbursements in!
 * SharedGeo request from bblammo
-* Registering on discourse
+* Considering Use of OSGeo Discourse
 
 ***
 ### Meeting Time / Date revisit for 2024
@@ -59,7 +59,7 @@ There is still a SharedGeo fund earmarked for the GeoMoose project available in 
 
 **_Action Item:_** Let's come up with what we want to tell SharedGeo.
 
-### OSGeo Discourse
+### Considering Use of OSGeo Discourse
 
 OSGeo has set up [discourse.osgeo.org](http://discourse.osgeo.org/), which is now available for any groups wishing to make use of it. Discourse is a forum option, that has been used with good results in the OpenStreetMap community, and has been requested by some as an option from OSGeo for a while as part of lowering the barrier of entry for a new generation. 
 
