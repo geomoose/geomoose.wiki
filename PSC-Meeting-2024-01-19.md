@@ -16,22 +16,21 @@ https://web.libera.chat/?channels=#geomoose
 
 ***
 ### Meeting Time / Date revisit for 2024
-The proposed 2024 meeting dates would tentatively be as follows:
+The following 2024 meeting dates were tentatively approved:
+* January 19th, 2024
+* February 16th, 2024
+* March 15th, 2024
+* April 19th, 2024
+* May 17th, 2024
+* June 21st, 2024
+* July 19th, 2024
+* August 16th, 2024
+* September 20th, 2024
+* October 18th, 2024
+* November 15th, 2024
+* December 13th, 2024
 
-|Date |Topics to plan for 
---- | --- 
-|January 19th, 2024|Happy New Year!|
-|February 16th, 2024|Sprint Planning, Annual Report|
-|March 15th, 2024|???|
-|April 19th, 2024|???|
-|May 17th, 2024|???|
-|June 21st, 2024|Revisit Discourse topic|
-|July 19th, 2024 |???|
-|August 16th, 2024|???|
-|September 20th, 2024|???|
-|October 18th, 2024|???|
-|November 15th, 2024|start thinking about 2025|
-|December 13th, 2024|???|
+_**Action Item:**_ tchaddad will send out a new reccuring calendar appointment
 
 ### Budget proposal to OSGEO board for 2024
 
