@@ -11,7 +11,7 @@ https://web.libera.chat/?channels=#geomoose
 * Meeting Time / Date revisit for 2024
 * Budget proposal to OSGEO board for 2024
 * Reminder to get 2023 reimbursements in!
-* SharedGeo request from bblammo
+* SharedGeo request from bobb
 * Considering Use of OSGeo Discourse
 
 ***
@@ -53,7 +53,7 @@ It may be sufficient to edit the wiki page and then follow up with an email to t
 
 _**Action Item:**_ everyone who needs reimbursement should coordinate with Eli and submit payment information to OSGeo Treasurer (?)
 
-### SharedGeo request from bblammo
+### SharedGeo request from bobb
 
 There is still a SharedGeo fund earmarked for the GeoMoose project available in the amount of $3,126.87.  In an effort to clean up their corporate books SharedGeo would like to formally pass the funds on to the GeoMoose project. It is getting to the point of use it or lose it. The funds can be sent to OSGeo directly. SharedGeo just needs a plan for it’s eventual draw down by the project.
 
