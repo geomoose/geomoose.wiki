@@ -25,8 +25,10 @@ This makes the remaining 2023 meeting dates would tentatively be as follows:
 |December 15th|Holiday party!|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
-
+### 2024
+* [PSC-meeting-2024-01-19](PSC-Meeting-2024-01-19)
 ### 2023
+* [PSC-meeting-2023-12-08](PSC-Meeting-2023-12-08)
 * [PSC-meeting-2023-11-17](PSC-Meeting-2023-11-17)
 * [PSC-meeting-2023-10-20](PSC-Meeting-2023-10-20)
 * [PSC-meeting-2023-09-15](PSC-Meeting-2023-09-15)
