@@ -30,7 +30,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |August 16th, 2024|???|
 |September 20th, 2024|???|
 |October 18th, 2024|???|
-|November 15th, 2024|start thinking about 2024|
+|November 15th, 2024|start thinking about 2025|
 |December 13th, 2024|???|
 
 ### Budget proposal to OSGEO board for 2024
