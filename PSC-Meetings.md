@@ -5,9 +5,9 @@
 
 ### PSC Meeting Frequency & Pattern
 
-Duck expressed interest in more frequent PSC meetings, of shorter duration, so following this logic, we'll try to establish a new pattern of monthly meetings on 3rd Fridays @ 11am Pacific 1pm Central, 3pm Atlantic
+The PSC meets on 3rd Fridays @ 11am Pacific 1pm Central, 3pm Atlantic
 
-This makes the remaining 2023 meeting dates would tentatively be as follows:
+The proposed 2024 meeting dates would tentatively be as follows:
 
 |Date |Topics to plan for 
 --- | --- 
