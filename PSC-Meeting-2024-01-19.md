@@ -22,10 +22,7 @@ OSGEO has set up [discourse.osgeo.org](http://discourse.osgeo.org/), which is no
 
 If we want to move our mailing list currently hosted on OSGeo Mailman to OSGeo Discourse, we need to put in a trac ticket – [OSGeo TRAC](https://trac.osgeo.org/osgeo)
 
-References:
-- 
-[https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8](https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8)
-- 
+[https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8](https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8) 
 [https://meta.discourse.org/t/set-up-reply-by-email-with-pop3-polling/14003](https://meta.discourse.org/t/set-up-reply-by-email-with-pop3-polling/14003)
 
 
