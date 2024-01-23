@@ -36,10 +36,9 @@ _**Action Item:**_ tchaddad will send out a new reccuring calendar appointment
 
 At the December meeting we proposed and agreed (4 PSC members with +1) the following budget for 2024:
 
-* $1,000 to Jim for sys admin work, reviews, and pipeline work
-* $500 to Jeff for packaging
-* $500 to Brent for documentation (and service testing)
-* $500 to Dan for documentation
+* $1,000 for sys admin work, reviews, and pipeline work
+* $500 for packaging
+* $1,000 for documentation (and service testing)
 * $1,500 for a Code Sprint
 
 We need to follow up and send this information to the OSGeo board, who will be having a budget meeting later this month. 
