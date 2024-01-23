@@ -22,7 +22,7 @@ theduckylittle
 https://web.libera.chat/?channels=#geomoose
 
 ### Budget review of 2023
-The intent of the 2023 budget is to fund some of the routine maintenance and grunt work of the project. In order to do that effectively we need to review what we budgeted for, and then check to see if the work is complete. The approved 2023 budget was as follows:
+The intent of the 2023 budget is to fund some of the routine maintenance and grunt work of the project. In order to do that effectively we need to review what we budgeted for, and then check to see if the work is complete. The approved expenditure 2023 budget was as follows:
 - $1,000 to Jim for sys admin work, reviews, and pipeline work,
 - $500 to Jeff for packaging,
 - $500 to Brent for documentation (and service testing), and
