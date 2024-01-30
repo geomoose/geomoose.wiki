@@ -21,7 +21,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |August 16th, 2024|???|
 |September 20th, 2024|???|
 |October 18th, 2024|???|
-|November 15th, 2024|start thinking about 2024|
+|November 15th, 2024|start thinking about 2024, complete all budget expenditures|
 |December 13th, 2024|???|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
