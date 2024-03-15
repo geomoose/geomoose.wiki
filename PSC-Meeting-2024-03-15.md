@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2023-02-16
 
 ### Attending
-
+theduckylittle, EliL, jmckenna, tchaddad, BrentFraser, klassenjs
 
 ## Agenda 
 
