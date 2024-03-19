@@ -13,8 +13,8 @@ The proposed 2024 meeting dates would tentatively be as follows:
 --- | --- 
 |January 19th, 2024|Happy New Year!|
 |February 16th, 2024|Planning for 2024 activities|
-|March 15th, 2024|Sprint plans get close?|
-|April 19th, 2024|???|
+|March 15th, 2024|Sprint plans get close|
+|April 19th, 2024|Sprint details hopefully getting finalized|
 |May 17th, 2024|???|
 |June 21st, 2024|???|
 |July 19th, 2024 |???|
@@ -26,6 +26,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2024
+* [PSC-meeting-2024-04-19](PSC-Meeting-2024-04-19)
 * [PSC-meeting-2024-03-15](PSC-Meeting-2024-03-15)
 * [PSC-meeting-2024-02-16](PSC-Meeting-2024-02-16)
 * [PSC-meeting-2024-01-19](PSC-Meeting-2024-01-19)
