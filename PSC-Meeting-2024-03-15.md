@@ -36,5 +36,7 @@ Of the above it's most likely that issues with numbers above 799 or 800 are the 
 
 Of the older backlog, one of the more significant ones is the one that relates to jQuery Mobile, which is EOL (we are actually using jQuery slim and bootstrap). There has been little attention to the Mobile app for a while..
 
-#### meeting adjourned 12:03pm pacific time
+***
+
+#### Meeting adjourned 12:03pm pacific time
 Next month's agenda: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-04-19
