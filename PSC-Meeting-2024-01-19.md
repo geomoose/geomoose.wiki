@@ -71,4 +71,6 @@ If we want to move our mailing list currently hosted on OSGeo Mailman to OSGeo D
 * [https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8](https://meta.discourse.org/t/what-is-mailing-list-mode/46008/8) 
 * [https://meta.discourse.org/t/set-up-reply-by-email-with-pop3-polling/14003](https://meta.discourse.org/t/set-up-reply-by-email-with-pop3-polling/14003)
 
+#### Link to Agenda / Notes for next meeting
+https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-02-16
 
