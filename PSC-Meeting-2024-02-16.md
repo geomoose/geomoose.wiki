@@ -22,3 +22,5 @@ Most discussion at this meeting focused on the potential sprint, to see if we co
 
 ### Next month
 This month klassenjs kindly merged https://github.com/geomoose/gm3/pull/851 to address some broken links in one of the demo mapbooks (there are additional similar edits to fix). Next month we will revisit the sprint topic and make some firm commitments, and we will also do an issues sweep on GM 3.12 to address any bugs or other lingering items that are out there. 
+
+#### Link to Agenda / Notes for Next Month: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-03-15
