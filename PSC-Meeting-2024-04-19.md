@@ -10,7 +10,7 @@ klassenjs, EliL, BrentFraser, jmckenna, tchaddad
 
 * Sprint Planning: Dates, Venue & Reservations
 * Sprint Planning: Agenda
-* GitHub Issues prioritization follow-up
+
 
 ***
 ### Sprint Planning: Dates, Venue & Reservations
@@ -30,8 +30,8 @@ Action item: @tchaddad will start a wiki page for the Sprint details so that we 
 
 ### Sprint Planning: Agenda
 
-EliL would like some different chunks of time for different time horizon thinking: immediate release, 5-10 years, 20+ years.  Different scale visioning
+EliL would like some different chunks of time for different time horizon thinking: immediate release, 5-10 years, 20+ years.  Different scale visioning.
 
-### GitHub Issues prioritization follow-up
+@klassenjs and @theduckylittle have some experiments they may be prepared to share for the 1-2 year time horizon
 
-What do we want to do?
+
