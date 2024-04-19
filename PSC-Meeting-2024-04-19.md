@@ -22,8 +22,8 @@ The spaces we have reserved are pretty sizable! If folks have thoughts on partne
 
 ### Sprint Planning: Agenda
 
-asdfghjkl
+What do we want to do?
 
 ### GitHub Issues prioritization follow-up
 
-asdfghjk
+What do we want to do?
