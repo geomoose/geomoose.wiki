@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2023-03-15
 
 ### Attending
-xyz
+klassenjs, EliL, BrentFraser, jmckenna, tchaddad
 
 ## Agenda 
 
@@ -13,3 +13,17 @@ xyz
 * GitHub Issues prioritization follow-up
 
 ***
+### Sprint Planning: Dates, Venue & Reservations
+
+Dates: 12-14 June 2024
+Location: The Mill City Museum, Minneapolis, MN
+
+The spaces we have reserved are pretty sizable! If folks have thoughts on partnering with another project, we can probably accommodate an additional group.
+
+### Sprint Planning: Agenda
+
+asdfghjkl
+
+### GitHub Issues prioritization follow-up
+
+asdfghjk
