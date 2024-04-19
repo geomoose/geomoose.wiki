@@ -22,13 +22,13 @@ We've confirmed dates and a venue for a 2024 GeoMoose Code Sprint:
 
 The spaces we have reserved are pretty sizable. If folks have thoughts on partnering with another project, we can probably accommodate an additional group.
 
-@theduckylittle will likely circulate a form to collect info on who can attend, dietary restrictions, and preferred activities
+@theduckylittle will likely circulate a form next week to collect info on who can attend, dietary restrictions, and preferred activities
 
 We've landed a room for 12 at a rate of $450 for the duration, so we have some additional budget for arranging the remainder of the expenses. We don't have options to scale up the room unfortunately, so what we will probably do is offer any remaining spots up on the users list via a first-come sign-up form.
 
 ### Sprint Planning: Agenda
 
-What do we want to do?
+EliL would like some different chunks of time for different time horizon thinking: immediate release, 5-10 years, 20+ years.  Different scale visioning
 
 ### GitHub Issues prioritization follow-up
 
