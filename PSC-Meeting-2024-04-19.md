@@ -30,7 +30,7 @@ Action item: @tchaddad will start a wiki page for the Sprint details so that we 
 
 ### Sprint Planning: Agenda
 
-EliL would like some different chunks of time for different time horizon thinking: immediate release, 5-10 years, 20+ years.  Different scale visioning.
+@EliL would like some different chunks of time for different time horizon thinking: immediate release, 5-10 years, 20+ years.  Different scale visioning.
 
 @klassenjs and @theduckylittle have some experiments they may be prepared to share for the 1-2 year time horizon
 
