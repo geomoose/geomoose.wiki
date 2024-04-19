@@ -26,6 +26,8 @@ The spaces we have reserved are pretty sizable. If folks have thoughts on partne
 
 We've landed a room for 12 at a rate of $450 for the duration, so we have some additional budget for arranging the remainder of the expenses. We don't have options to scale up the room unfortunately, so what we will probably do is offer any remaining spots up on the users list via a first-come sign-up form.
 
+Action item: @tchaddad will start a wiki page for the Sprint details so that we have a place to stash details as they evolve...
+
 ### Sprint Planning: Agenda
 
 EliL would like some different chunks of time for different time horizon thinking: immediate release, 5-10 years, 20+ years.  Different scale visioning
