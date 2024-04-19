@@ -24,6 +24,8 @@ The spaces we have reserved are pretty sizable. If folks have thoughts on partne
 
 @theduckylittle will likely circulate a form to collect info on who can attend, dietary restrictions, and preferred activities
 
+We've landed a room for 12 at a rate of $450 for the duration, so we have some additional budget for arranging the remainder of the expenses. We don't have options to scale up the room unfortunately, so what we will probably do is offer any remaining spots up on the users list via a first-come sign-up form.
+
 ### Sprint Planning: Agenda
 
 What do we want to do?
