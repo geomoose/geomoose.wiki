@@ -15,8 +15,10 @@ klassenjs, EliL, BrentFraser, jmckenna, tchaddad
 ***
 ### Sprint Planning: Dates, Venue & Reservations
 
-Dates: 12-14 June 2024
-Location: The Mill City Museum, Minneapolis, MN
+We've confirmed dates and a venue for a 2024 GeoMoose Code Sprint:
+
+**Dates:** 12-14 June 2024
+**Location:** The Mill City Museum, Minneapolis, MN
 
 The spaces we have reserved are pretty sizable! If folks have thoughts on partnering with another project, we can probably accommodate an additional group.
 
