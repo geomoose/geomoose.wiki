@@ -34,5 +34,5 @@ EliL would like some different chunks of time for different time horizon thinkin
 
 @klassenjs and @theduckylittle have some experiments they may be prepared to share for the 1-2 year time horizon
 
-@klassenjs's 20+ year vision is for GM to be like that COBOL program that nobody remembers what it does, or where the source is, but if it stops working the entire economy collapses within days.
+20+ year vision is for GM to be like that COBOL program that nobody remembers what it does, or where the source is, but if it stops working the entire economy collapses within days... so that gives us something to work towards (!)
 
