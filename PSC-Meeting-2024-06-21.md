@@ -9,9 +9,11 @@ abc
 ## Agenda 
 
 * Sprint Planning: Dates, Venue, etc
-* Sprint Planning: Agenda
+* Sprint Planning: Agenda Ideas
 
 
 ***
 ### Sprint Planning: Dates, Venue, etc
+
+No @theduckylittle this month, but how do folks feel about a FOSS4GNA sprint option?
 
