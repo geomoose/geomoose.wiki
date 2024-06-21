@@ -9,7 +9,7 @@ klassenjs, BrentFraser, theduckylittle, jmckenna, tchaddad
 ## Agenda 
 
 * Sprint Planning: Dates, Venue & Reservations
-* Sprint Planning: Agenda
+* Sprint Planning: Agenda Ideas
 
 
 ***
@@ -17,7 +17,7 @@ klassenjs, BrentFraser, theduckylittle, jmckenna, tchaddad
 
 The Sprint poll only generated 4 fairly firm attendance commitments, so it looks like scheduling may have been an issue. In addition a new FOSS4GNA was just recently announced for St Louis, MO (see https://www.foss4gna.org/), so there may be other opportunities to get together that are easier. Duck will circulate a new poll with some new date options, and will look into possible use of funds for travel in case that is also a barrier.
 
-### Sprint Planning: Agenda
+### Sprint Planning: Agenda Ideas
 
 Despite not having a sprint date, we brainstormed a few agenda topics that we'd like to explore further:
 
