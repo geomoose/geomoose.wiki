@@ -17,3 +17,6 @@ abc
 
 No @theduckylittle this month, but how do folks feel about a FOSS4GNA sprint option?
 
+### Sprint Planning: Agenda Ideas
+
+We had a good discussion last month - any further ideas on how develop the sprint topics into a productive agenda?
