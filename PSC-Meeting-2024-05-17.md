@@ -1,7 +1,7 @@
 https://web.libera.chat/?channels=#geomoose
 
 ### Previous Meeting
-  * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2023-03-15
+  * Review notes: https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-04-19
 
 ### Attending
 klassenjs, BrentFraser, jmckenna, tchaddad
