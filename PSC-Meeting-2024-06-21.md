@@ -15,13 +15,13 @@ BrentFraser, jmckenna, klassenjs, tchaddad
 ***
 ### Sprint Planning: Dates, Venue, etc
 
-We reviewed who might be thinking of going to the FOSS4GNA event in September. Roll call was as follows:
+We reviewed who might be thinking of going to the FOSS4GNA 2024 event in September. Roll call was as follows:
 - @theduckylittle - was not present at this meeting, but indicated previously on the list that he has a talk accepted
 - @klassenjs - maybe, will be easier to get costs covered if presenting, and still time to submit before June 30th deadline
 - @BrentFraser - no
 - @jmckenna - not sure, most likely not?
 - @tchaddad - working on yes
-Evolving schedule for the FOSS4GNA meeting is available at:
+For those interested in tracking it, the evolving [schedule for the FOSS4GNA 2024 meeting is available on Whova](https://whova.com/embedded/event/yES4SgdEKaaEK0AD6y4YnM1DD3NRWjkPECkzqJQHhCY%3D/)
 
 ### Sprint Planning: Agenda Ideas
 
