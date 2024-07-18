@@ -21,6 +21,7 @@ We reviewed who might be thinking of going to the FOSS4GNA 2024 event in Septemb
 - @BrentFraser - no
 - @jmckenna - not sure, most likely not?
 - @tchaddad - working on yes
+
 For those interested in tracking it, the evolving [schedule for the FOSS4GNA 2024 meeting is available on Whova](https://whova.com/embedded/event/yES4SgdEKaaEK0AD6y4YnM1DD3NRWjkPECkzqJQHhCY%3D/)
 
 ### Sprint Planning: Agenda Ideas
