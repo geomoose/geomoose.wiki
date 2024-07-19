@@ -15,7 +15,7 @@ abc
 ***
 ### Sprint Conversation continued
 
-xyz
+Long with little progress, please fill out poll, https://forms.gle/39A4myz7vyHnwSA68
 
 ### GM4 Discussion
 
