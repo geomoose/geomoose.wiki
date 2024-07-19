@@ -23,4 +23,9 @@ xyz
 
 ### New Matrix option
 
-xyz
+Some replies (maybe thread replies?) don't go to IRC:
+
+![image](https://github.com/user-attachments/assets/9ba7d70e-1465-440b-899b-76711bd2ef34)
+
+![image](https://github.com/user-attachments/assets/2812eebe-61ef-4fd2-8520-2a3e55c11094)
+
