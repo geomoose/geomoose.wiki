@@ -23,11 +23,13 @@ xyz
 
 ### New Matrix option
 
-Seems mostly popular.  
+* Not enough time to get to but had some comments through meeting. 
 
-Matrix attendees are not listed in IRC (all under osgeo-matrix)
+* Seems mostly popular.  
 
-Some replies (maybe thread replies?) don't go to IRC:
+* Matrix attendees are not listed in IRC (all under osgeo-matrix)
+
+* Some replies (maybe thread replies?) don't go to IRC:
 
 ![image](https://github.com/user-attachments/assets/9ba7d70e-1465-440b-899b-76711bd2ef34)
 
