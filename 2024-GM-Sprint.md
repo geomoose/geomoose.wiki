@@ -1,17 +1,17 @@
-## DATES
+## Dates
 Oct 31, Nov 1 (tentative)
 Nov 7, Nov 8 (back up plan)
 
-## LOCATION
+## Location
 
 * Somewhere in MN - theduckylittle to confirm a space
 
-## AGENDA
+## Agenda
 
 * TBD
 
 ***
 
-### AGENDA
+### Agenda
 
 Everything is tentative until confirmed!
