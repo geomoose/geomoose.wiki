@@ -16,7 +16,7 @@ Everything is tentative until confirmed!
 
 * Day 1 AM - TBD
 * Day 1 PM - TBD
-* Day 2 PM - TBD
+* Day 2 AM - TBD
 * Day 2 PM - TBD
 
 ### Possible side-car actvities
