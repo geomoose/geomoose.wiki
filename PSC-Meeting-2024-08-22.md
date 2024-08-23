@@ -10,8 +10,10 @@ jmkenna, klassenjs, tchaddad, theduckylittle, blammo
 
 * Sprint Conversation continued
 
+***
+### Sprint Conversation continued
 
-We tried to narrow dates: week of Oct 7th is out for duck, so checking remaining october and early november with the venue availability in MN. Weeks are dropping due to elections, holidays, etc
+DATES: We tried to narrow dates: week of Oct 7th is out for duck, so checking remaining october and early november with the venue availability in MN. Weeks are dropping due to elections, holidays, etc
 
 we gradually converged on the second half of the week of Oct 28th, so theduckylittle will try to confirm the venue he has access to next week.
 
