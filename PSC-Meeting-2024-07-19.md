@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-06-21](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-06-21 )
 
 ### Attending
-BrentFraser, Chris, EliL, jmkenna, klassenjs, tchaddad, theduckylittle, various unlisted matrix clients.  
+BrentFraser, Chris, EliL, jmckenna, klassenjs, tchaddad, theduckylittle, various unlisted matrix clients.  
 
 ## Agenda 
 
