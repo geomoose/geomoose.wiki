@@ -19,3 +19,6 @@ Everything is tentative until confirmed!
 * Day 2 PM - TBD
 * Day 2 PM - TBD
 
+### Activities
+jmckenna notes that Minny plays Lightning, night of Friday Nov 1st (ice hockey), at home:
+https://www.nhl.com/schedule/2024-11-01/min
