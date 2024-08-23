@@ -1,4 +1,4 @@
-### DATES
+## DATES
 Oct 31, Nov 1 (tentative)
 Nov 7, Nov 8 (back up plan)
 
@@ -11,12 +11,7 @@ Nov 7, Nov 8 (back up plan)
 * TBD
 
 ***
-### DATES
-
-Everything is tentative until confirmed!
-
-### LOCATION
-
-Everything is tentative until confirmed!
 
 ### AGENDA
+
+Everything is tentative until confirmed!
