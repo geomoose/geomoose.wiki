@@ -4,8 +4,11 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-07-18](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-07-18 )
 
 ### Attending
-jmkenna, klassenjs, tchaddad, 
+jmkenna, klassenjs, tchaddad, theduckylittle
 
 ## Agenda 
 
 * Sprint Conversation continued
+
+
+We tried to narrow dates: week of Oct 7th is out for duck, so checking remaining october and early november with the venue availability in MN
