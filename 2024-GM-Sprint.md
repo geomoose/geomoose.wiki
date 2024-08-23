@@ -1,6 +1,6 @@
 ## Dates
-Oct 31, Nov 1 (tentative)
-Nov 7, Nov 8 (back up plan)
+* Oct 31, Nov 1 (tentative)
+* Nov 7, Nov 8 (back up plan)
 
 ## Location
 
