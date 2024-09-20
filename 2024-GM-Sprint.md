@@ -4,7 +4,7 @@
 
 ## Location
 
-* Edina, MN 
+* 6625 W 78th St, Edina, MN 55439
 https://www.openstreetmap.org/query?lat=44.860799&lon=-93.368399#map=17/44.860717/-93.367793&layers=N
 
 Conference area has been reserved! It can actually handle like 50 people. Comes with a projector, tables, chairs, and all those niceties. I was able to get it for 6-8 November for the full days.
@@ -34,5 +34,3 @@ Everything is tentative until confirmed!
 
 ### Possible side-car actvities
 
-jmckenna notes that Minny plays Lightning, night of Friday Nov 1st, at home:
-https://www.nhl.com/schedule/2024-11-01/min
