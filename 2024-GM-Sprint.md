@@ -1,6 +1,6 @@
 ## Dates
-* Oct 31, Nov 1 (tentative)
-* Nov 7, Nov 8 (back up plan)
+* Oct 31, Nov 1 (doubtful)
+* Nov 7, Nov 8 (space available)
 
 ## Location
 
@@ -20,6 +20,6 @@ Everything is tentative until confirmed!
 * Day 2 PM - TBD
 
 ### Possible side-car actvities
-jmckenna notes that Minny plays Lightning, night of Friday Nov 1st, at home:
 
+jmckenna notes that Minny plays Lightning, night of Friday Nov 1st, at home:
 https://www.nhl.com/schedule/2024-11-01/min
