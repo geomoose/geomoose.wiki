@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-08-22](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2024-08-22)
 
 ### Attending
-???
+EliL, BrentFraser, theduckylittle, jmckenna,
 
 ## Agenda 
 
