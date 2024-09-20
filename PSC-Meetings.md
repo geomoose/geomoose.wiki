@@ -18,10 +18,10 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |May 17th, 2024|Re-thinking Sprint timing|
 |June 21st, 2024|Future of GM discussions|
 |July 19th, 2024 |More on GM4|
-|August 22nd, 2024|???|
-|September 20th, 2024|???|
+|August 22nd, 2024|Sprint rescheduling|
+|September 20th, 2024|Sprint detail finalization|
 |October 18th, 2024|???|
-|November 15th, 2024|start thinking about 2025, complete all budget expenditures, submit reimbursement requests!|
+|November 15th, 2024|SPRINT! Also, start thinking about 2025, complete all budget expenditures, submit reimbursement requests!|
 |December 13th, 2024|???|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
