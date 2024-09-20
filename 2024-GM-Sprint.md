@@ -11,7 +11,7 @@ Conference area has been reserved! It can actually handle like 50 people. Comes 
 
 There is a limited cafe on-site for coffees and snacks. We can cater in whatever we want. There is no alcohol policy and we're not so far from the GEOSPAN world headquarters.
 
-Lodging
+## Lodging
 
 The closest hotel is the Doubletree in Bloomington: https://www.hilton.com/en/hotels/mspbsdt-doubletree-bloomington-minneapolis-south/ It's clean, reasonably quiet, but nothing particular "fancy."
 
