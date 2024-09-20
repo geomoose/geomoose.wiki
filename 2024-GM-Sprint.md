@@ -1,6 +1,5 @@
 ## Dates
-* Oct 31, Nov 1 (doubtful)
-* Nov 7, Nov 8 (space available)
+* Nov 7, Nov 8 (dates confirmed)
 
 ## Location
 
