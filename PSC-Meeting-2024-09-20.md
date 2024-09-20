@@ -14,5 +14,6 @@ https://web.libera.chat/?channels=#geomoose
 ### Sprint - finalizing of details??
 
 The evolving wiki page is here:
+https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 
 We need to fill it with more details
