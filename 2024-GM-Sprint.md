@@ -14,6 +14,10 @@ There is a limited cafe on-site for coffees and snacks. We can cater in whatever
 
 The closest hotel is the Doubletree in Bloomington: https://www.hilton.com/en/hotels/mspbsdt-doubletree-bloomington-minneapolis-south/ It's clean, reasonably quiet, but nothing particularly fancy.
 
+## Attending
+Eli (25% likely)
+
+
 ## Agenda
 
 Everything is tentative until confirmed!
