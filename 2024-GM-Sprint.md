@@ -12,7 +12,7 @@ Everything is tentative until confirmed!
 
 ***
 
-### Agenda
+### Possible Sprint Agenda Topics
 
 * Day 1 AM - TBD
 * Day 1 PM - TBD
