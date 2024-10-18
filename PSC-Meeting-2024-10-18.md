@@ -28,7 +28,7 @@ https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 * the 4.0 discussion is really a big fork in the road in terms of support - we have to continue to do a great job on 3.x until 4.x exists and is a viable thing for people to use
 
 
-#### GM niche and use case
+#### GM niche and use cases
 * a changing landscape of many municipal GIS programs doing away with servers?  
 * It seems to be a trend that more governments are doing away with any physical or rented servers in favor of all hosted/cloud solutions.  
 * I think the supporting serverless and having some sort of more user friendly site builder tool are likely in for GM4.
@@ -49,5 +49,7 @@ https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 * The thing GeoMoose can’t do is handle an OpenID type redirect as an auth challenge because it expects an image or GML, not random HTML as a response for a map source
 * Jim has GM on authenticated sites. It tends to work best if the same auth that gets to the GM index.html also authorizes the map sources
 * Yeah, with the layer authentication use case, the one that comes up is a mixed environment where one or more layers may be on an ESRI server. I know some users that may be in that situation. They want to continue to use GeoMoose internally for internal staff, but store a few things in ArcGIS online
+* AGOL auth can be messy.  If they are logged into AGOL first, it might work
+* Some auth is probably solvable, some isn't
 
 
