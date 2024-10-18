@@ -38,3 +38,6 @@ https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 #### More demos/examples
 * Editing app (WFS-T?)
 * mobile (jquery mobile EOL?
+* mobile with bigger screen (tablets, include search, etc)
+* Embedding GM into anotehr page (with or without control)
+
