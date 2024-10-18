@@ -51,5 +51,6 @@ https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 * Yeah, with the layer authentication use case, the one that comes up is a mixed environment where one or more layers may be on an ESRI server. I know some users that may be in that situation. They want to continue to use GeoMoose internally for internal staff, but store a few things in ArcGIS online
 * AGOL auth can be messy.  If they are logged into AGOL first, it might work
 * Some auth is probably solvable, some isn't
+* MapServer level?  Source yes, proxy messy?
 
 
