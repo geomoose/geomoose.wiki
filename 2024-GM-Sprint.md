@@ -28,8 +28,12 @@ Everything is tentative until confirmed!
 
 ***
 
-### Possible Sprint Agenda Topics### Possible Sprint Agenda Topics
 
+### Possible Sprint Prep work
+
+- review existing issues for priority and relevance to sprint topics
+
+### Possible Sprint Agenda Topics
 - GM 3.x vs 4.x niche and use case - is it changing, if so how?
 - GM 4.0 and library changes
 - More demos/examples for 3.x, teasers for 4.x
@@ -37,7 +41,7 @@ Everything is tentative until confirmed!
 - Clarifying authentication - what is and is not possible
 - Documentation improvements / backlog catch up
 
-### Timing (still TBD)
+### Timing (mostly still TBD)
 * Day 1 AM - TBD
 * Day 1 PM - TBD
 
