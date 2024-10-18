@@ -20,7 +20,8 @@ https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 #### documentation improvements
 * there have been a few doc related issues captured in GitHub over the past few years, and they really should make it into the real Docs I think
 
-
+#### issue tracker
+* review of outstanding bugs / issues to see how high priority they might be for fixing in 3.x
 
 #### GM 4.0 and library changes.  
 * Those can have big direction implication.  
