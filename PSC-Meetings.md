@@ -20,12 +20,13 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |July 19th, 2024 |More on GM4|
 |August 22nd, 2024|Sprint rescheduling|
 |September 20th, 2024|Sprint detail finalization|
-|October 18th, 2024|???|
+|October 18th, 2024|Sprint agenda|
 |November 15th, 2024|SPRINT! Also, start thinking about 2025, complete all budget expenditures, submit reimbursement requests!|
 |December 13th, 2024|???|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2024
+* [PSC-meeting-2024-10-18](PSC-Meeting-2024-10-18)
 * [PSC-meeting-2024-09-20](PSC-Meeting-2024-09-20)
 * [PSC-meeting-2024-08-22](PSC-Meeting-2024-08-22)
 * [PSC-meeting-2024-07-19](PSC-Meeting-2024-07-19)
