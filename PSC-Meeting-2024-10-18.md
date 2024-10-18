@@ -17,6 +17,24 @@ https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 The evolving wiki page is here:
 https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 
-#### item 1
+#### documentation improvements
+* there have been a few doc related issues captured in GitHub over the past few years, and they really should make it into the real Docs I think
 
-#### item 2
+
+
+#### GM 4.0 and library changes.  
+* Those can have big direction implication.  
+* one of the bigger things is figuring out what a GeoMoose 4 would look like
+* the 4.0 discussion is really a big fork in the road in terms of support - we have to continue to do a great job on 3.x until 4.x exists and is a viable thing for people to use
+
+
+#### GM niche and use case
+* a changing landscape of many municipal GIS programs doing away with servers?  
+* It seems to be a trend that more governments are doing away with any physical or rented servers in favor of all hosted/cloud solutions.  
+* I think the supporting serverless and having some sort of more user friendly site builder tool are likely in for GM4.
+* A hosting/consulting/cloud option for and around GM could also be useful for agencies that don't want servers
+* lots of GM downloads/installs this month with new MS4W: 300+ so far
+
+#### More demos/examples
+* Editing app (WFS-T?)
+* mobile (jquery mobile EOL?
