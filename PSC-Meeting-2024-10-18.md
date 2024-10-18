@@ -28,7 +28,7 @@ https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 * the 4.0 discussion is really a big fork in the road in terms of support - we have to continue to do a great job on 3.x until 4.x exists and is a viable thing for people to use
 
 
-#### GM niche and use cases
+#### GM niche and use cases (this agenda 2x: 3.x and 4.0+)
 * a changing landscape of many municipal GIS programs doing away with servers?  
 * It seems to be a trend that more governments are doing away with any physical or rented servers in favor of all hosted/cloud solutions.  
 * I think the supporting serverless and having some sort of more user friendly site builder tool are likely in for GM4.
@@ -52,5 +52,6 @@ https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 * AGOL auth can be messy.  If they are logged into AGOL first, it might work
 * Some auth is probably solvable, some isn't
 * MapServer level?  Source yes, proxy messy?
+* New MapServer 8 conf and Feautre API coming too
 
 
