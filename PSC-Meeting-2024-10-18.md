@@ -39,10 +39,15 @@ https://github.com/geomoose/geomoose/wiki/2024-GM-Sprint
 * Editing app (WFS-T?)
 * mobile (jquery mobile EOL?
 * mobile with bigger screen (tablets, include search, etc)
+* mobile location from sensor, not ISP
 * Embedding GM into another page (with or without control)
 
 #### authentication
 * access restricted data
+* browser and W*S authentication
 * related to editing?
+* The thing GeoMoose can’t do is handle an OpenID type redirect as an auth challenge because it expects an image or GML, not random HTML as a response for a map source
+* Jim has GM on authenticated sites. It tends to work best if the same auth that gets to the GM index.html also authorizes the map sources
+* Yeah, with the layer authentication use case, the one that comes up is a mixed environment where one or more layers may be on an ESRI server. I know some users that may be in that situation. They want to continue to use GeoMoose internally for internal staff, but store a few things in ArcGIS online
 
 
