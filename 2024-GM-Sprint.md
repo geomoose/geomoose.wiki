@@ -15,7 +15,7 @@ There is a limited cafe on-site for coffees and snacks. We can cater in whatever
 The closest hotel is the Doubletree in Bloomington: https://www.hilton.com/en/hotels/mspbsdt-doubletree-bloomington-minneapolis-south/ It's clean, reasonably quiet, but nothing particularly fancy.
 
 ## Attending
-theduckylittle, klassenjs, blammo, tchaddad, jmckenna are probably +1, with Chris from Lincoln County a probably (unconfirmed, via EliL), EliL a more tentative, and BrentFraser a no.  Invitations to related projects and RSVPs forthcoming.  
+theduckylittle, klassenjs, blammo, tchaddad, jmckenna are probably +1, with Chris from Lincoln County a probably (unconfirmed, via EliL), EliL is not attending, and BrentFraser a no.  Invitations to related projects and RSVPs forthcoming.  
 
 
 ## Agenda
