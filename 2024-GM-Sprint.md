@@ -29,9 +29,10 @@ Everything is tentative until confirmed!
 ***
 
 
-### Possible Sprint Prep work
+### Pre-Sprint Prep work
 
-- review existing issues for priority and relevance to sprint topics
+- review existing open issues for priority and relevance to sprint topics: 
+https://github.com/geomoose/gm3/issues
 
 ### Possible Sprint Agenda Topics
 - GM 3.x vs 4.x niche and use case - is it changing, if so how?
