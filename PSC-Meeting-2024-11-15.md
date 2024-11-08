@@ -8,6 +8,7 @@ xyz
 
 ## Agenda 
 
+* Revise composition of PSC 
 * Finalize OSGEO Budget request for 2025
 * Finalize GM for OSGEO AGM 
 * Reminder to submit reimbursement requests to OSGEO by the end of the month
