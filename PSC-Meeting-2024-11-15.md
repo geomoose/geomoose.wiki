@@ -13,6 +13,7 @@ xyz
 * Finalize GM Budget for OSGEO AGM 
 * Reminder to submit reimbursement requests to OSGEO by the end of the month
 * Sprint re-cap / highlights / next steps
+* FOSS4G 
 
 ***
 
@@ -22,3 +23,6 @@ https://docs.google.com/presentation/d/1GF2SDBXfEvd3WwvJCVa7ssfLtXnj08w8qF-PUpqw
 
 * OSGEO Budget
 https://wiki.osgeo.org/wiki/OSGeo_Budget_2024
+
+* FOSS4G
+https://2024.foss4g.org/en/schedule/
