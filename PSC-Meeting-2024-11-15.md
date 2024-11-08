@@ -19,3 +19,6 @@ xyz
 * Confirm slate of current PSC members so that we know we always have a quorum for votes 
 * AGM Slide
 https://docs.google.com/presentation/d/1GF2SDBXfEvd3WwvJCVa7ssfLtXnj08w8qF-PUpqwNTg/edit#slide=id.g1fa15ee990_0_0
+
+* OSGEO Budget
+https://wiki.osgeo.org/wiki/OSGeo_Budget_2024
