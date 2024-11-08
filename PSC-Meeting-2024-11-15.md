@@ -9,7 +9,10 @@ xyz
 ## Agenda 
 
 * Finalize OSGEO Budget request for 2025
+* Finalize GM for OSGEO AGM 
 * Reminder to submit reimbursement requests to OSGEO by the end of the month
 * Sprint re-cap / highlights / next steps
 
 ***
+* AGM Slide
+https://docs.google.com/presentation/d/1GF2SDBXfEvd3WwvJCVa7ssfLtXnj08w8qF-PUpqwNTg/edit#slide=id.g1fa15ee990_0_0
