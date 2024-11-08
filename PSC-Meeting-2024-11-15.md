@@ -10,10 +10,12 @@ xyz
 
 * Revise composition of PSC 
 * Finalize OSGEO Budget request for 2025
-* Finalize GM for OSGEO AGM 
+* Finalize GM Budget for OSGEO AGM 
 * Reminder to submit reimbursement requests to OSGEO by the end of the month
 * Sprint re-cap / highlights / next steps
 
 ***
+
+* Confirm slate of current PSC members so that we know we always have a quorum for votes 
 * AGM Slide
 https://docs.google.com/presentation/d/1GF2SDBXfEvd3WwvJCVa7ssfLtXnj08w8qF-PUpqwNTg/edit#slide=id.g1fa15ee990_0_0
