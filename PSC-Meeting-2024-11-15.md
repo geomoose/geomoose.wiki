@@ -18,6 +18,7 @@ Tanya, Jeff, Jim, Eli,
   - Need to review ways to donate to GM
   - Need to have enough account activity for SharedGeo/bank
 * https://geomoose.com/ discussion
+  - At least the FAQ and footer donate links need to be updated
 * Sprint re-cap / highlights / next steps
 * FOSS4G 
 
