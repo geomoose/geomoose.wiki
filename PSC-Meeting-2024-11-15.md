@@ -20,7 +20,7 @@ Tanya, Jeff, Jim, Eli,
 * https://geomoose.com/ discussion
   - At least the FAQ and footer donate links need to be updated
 * Sprint re-cap / highlights / next steps
-* FOSS4G 
+  -3.13 is one result
 
 ***
 
