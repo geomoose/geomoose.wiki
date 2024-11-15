@@ -19,12 +19,13 @@ Tanya, Jeff, Jim, Eli,
   - PSC list followup: will anyone be there in person or online to present or for questions?  
 * Reminder to submit reimbursement requests to OSGeo by the end of the month
   - Need to go through accounting on sprint
+  - Need to see who did what and make a motion
   - Need to review ways to donate to GM
   - Need to have enough account activity for SharedGeo/bank
 * https://geomoose.com/ discussion
   - At least the FAQ and footer donate links need to be updated
 * Sprint re-cap / highlights / next steps
-  -3.13 is one result
+  - 3.13 is one result
 
 ***
 
