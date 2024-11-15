@@ -9,8 +9,8 @@ xyz
 ## Agenda 
 
 * Revise composition of PSC 
-* Finalize OSGeo Budget request for 2025
-* Finalize GM Budget for OSGeo AGM 
+* Finalize OSGeo Budget request for 2025 (reference: https://lists.osgeo.org/pipermail/geomoose-psc/2024-October/001120.html)
+* Finalize GM <s>Budget</s> Report (?) for OSGeo AGM (reference: https://lists.osgeo.org/pipermail/geomoose-psc/2024-October/001121.html)
 * Reminder to submit reimbursement requests to OSGeo by the end of the month
 * Sprint re-cap / highlights / next steps
 * FOSS4G 
