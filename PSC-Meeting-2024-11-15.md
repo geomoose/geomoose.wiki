@@ -9,9 +9,9 @@ xyz
 ## Agenda 
 
 * Revise composition of PSC 
-* Finalize OSGEO Budget request for 2025
-* Finalize GM Budget for OSGEO AGM 
-* Reminder to submit reimbursement requests to OSGEO by the end of the month
+* Finalize OSGeo Budget request for 2025
+* Finalize GM Budget for OSGeo AGM 
+* Reminder to submit reimbursement requests to OSGeo by the end of the month
 * Sprint re-cap / highlights / next steps
 * FOSS4G 
 
@@ -21,7 +21,7 @@ xyz
 * AGM Slide
 https://docs.google.com/presentation/d/1GF2SDBXfEvd3WwvJCVa7ssfLtXnj08w8qF-PUpqwNTg/edit#slide=id.g1fa15ee990_0_0
 
-* OSGEO Budget
+* OSGeo Budget
 https://wiki.osgeo.org/wiki/OSGeo_Budget_2024
 
 * FOSS4G
