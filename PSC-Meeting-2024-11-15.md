@@ -17,6 +17,7 @@ Tanya, Jeff, Jim, Eli,
   - Need to go through accounting on sprint
   - Need to review ways to donate to GM
   - Need to have enough account activity for SharedGeo/bank
+* https://geomoose.com/ discussion
 * Sprint re-cap / highlights / next steps
 * FOSS4G 
 
