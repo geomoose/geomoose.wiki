@@ -9,7 +9,7 @@ Tanya, Jeff, Jim, Eli,
 ## Agenda (motions to happen on PSC list later)
 
 * Revise composition of PSC 
-  - Perhaps discuss on the list
+  - Perhaps discuss on the PSC list
   - People can retire
   - People can be added too
 * Finalize OSGeo Budget request for 2025 (reference: https://lists.osgeo.org/pipermail/geomoose-psc/2024-October/001120.html)
