@@ -12,7 +12,7 @@ Tanya, Jeff, Jim, Eli,
 * Finalize OSGeo Budget request for 2025 (reference: https://lists.osgeo.org/pipermail/geomoose-psc/2024-October/001120.html)
   - same budget as 2024 would work again (sprint was very productive)
 * Finalize GM <s>Budget</s> Report (?) for OSGeo AGM (reference: https://lists.osgeo.org/pipermail/geomoose-psc/2024-October/001121.html)
-  - Slide is done.  Feel free to add more.  PSC list followup: will anyone be there in person or online to present or question?  
+  - Slide is done.  Feel free to add more.  PSC list followup: will anyone be there in person or online to present or for questions?  
 * Reminder to submit reimbursement requests to OSGeo by the end of the month
 * Sprint re-cap / highlights / next steps
 * FOSS4G 
