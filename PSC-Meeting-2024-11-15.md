@@ -14,6 +14,9 @@ Tanya, Jeff, Jim, Eli,
 * Finalize GM <s>Budget</s> Report (?) for OSGeo AGM (reference: https://lists.osgeo.org/pipermail/geomoose-psc/2024-October/001121.html)
   - Slide is done.  Feel free to add more.  PSC list followup: will anyone be there in person or online to present or for questions?  
 * Reminder to submit reimbursement requests to OSGeo by the end of the month
+  - Need to go through accounting on sprint
+  - Need to review ways to donate to GM
+  - Need to have enough account activity for SharedGeo/bank
 * Sprint re-cap / highlights / next steps
 * FOSS4G 
 
