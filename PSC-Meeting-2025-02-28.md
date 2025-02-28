@@ -27,7 +27,7 @@ We missed the deadline and there were no default budgets.  OSGeo budget is 0 thi
 
 ### Follow up on future directions conversations
 
-more notes
+Have even gotten GM4 PR!
 
 ### Fall code sprint
 
