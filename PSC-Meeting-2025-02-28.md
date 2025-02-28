@@ -20,3 +20,16 @@ lorem ipsum
 ### 2025 budget request
 
 We missed the deadline
+
+### 3.13.x issues if any
+
+notes
+
+### Follow up on future directions conversations
+
+more notes
+
+### Fall code sprint
+
+Probably in MN.  
+Not sure on date in regards to 11/3-5 in DC, https://www.foss4gna.org/
