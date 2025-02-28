@@ -7,14 +7,16 @@ https://web.libera.chat/?channels=#geomoose
 theduckylittle, jmckenna, tchaddad, Chris H, EliL, jimK
 
 ## Agenda
-* item 1
-* item 2
+* 2024 reimbursement requests
+* 2025 budget request
+* 3.13.x issues if any
+* Follow up on future directions conversations
 ***
 
-### item 1
+### 2024 reimbursement requests
 
 lorem ipsum 
 
-### item 2
+### 2025 budget request
 
-more notes
+We missed the deadline
