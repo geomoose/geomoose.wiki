@@ -23,7 +23,7 @@ We missed the deadline
 
 ### 3.13.x issues if any
 
-notes
+3.14 is next (just saying)
 
 ### Follow up on future directions conversations
 
@@ -33,3 +33,4 @@ more notes
 
 Probably in MN.  
 Not sure on date in regards to 11/3-5 in DC, https://www.foss4gna.org/
+Tentative Sept 16-19?
