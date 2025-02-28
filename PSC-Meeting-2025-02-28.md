@@ -31,6 +31,5 @@ more notes
 
 ### Fall code sprint
 
-Probably in MN.  
-Not sure on date in regards to 11/3-5 in DC, https://www.foss4gna.org/
+In MN.  
 Tentative Sept 23-26
