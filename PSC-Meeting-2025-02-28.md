@@ -15,7 +15,7 @@ theduckylittle, jmckenna, tchaddad, Chris H, EliL, jimK
 
 ### 2024 reimbursement requests
 
-lorem ipsum 
+Leaving this in individuals hands.  See January meeting.  
 
 ### 2025 budget request
 
