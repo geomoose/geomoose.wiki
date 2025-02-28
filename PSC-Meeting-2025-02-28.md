@@ -33,4 +33,4 @@ more notes
 
 Probably in MN.  
 Not sure on date in regards to 11/3-5 in DC, https://www.foss4gna.org/
-Tentative Sept 16-19?
+Tentative Sept 23-26
