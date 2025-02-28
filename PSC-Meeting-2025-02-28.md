@@ -19,7 +19,7 @@ lorem ipsum
 
 ### 2025 budget request
 
-We missed the deadline
+We missed the deadline and there were no default budgets.  OSGeo budget is 0 this year, unless we make a specific request (code sprint?)
 
 ### 3.13.x issues if any
 
