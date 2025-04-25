@@ -1,7 +1,7 @@
 https://web.libera.chat/?channels=#geomoose
 
 ### Previous Meeting
-  * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-01-17](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-02-28)
+  * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-02-28](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-02-28)
 
 ### Attending
 theduckylittle, jmckenna, tchaddad, Chris H, EliL, jimK
