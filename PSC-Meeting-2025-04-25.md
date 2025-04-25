@@ -7,7 +7,8 @@ https://web.libera.chat/?channels=#geomoose
 
 
 ## Agenda
-* item 1
+* Meeting WCAG Accessibility standards
+  * I'd like to talk a bit about how GeoMoose 4 (and ideally 3) could be adjusted to meet WCAG 2.1 Level AA, as all state and local governments will need to meet that standard for all public web content - A lot of it will be up to the admins on how they configure their GeoMoose sites, but some of it (like keyboard navigation) has more to do with GeoMoose itself than how it's configured - Chris
 * item 2
 ***
 
