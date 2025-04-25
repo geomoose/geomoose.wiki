@@ -13,8 +13,13 @@ tchaddad, jimk, chughes, elil, theduckylittle, jmckenna
 ***
 
 ### item 1 
-
-lorem ipsum 
+Chris recently learned a lot about WCAG 2.1 Level AA accessibility for web content and pending requirements.  There are a lot of options. 
+1. In the (interactive) map realm this is sort of new
+2. How is this related to Section 508 compliance? (similar but one is local and one is federal)
+3. An incremental and practical approach seems good
+4. Early focus would be interface navigation, map navigation, more
+5. An example (see arrow keys for navigation), https://gis.oregonmetro.gov/metromap/ and https://gis.oregonmetro.gov/metromap/about?section=accessibility
+6. 
 
 ### item 2 
 
