@@ -13,7 +13,7 @@ tchaddad, jimk, chughes, elil, theduckylittle, jmckenna
 ***
 
 ### item 1 
-Chris recently learned a lot about WCAG 2.1 Level AA accessibility for web content and pending requirements.  There are a lot of options. 
+Chris recently learned a lot about WCAG 2.1 Level AA accessibility for web content and pending requirements.  There are a lot of options/possibility. Duck seems to have previous experience with this too.  
 1. In the (interactive) map realm this is sort of new
 2. How is this related to Section 508 compliance? (similar but one is local and one is federal)
 3. An incremental and practical approach seems good
