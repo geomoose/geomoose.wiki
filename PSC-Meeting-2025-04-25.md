@@ -23,7 +23,9 @@ Chris recently learned a lot about WCAG 2.1 Level AA accessibility for web conte
 7. Chris also has a starting inventory of where we stand now.  
 8. Testing tool, https://accessibilityinsights.io/docs/web/overview/
 9. useful link about keyboard navigation: https://accessibleweb.com/question-answer/navigate-website-keyboard/
-10. background link on WACg 2.1: https://www.w3.org/TR/WCAG21/
+10. background link on WACG 2.1: https://www.w3.org/TR/WCAG21/
+
+Local Governments are a key audience of GeoMoose historically, and these users will be required to be WACG compliant by April 2026, so we should have this as an improvement area for GM3/GM4 over the coming year.
 
 ### GM4 continued
 Of course accessibility can be a major effort.  Revisiting MapServer dependency comment from the last meeting caused confusion.  
