@@ -12,7 +12,7 @@ tchaddad, jimk, chughes, elil, theduckylittle, jmckenna
 * GM4 continued
 ***
 
-### item 1 
+### Meeting WCAG Accessibility standards 
 Chris recently learned a lot about WCAG 2.1 Level AA accessibility for web content and pending requirements.  There are a lot of options/possibility. Duck seems to have previous experience with this too.  
 1. In the (interactive) map realm this is sort of new
 2. How is this related to Section 508 compliance? (similar but one is local and one is federal)
@@ -22,6 +22,8 @@ Chris recently learned a lot about WCAG 2.1 Level AA accessibility for web conte
 6. Chris will open issue(s) for some of these
 7. Chris also has a starting inventory of where we stand now.  
 8. Testing tool, https://accessibilityinsights.io/docs/web/overview/
+9. useful link about keyboard navigation: https://accessibleweb.com/question-answer/navigate-website-keyboard/
+10. background link on WACg 2.1: https://www.w3.org/TR/WCAG21/
 
 ### GM4 continued
 Of course accessibility can be a major effort.  Revisiting MapServer dependency comment from the last meeting caused confusion.  
