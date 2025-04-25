@@ -14,6 +14,9 @@ tchaddad, jimk, chughes, elil, theduckylittle, jmckenna
 
 ### Meeting WCAG Accessibility standards 
 Chris recently learned a lot about WCAG 2.1 Level AA accessibility for web content and pending requirements.  There are a lot of options/possibility. Duck seems to have previous experience with this too.  
+
+Why this is important: https://www.ada.gov/resources/2024-03-08-web-rule/
+
 1. In the (interactive) map realm this is sort of new
 2. How is this related to Section 508 compliance? (similar but one is local and one is federal)
 3. An incremental and practical approach seems good
