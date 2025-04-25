@@ -9,7 +9,7 @@ tchaddad, jimk, chughes, elil, theduckylittle, jmckenna
 ## Agenda
 * Meeting WCAG Accessibility standards
   * I'd like to talk a bit about how GeoMoose 4 (and ideally 3) could be adjusted to meet WCAG 2.1 Level AA, as all state and local governments will need to meet that standard for all public web content - A lot of it will be up to the admins on how they configure their GeoMoose sites, but some of it (like keyboard navigation) has more to do with GeoMoose itself than how it's configured - Chris
-* item 2
+* GM4 continued
 ***
 
 ### item 1 
@@ -23,7 +23,6 @@ Chris recently learned a lot about WCAG 2.1 Level AA accessibility for web conte
 7. Chris also has a starting inventory of where we stand now.  
 8. Testing tool, https://accessibilityinsights.io/docs/web/overview/
 
-### item 2 
-
-lorem ipsum 
+### GM4 continued
+Of course accessibility can be a major effort.  Revisiting MapServer dependency comment from the last meeting caused confusion.  
 
