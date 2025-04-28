@@ -12,6 +12,10 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |Date |Topics to plan for 
 --- | --- 
 |January 17th, 2025|Happy New Year!|
+|February 28th, 2025|__________|
+|March 28th, 2025|__________|
+|April 25th, 2025|Accessibility/compliance|
+|May 16th, 2025|What will it be?|
 
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
