@@ -15,8 +15,13 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |February 28th, 2025|__________|
 |March 28th, 2025|__________|
 |April 25th, 2025|Accessibility/compliance|
-|May 16th, 2025|What will it be?|
-
+|May 16th, 2025|WFS and GeoServer, Roadmap and fundraising|
+|June ##, 2025|What will it be?|
+|July ##, 2025|What will it be?|
+|August ##, 2025|What will it be?|
+|September Code sprint 23-26ish, 2025|Code sprint, etc|
+|November ##, 2025|What will it be?|
+|December ##, 2025|What will it be?|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2025 
