@@ -11,7 +11,7 @@ xyz
 * Meeting WCAG Accessibility standards
 
 ***
-### Mailing list item
+### Mailing list items
 There was a report via the mailing list, of an issue related to WFS support for WFS coming from QGIS Server. 
 See: https://lists.osgeo.org/pipermail/geomoose-users/2025-April/007177.html
 
