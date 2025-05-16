@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-04-25](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-04-25)
 
 ### Attending
-xyz
+BrentFraser, theduckylitte, chughes, elil, tchaddad
 
 ## Agenda
 * Mailing list items
