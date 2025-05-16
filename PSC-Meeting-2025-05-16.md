@@ -15,7 +15,7 @@ xyz
 There was a report via the mailing list, of an issue related to WFS support for WFS coming from QGIS Server. 
 See: https://lists.osgeo.org/pipermail/geomoose-users/2025-April/007177.html
 
-Seems like we may need and issue for this, and also clarify some docs about what currently works, possibly test against QGIS and GeoServer if possible...
+Seems like we may need an issue for this, and also clarify some docs about what currently works, possibly test against QGIS and GeoServer if possible...
 
 ### Meeting WCAG Accessibility standards 
 
