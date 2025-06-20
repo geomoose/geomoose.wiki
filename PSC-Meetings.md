@@ -12,8 +12,8 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |Date |Topics to plan for 
 --- | --- 
 |January 17th, 2025|Happy New Year!|
-|February 28th, 2025|MOre about GM4|
-|March 28th, 2025|__________|
+|February 28th, 2025|All about GM4|
+|March 28th, 2025|Yet more about GM4|
 |April 25th, 2025|Accessibility/compliance|
 |May 16th, 2025|WFS and GeoServer, Roadmap and fundraising|
 |June ##, 2025|What will it be?|
