@@ -7,12 +7,12 @@ https://web.libera.chat/?channels=#geomoose
 xyx
 
 ## Agenda
-* xyz
+* Follow-up on [QGIS-Server WFS Support](https://github.com/geomoose/gm3/issues/901)
 * abc
 
 ***
-### xyz
-asdfghjkl
+### QGIS Server WFS Support
+xyz
 
 ### abc
 asdfghjkl
