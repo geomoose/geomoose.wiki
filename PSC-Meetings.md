@@ -16,13 +16,13 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |March 28th, 2025|Yet more about GM4|
 |April 25th, 2025|Accessibility/compliance|
 |May 16th, 2025|WFS and GeoServer, Roadmap and fundraising|
-|June ##, 2025|What will it be?|
-|July ##, 2025|What will it be?|
+|June 20, 2025|What will it be?|
+|July 18, 2025|What will it be?|
 |August 15, 2025|Discussing Code Sprint Dates|
 |September (2025 Code Sprint)|No PSC meeting|
 |October 17, 2025|Planning for 3.15, 2026 Budget|
-|November ##, 2025|What will it be?|
-|December ##, 2025|What will it be?|
+|November 21, 2025|What will it be?|
+|December 19, 2025|What will it be?|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2025 
