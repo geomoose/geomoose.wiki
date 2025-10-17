@@ -17,7 +17,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |April 25th, 2025|Accessibility/compliance|
 |May 16th, 2025|WFS and GeoServer, Roadmap and fundraising|
 |June 20, 2025|What will it be?|
-|July 18, 2025|What will it be?|
+|July 18, 2025|We met, but had no quorum, so no discussion or decisions made|
 |August 15, 2025|Discussing Code Sprint Dates|
 |September (2025 Code Sprint)|No PSC meeting|
 |October 17, 2025|Planning for 3.15, 2026 Budget|
