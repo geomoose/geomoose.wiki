@@ -14,10 +14,10 @@ The PSC discussed this and are generally in favor, with some clarity needed on e
 
 ## Comments / Discussion to date
 
-- **Question:** can GeoParquet provide only the necessary bouncing box instead of the whole file? (would be a big improvement)
+- **Question:** can the GeoParquet option respect the relevant bounding box instead of responding with the whole file? Using internal row grouping/sorting within the GeoParquet file? 
    - **Response:** Geoparquet isn’t necessarily partitioned geographically … so feature requests aren’t necessarily bounding restricted.
 - **Question:** can GeoParquet be in something other than 3857/4326?
-- 
+- others?
 
 ### Follow-up
 This wiki page to be updated as questions arise and are clarified...
