@@ -4,4 +4,4 @@
 * [Glam & not-so-Glam Wishlist](Glam-and-not-so-Glam-Wishlist-items)
 * [GM3 Workshop](https://github.com/geomoose/gm3/blob/main/docs/workshop/contents.rst)
 * [2024 GM Sprint](2024-GM-Sprint)
-* [GM 3.15 Planning](GM-315-plans)
+* [GM 3.15 Planning](GM-315-planning)
