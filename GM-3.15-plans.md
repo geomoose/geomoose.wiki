@@ -7,6 +7,8 @@ We've got some flexible spending cash from SharedGeo that we would like to use t
 
 SharedGeo has asked that the PSC approve this as an expenditure.
 
-The PSC discussed this and are generally in favor, with some clarity needed on expected budget proposed, initial features covered, and timeframe for the work.
+The PSC discussed this and are generally in favor, with some clarity needed on expected budget proposed, initial features covered, and timeframe for the work. Next steps would be to fill in some of the following information:
+
+`The proposed "not to exceed amount" is $ ______ , for the purposes of adding the specified functionality _________ (insert bullets here) to a GM 3.15 in the next ______ (time period to be specified).`
 
 This wiki page to be updated as questions arise and are clarified...
