@@ -4,7 +4,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-08-15](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-08-15)
 
 ### Attending
-
+tchaddad, EliL, jimk, theduckylittle, jmckenna
 
 ## Agenda
 * SharedGeo funding for 3.15
