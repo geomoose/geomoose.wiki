@@ -8,11 +8,16 @@ tchaddad, EliL, jimk, theduckylittle, chughes, jmckenna
 
 ## Agenda
 * 2026 Budget
+* AGM
 * Transition version with COG and GeoParquet
 * item 3
 
 ### 2026 budget
-Haven't seen a call for this yet.  The goal is to be early
+- Haven't seen a call for this yet.  The goal is to be early
+
+### AGM
+- No one made the AGM
+- A call for updates from projects was not noticed or done.  
 
 ### Transition version with COG and GeoParquet
 Still pending
