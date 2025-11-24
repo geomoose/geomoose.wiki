@@ -10,10 +10,11 @@ tchaddad, EliL, jimk, theduckylittle, chughes, jmckenna
 * 2026 Budget
 * AGM
 * SharedGeo funding for 3.15 (Transition version with COG and GeoParquet)
-* item 3
+* NumFocus
 
 ### 2026 budget
 - Haven't seen a call for this yet.  The goal is to be early
+- The Board is doing this tomorrow, https://wiki.osgeo.org/wiki/Board_Meeting_2025-11-25
 
 ### AGM
 - No one made the AGM
@@ -22,7 +23,8 @@ tchaddad, EliL, jimk, theduckylittle, chughes, jmckenna
 ### SharedGeo funding for 3.15 (Transition version with COG and GeoParquet)
 - Still pending estimate
 
-### Item 3
-notes item 3
+### NumFocus
+- They have been providing grants to projects like GRASS and GDAL
+- Unsure of requirements
 
 
