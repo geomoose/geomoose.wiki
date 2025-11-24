@@ -9,7 +9,7 @@ tchaddad, EliL, jimk, theduckylittle, chughes, jmckenna
 ## Agenda
 * 2026 Budget
 * AGM
-* Transition version with COG and GeoParquet
+* SharedGeo funding for 3.15 (Transition version with COG and GeoParquet)
 * item 3
 
 ### 2026 budget
@@ -19,8 +19,8 @@ tchaddad, EliL, jimk, theduckylittle, chughes, jmckenna
 - No one made the AGM
 - A call for updates from projects was not noticed or done.  
 
-### Transition version with COG and GeoParquet
-Still pending
+### SharedGeo funding for 3.15 (Transition version with COG and GeoParquet)
+- Still pending estimate
 
 ### Item 3
 notes item 3
