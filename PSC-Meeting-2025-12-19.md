@@ -3,7 +3,7 @@ PSC Meeting 2025 12 19
 https://web.libera.chat/?channels=#geomoose
 
 ### Previous Meeting
-  * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-11-17](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-10-17)
+  * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-11-24](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-11-24)
 
 ### Attending
 tchaddad, EliL, theduckylittle, chughes
