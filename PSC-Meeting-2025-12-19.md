@@ -12,7 +12,7 @@ tchaddad, EliL, theduckylittle, chughes
 * Annual Report
 
 ### Annual Report
-- Monthly meetings of the PSC throughout 2025
+- Monthly meetings of the PSC throughout 2025 [https://github.com/geomoose/geomoose/wiki/PSC-Meetings#2025](https://github.com/geomoose/geomoose/wiki/PSC-Meetings#2025)
 - One bugfix release mid-year [https://geomoose.org/releases/3.13.2.html#release](https://geomoose.org/releases/3.13.2.html#release)
 - Code Sprint at UMN in September
 - Major release addressing many WCAG accessibility improvements [https://geomoose.org/releases/3.14.0.html#release](https://geomoose.org/releases/3.14.0.html#release)
