@@ -16,3 +16,4 @@ tchaddad, EliL, theduckylittle, chughes
 - One bugfix release mid-year [https://geomoose.org/releases/3.13.2.html#release](https://geomoose.org/releases/3.13.2.html#release)
 - Code Sprint at UMN in September
 - Major release addressing many WCAG accessibility improvements [https://geomoose.org/releases/3.14.0.html#release](https://geomoose.org/releases/3.14.0.html#release)
+- future plans: mac os bugfixes, a transitional 3.15 release, stepping into the serverless future with GM 4.x
