@@ -1,5 +1,15 @@
 PSC Meeting 2025 12 19
 
-Attending:
+https://web.libera.chat/?channels=#geomoose
 
-Agenda
+### Previous Meeting
+  * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-11-17](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-10-17)
+
+### Attending
+tchaddad, EliL, theduckylittle, chughes
+
+## Agenda
+* Annual Report
+
+### Annual Report
+- bullets here
