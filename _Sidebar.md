@@ -3,4 +3,3 @@
 * [Workshops](Workshops)
 * [Sprints](Sprints)
 * [Future Plans](Future-Plans)
-* [2024 GM Sprint](2024-GM-Sprint)
