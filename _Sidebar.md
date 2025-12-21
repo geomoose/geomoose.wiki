@@ -1,5 +1,8 @@
 * [Home](../wiki)
 * [PSC Meeting Minutes](PSC-Meetings)
+* [Workshops](Workshops)
+* [Sprints](Sprints)
+* [Future Plans](Future-Plans)
 * [Draft RFCs](Draft-RFCs)
 * [Glam & not-so-Glam Wishlist](Glam-and-not-so-Glam-Wishlist-items)
 * [GM3 Workshop](https://github.com/geomoose/gm3/blob/main/docs/workshop/contents.rst)
