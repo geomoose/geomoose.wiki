@@ -18,4 +18,4 @@ In mid-September GeoMoose hosted a code sprint at the University of Minnesota, t
 The 3.14 major release was centered on making GeoMoose more accessible to users by addressing aspects of the [https://www.w3.org/WAI/standards-guidelines/wcag/](Web Content Accessibility Guidelines) (WCAG). The result is a much-improved GeoMoose experience for users who navigate the UI via a keyboard.
 
 ### Future Plans
-The PSC has discussed that in 2026 the project will work towards a transitional (https://github.com/geomoose/geomoose/wiki/GM-3.15-Planning)[3.15 release], that will bring the project one step closer to a serverless future with GM 4.x and beyond.
+The PSC has discussed that in 2026 the project will work towards a transitional [https://github.com/geomoose/geomoose/wiki/GM-3.15-Planning](3.15 release), that will bring the project one step closer to a serverless future with GM 4.x and beyond.
