@@ -21,7 +21,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |August 15, 2025|Discussing Code Sprint Dates|
 |September (2025 Code Sprint)|No PSC meeting due to Code Sprint!|
 |October 17, 2025|Planning for 3.15, 2026 Budget|
-|November ~21~24, 2025|What will it be?|
+|November ~21~ 24, 2025|More Budget and future discussions|
 |December 19, 2025|What will it be?|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
