@@ -8,8 +8,8 @@ The GeoMoose PSC met monthly during 2025, and meeting minutes can be reviewed at
 ### Software Releases
 
 There were 2 releases in 2025: a bugfix release 3.13.2 midyear, and a major version release 3.14 in the fall. Release notes for each version can be seen at:
-* [https://geomoose.org/releases/3.13.2.html#release](GeoMoose 3.13.2)
-* [https://geomoose.org/releases/3.14.0.html#release](GeoMoose 3.14)
+* [GeoMoose 3.13.2](https://geomoose.org/releases/3.13.2.html#release)
+* [GeoMoose 3.14](https://geomoose.org/releases/3.14.0.html#release)
 
 ### 2025 Code Sprint
 
