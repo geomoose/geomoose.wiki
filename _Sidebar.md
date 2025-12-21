@@ -2,4 +2,5 @@
 * [PSC Meeting Minutes](PSC-Meetings)
 * [Workshops](Workshops)
 * [Sprints](Sprints)
+* [Annual Reports](Annual-Reports)
 * [Future Plans](Future-Plans)
