@@ -6,5 +6,4 @@ The main GeoMoose website can be found at: [https://geomoose.org/](https://geomo
 
 Other interesting stuff can be found at: [https://geomoose.com/](https://geomoose.com/)
 
-You can donate to the GeoMoose Project via GiveMN at: 
-[https://www.givemn.org/story/Geomooseproject](https://www.givemn.org/story/Geomooseproject)
+You can donate to the GeoMoose Project via GiveMN at:[https://www.givemn.org/story/Geomooseproject](GeomooseProject)
