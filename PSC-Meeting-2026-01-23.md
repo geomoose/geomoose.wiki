@@ -13,6 +13,7 @@ EliL, theduckylittle, chughes, jmckenna
 * OSGeo Budget check-in
 * Minor/Patch release for ios/mac icon fix?
 * item 4
+* Wiki and admin
 
 ### GeoMoose 3 GeoParquet Support Scope of Work
 - see email https://lists.osgeo.org/pipermail/geomoose-psc/2026-January/001198.html
@@ -22,3 +23,9 @@ EliL, theduckylittle, chughes, jmckenna
 
 ### Minor/Patch release for ios/mac icon fix?
 - PR for fix merged, following up with jklassen on pushing the release
+
+### Item 4
+- favorite
+
+### Wiki and admin
+- Pitch in as you can
