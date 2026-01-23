@@ -21,4 +21,4 @@ EliL, theduckylittle, chughes, jmckenna
 - Check later, https://wiki.osgeo.org/wiki/Board_Meeting_2026-01-26
 
 ### Minor/Patch release for ios/mac icon fix?
-- note 1
+- PR for fix merged, following up with jklassen on pushing the release
