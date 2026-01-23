@@ -10,6 +10,7 @@ tchaddad, EliL, theduckylittle, chughes, jmckenna
 
 ## Agenda
 * GeoMoose 3 GeoParquet Support Scope of Work
+* OSGeo Budget checkin
 * item 2
 
 ### GeoMoose 3 GeoParquet Support Scope of Work
