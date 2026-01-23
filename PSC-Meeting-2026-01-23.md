@@ -13,6 +13,7 @@ EliL, theduckylittle, chughes, jmckenna
 * OSGeo Budget check-in
 * Minor/Patch release for ios/mac icon fix?
 * item 4
+* Matrix?
 * Wiki and admin
 
 ### GeoMoose 3 GeoParquet Support Scope of Work
@@ -26,6 +27,9 @@ EliL, theduckylittle, chughes, jmckenna
 
 ### Item 4
 - favorite
+
+### Matrix
+- Adding Matrix support
 
 ### Wiki and admin
 - Pitch in as you can
