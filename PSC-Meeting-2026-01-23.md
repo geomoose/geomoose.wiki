@@ -6,7 +6,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-12-19](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-12-19)
 
 ### Attending
-tchaddad, EliL, theduckylittle, chughes
+tchaddad, EliL, theduckylittle, chughes, jmckenna
 
 ## Agenda
 * GeoMoose 3 GeoParquet Support Scope of Work
