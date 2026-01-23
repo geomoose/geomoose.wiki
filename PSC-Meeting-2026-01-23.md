@@ -9,9 +9,10 @@ https://web.libera.chat/?channels=#geomoose
 tchaddad, EliL, theduckylittle, chughes
 
 ## Agenda
-* item 1
+* GeoMoose 3 GeoParquet Support Scope of Work
 * item 2
 
 ### item 1 notes
+- see email https://lists.osgeo.org/pipermail/geomoose-psc/2026-January/001198.html
 
 ### item 2 notes
