@@ -10,11 +10,12 @@ tchaddad, EliL, theduckylittle, chughes, jmckenna
 
 ## Agenda
 * GeoMoose 3 GeoParquet Support Scope of Work
-* OSGeo Budget checkin
+* OSGeo Budget check-in
 * Minor/Patch release for ios/mac icon fix?
 * item 4
 
 ### GeoMoose 3 GeoParquet Support Scope of Work
 - see email https://lists.osgeo.org/pipermail/geomoose-psc/2026-January/001198.html
 
-### item 2 notes
+### OSGeo Budget check-in
+- Check later, https://wiki.osgeo.org/wiki/Board_Meeting_2026-01-26
