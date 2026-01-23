@@ -19,3 +19,6 @@ tchaddad, EliL, theduckylittle, chughes, jmckenna
 
 ### OSGeo Budget check-in
 - Check later, https://wiki.osgeo.org/wiki/Board_Meeting_2026-01-26
+
+### Minor/Patch release for ios/mac icon fix?
+- note 1
