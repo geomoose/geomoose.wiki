@@ -32,6 +32,8 @@ EliL, theduckylittle, chughes, jmckenna
 
 ### Matrix
 - Adding Matrix support
+- Sounds like it will viably be tended
+- See also, https://github.com/geomoose/geomoose-website/pull/21
 
 ### Wiki and admin
 - Pitch in as you can
