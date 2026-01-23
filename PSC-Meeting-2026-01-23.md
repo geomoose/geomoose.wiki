@@ -18,15 +18,17 @@ EliL, theduckylittle, chughes, jmckenna
 
 ### GeoMoose 3 GeoParquet Support Scope of Work
 - see email https://lists.osgeo.org/pipermail/geomoose-psc/2026-January/001198.html
+- EliL to make motion on list
 
 ### OSGeo Budget check-in
 - Check later, https://wiki.osgeo.org/wiki/Board_Meeting_2026-01-26
+- Follow through
 
 ### Minor/Patch release for ios/mac icon fix?
 - PR for fix merged, following up with jklassen on pushing the release
 
 ### Item 4
-- favorite
+- Item 4 was universally declared the favorite
 
 ### Matrix
 - Adding Matrix support
