@@ -12,7 +12,7 @@ tchaddad, EliL, theduckylittle, chughes, jmckenna
 * GeoMoose 3 GeoParquet Support Scope of Work
 * item 2
 
-### item 1 notes
+### GeoMoose 3 GeoParquet Support Scope of Work
 - see email https://lists.osgeo.org/pipermail/geomoose-psc/2026-January/001198.html
 
 ### item 2 notes
