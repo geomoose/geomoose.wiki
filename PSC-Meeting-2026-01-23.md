@@ -37,3 +37,4 @@ EliL, theduckylittle, chughes, jmckenna
 
 ### Wiki and admin
 - Pitch in as you can
+- 2026 Goal: everyone does 1 meeting for agenda + reminders (maybe facilitation too)
