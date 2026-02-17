@@ -14,4 +14,4 @@ https://web.libera.chat/?channels=#geomoose
 * OSGeo Budget check-in
 * Minor release with updated license dates & jump-out
 * GeoParquet progress report
-* ...
+* Updating contacts / list memberships
