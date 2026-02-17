@@ -13,4 +13,5 @@ https://web.libera.chat/?channels=#geomoose
 * Volunteer for next meeting lead?
 * OSGeo Budget check-in
 * Minor release with updated license dates & jump-out
+* GeoParquet progress report
 * ...
