@@ -3,7 +3,7 @@ PSC Meeting 2026-02-20
 https://web.libera.chat/?channels=#geomoose
 
 ### Previous Meeting
-  * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2025-12-19](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-01-26)
+  * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-01-23](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-01-23)
 
 ### Attending
 
