@@ -18,5 +18,15 @@ https://web.libera.chat/?channels=#geomoose
 * Reviewing motion process, see also, https://geomoose.org/rfc/rfc-1.html and a failed attempt at demonstrating the proper method, https://lists.osgeo.org/pipermail/geomoose-psc/2026-February/001205.html
 
 ***
-## Next Meeting
+### Next Meeting
 - @tchaddad will lead the march meeting
+
+### Budget
+
+Our budget was approved, and the board encouraged us to submit separately for a sprint budget. We discussed submitting expenses mid-year or imedeately at the conclusion of the sprint, in order to avoid end of year rush
+
+### GM 3.15 release
+This will be the release with the jump out feature. Still a few things to be reviewed, but no major hurdles anticipated
+
+### GeoParquet progress report
+A branch with basic functionality exists, but has not been tested for all features, or optimised for performance yet.
