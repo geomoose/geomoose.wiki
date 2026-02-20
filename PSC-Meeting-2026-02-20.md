@@ -30,3 +30,6 @@ This will be the release with the jump out feature. Still a few things to be rev
 
 ### GeoParquet progress report
 A branch with basic functionality exists, but has not been tested for all features, or optimised for performance yet.
+
+### Updating list memberships
+We have some PSC turnover, and ran out of time, so we will move this discussion to March.
