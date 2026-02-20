@@ -14,4 +14,5 @@ https://web.libera.chat/?channels=#geomoose
 * OSGeo Budget check-in
 * Minor release with updated license dates & jump-out
 * GeoParquet progress report
-* Updating contacts / list memberships
+* Updating contacts / list memberships and https://geomoose.org/rfc/rfc-1.html
+* Reviewing motion process, see also, https://geomoose.org/rfc/rfc-1.html and a failed attempt at demonstrating the proper method, https://lists.osgeo.org/pipermail/geomoose-psc/2026-February/001205.html
