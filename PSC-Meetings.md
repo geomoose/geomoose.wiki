@@ -11,24 +11,23 @@ The proposed 2024 meeting dates would tentatively be as follows:
 
 |Date |Topics to plan for 
 --- | --- 
-|January 17th, 2025|Happy New Year!|
-|February 28th, 2025|All about GM4|
-|March 28th, 2025|Yet more about GM4|
-|April 25th, 2025|Accessibility/compliance|
-|May 16th, 2025|WFS and GeoServer, Roadmap and fundraising|
-|June 20, 2025|What will it be?|
-|July 18, 2025|We met, but had no quorum, so no discussion or decisions made|
-|August 15, 2025|Discussing Code Sprint Dates|
-|September (2025 Code Sprint)|No PSC meeting due to Code Sprint!|
-|October 17, 2025|Planning for 3.15, 2026 Budget|
-|November ~21~ 24, 2025|More Budget and future discussions|
-|December 19, 2025|What will it be?|
+|January 23rd, 2026|Happy New Year!|
+|February 20th, 2026|Plotting for 2026 activities|
+|March 20th, 2026|...|
+|April 17th, 2026|...|
+|May 15th, 2026|...|
+|June 20, 2026|(likely needs to be rescheduled due to holiday)|
+|July 17, 2026|...|
+|August 21, 2026|...|
+|September 18, 2026 |...|
+|October 16, 2026|...|
+|November 20, 2026|...|
+|December 18, 2026|...|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2026
-* [PSC-meeting-2026-01-23](PSC-Meeting-2026-01-23)
 * [PSC-meeting-2026-02-20](PSC-Meeting-2026-02-20)
-* ...
+* [PSC-meeting-2026-01-23](PSC-Meeting-2026-01-23)
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2025 
