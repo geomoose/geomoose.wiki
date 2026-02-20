@@ -36,3 +36,6 @@ We have some PSC turnover, and ran out of time, so we will move this discussion 
 
 ### Review motion process
 Also moved to March PSC meeting
+
+### June PSC meeting
+Would have fallen on the Juneteeth holiday this year, so we will move the meeting up one week earlier...
