@@ -6,6 +6,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-02-20](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-02-20)
 
 ### Attending
+jmckenna, tchaddad, jimk, chughes, EliL, theduckylittle
 
 
 ## Agenda
@@ -16,6 +17,7 @@ https://web.libera.chat/?channels=#geomoose
 
 ***
 ### Next Meeting
+April 17, 2026
 
 
 ### Updating list memberships
