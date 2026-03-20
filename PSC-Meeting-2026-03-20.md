@@ -23,7 +23,7 @@ Discussed process for removing Brent Fraser from PSC (due to retirement), and ad
 
 ### Discussed Security Policy
 Enabled private reporting of vulnerabilities
-Discussed adding a security policy defined in GitHub - tabled as a deliverable for hte next meeting
+Discussed adding a security policy defined in GitHub - tabled as a deliverable for the next meeting
 Discussed adding an email alias for reporting vulnerabilities to the PSC
 
 ### Review motion process
