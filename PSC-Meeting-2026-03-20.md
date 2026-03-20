@@ -19,9 +19,14 @@ https://web.libera.chat/?channels=#geomoose
 
 
 ### Updating list memberships
+Discussed process for removing Brent Fraser from PSC (due to retirement), and adding new members - and whether it requires a PSC vote
 
+### Discussed Security Policy
+Enabled private reporting of vulnerabilities
+Discussed adding a security policy defined in GitHub - tabled as a deliverable for hte next meeting
 
 ### Review motion process
+Discussed formalizing the motion process, as some motions in the past have been casual (i.e. you can't tell it is a motion, when it ends, or what the result was).
 
 
 ### June PSC meeting
