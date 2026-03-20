@@ -34,6 +34,8 @@ Discussed formalizing the motion process, as some motions in the past have been 
 ### June PSC meeting
 Per last meeting notes - moving it up a week, switched it to Friday June 12th
 
-### FontAweome
+### FontAweome/MapSkin
 Very relevant and great issue was filed regarding updating FontAwesome
 FontAwesome split into free and non-free versions at V5 (currently on v4.7)
+Mapskin GitHub repo is still alive, but inactive, and the linked website is offline
+Will create an inventory of what MapSkin and FontAwesome icons are in use
