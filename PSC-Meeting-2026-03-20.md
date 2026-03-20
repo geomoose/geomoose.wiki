@@ -21,15 +21,15 @@ April 17, 2026
 
 
 ### Updating list memberships
-Planning on motions for updating list membership due to retirements, and adding new members
+Planning on motions for updating list membership due to retirements, and adding new members.
 
 ### Discussed Security Policy
-Enabled private reporting of vulnerabilities
-Discussed adding a security policy defined in GitHub - tabled as a deliverable for the next meeting
-Discussed adding an email alias for reporting vulnerabilities to the PSC
+Enabled private reporting of vulnerabilities.
+Discussed adding a security policy defined in GitHub - tabled as a deliverable for the next meeting.
+Discussed adding an email alias for reporting vulnerabilities to the PSC.
 
 ### Review motion process
-Discussed process for how motions should happen (and whether they should be in PSC meetings, users mailing list, PSC mailing list) - decided on the latter
+Discussed process for how motions should happen (and whether they should be in PSC meetings, users mailing list, PSC mailing list) - decided on the latter.
 Discussed formalizing the motion process, as some motions in the past have been casual (i.e. you can't tell it is a motion, when it ends, or what the result was).
 
 
@@ -37,7 +37,7 @@ Discussed formalizing the motion process, as some motions in the past have been 
 Per last meeting notes - moving it up a week, switched it to Friday June 12th
 
 ### FontAweome/MapSkin
-Very relevant and great issue was filed regarding updating FontAwesome
-FontAwesome split into free and non-free versions at V5 (currently on v4.7)
-Mapskin GitHub repo is still alive, but inactive, and the linked website is offline
-Will create an inventory of what MapSkin and FontAwesome icons are in use
+Very relevant and great issue was filed regarding updating FontAwesome.
+FontAwesome split into free and non-free versions at V5 (currently on v4.7).
+Mapskin GitHub repo is still alive, but inactive, and the linked website is offline.
+Will create an inventory of what MapSkin and FontAwesome icons are in use.
