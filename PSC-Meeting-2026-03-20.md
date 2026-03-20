@@ -34,4 +34,5 @@ Discussed formalizing the motion process, as some motions in the past have been 
 ### June PSC meeting
 Per last meeting notes - moving it up a week, switched it to Friday June 12th
 
-### Placeholder topic
+### FontAweome
+Very relevant and great issue was filed regarding updating FontAwesome
