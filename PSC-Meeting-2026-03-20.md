@@ -36,3 +36,4 @@ Per last meeting notes - moving it up a week, switched it to Friday June 12th
 
 ### FontAweome
 Very relevant and great issue was filed regarding updating FontAwesome
+FontAwesome split into free and non-free versions at V5 (currently on v4.7)
