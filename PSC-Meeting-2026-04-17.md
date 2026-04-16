@@ -11,7 +11,7 @@ https://web.libera.chat/?channels=#geomoose
 
 ## Agenda
 
-* Agenda Item 1
+* GeoParquet 3.x Support Status
 * Agenda Item 2
 * Agenda Item 3
 
@@ -20,7 +20,7 @@ https://web.libera.chat/?channels=#geomoose
 May 15, 2026
 
 
-### Agenda Item 1
+### GeoParquet 3.x Support Status
 
 
 ### Agenda Item 2
