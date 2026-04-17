@@ -41,9 +41,9 @@ Lots more discussion on parquet (to be summarized...)
 A security list has been set up. PSC members on the list should have received an email "Test Message"  4/16/26 2:29PM from Jim, please confirm receipt. Another sent today for those that cannot confirm the earlier email. 
 
 GiHub security vulnerabilities tool - when a user initially files it there, only the OWNER of the GitHub repo is notified AND has access to that ticket
-they must actually then add "GeoMoose-PSC' team as a "collaborator in that ticket.
+they must actually then add "PSC' team as a "collaborator in that ticket.
 
-klassenjs will establish @GeoMoose-PSC as a team in Github to make these notifications more visible
+klassenjs established @PSC as a team in Github to make these notifications more visible
 
 ### AI/LLM Policy 
 
@@ -53,7 +53,7 @@ klassenjs will establish @GeoMoose-PSC as a team in Github to make these notific
 
  There have been a lot of fixes lately.  Is it time for a release? 
 
-Some agreement that we have enough for a release ahead of GeoParquet additions but some debat on if #975 should be included
+Some agreement that we have enough for a release ahead of GeoParquet additions, skip PR #975 for now.
 
 ### vote on motions for "new" PSC members
 
