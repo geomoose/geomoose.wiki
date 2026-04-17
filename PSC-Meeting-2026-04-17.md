@@ -54,3 +54,7 @@ klassenjs will establish @GeoMoose-PSC as a team in Github to make these notific
  There have been a lot of fixes lately.  Is it time for a release? 
 
 Some agreement that we have enough for a release ahead of GeoParquet additions but some debat on if #975 should be included
+
+### vote on motions for "new" PSC members
+
+2 motions for new PSC members were sent to the PSC mailing list in advance of the meeting today. PSC members should add their votes to those threads as soon as possible!
