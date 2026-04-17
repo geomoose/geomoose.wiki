@@ -24,7 +24,15 @@ May 15, 2026
 
 ### GeoParquet 3.x Support Status
 
-duck noted two follow up items on the geoparquet work and a third that was working for purposes of development but was tricky in deploy. Using a Web Worker helps substantially cut down on the load time/CPU wait for the user. It feels way more magical, and long term, will let us do more efficient things with rendering.
+duck noted 2 follow up items on the geoparquet work and a 3rd that was working for purposes of development but was tricky in deploy. 
+
+* Fix the webworker import
+* Document how the file was made
+* Include the file in the demo data github repo
+
+Using a Web Worker helps substantially cut down on the load time/CPU wait for the user. It feels way more magical, and long term, will let us do more efficient things with rendering.
+
+Lots more discussion on parquet (to be summarized...)
 
 ### Agenda Item 2
 
