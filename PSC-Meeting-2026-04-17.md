@@ -12,9 +12,9 @@ EliL, jmckenna, chuges, theduckylittle, tchaddad, blammo
 ## Agenda
 
 * GeoParquet 3.x Support Status
-* GitHub responsible disclosure (Security.md, etc, https://trac.osgeo.org/osgeo/ticket/3551)
-* AI/LLM Policy (https://lists.osgeo.org/pipermail/discuss/2026-April/040349.html)
-* There have been a lot of fixes lately.  Is it time for a GeoMoose 3.15.1/3.16 release?
+* GitHub responsible disclosure 
+* AI/LLM Policy 
+* GeoMoose 3.15.1/3.16 release?
 * vote on motions for "new" PSC members
 
 ***
@@ -34,12 +34,23 @@ Using a Web Worker helps substantially cut down on the load time/CPU wait for th
 
 Lots more discussion on parquet (to be summarized...)
 
-### Agenda Item 2
+### GitHub responsible disclosure 
+
+(Security.md, etc, https://trac.osgeo.org/osgeo/ticket/3551)
 
 A security list has been set up. PSC members on the list should have received an email "Test Message"  4/16/26 2:29PM from Jim, please confirm receipt. Another sent today for those that cannot confirm the earlier email. 
 
 GiHub security vulnerabilities tool - when a user initially files it there, only the OWNER of the GitHub repo is notified AND has access to that ticket
 they must actually then add "GeoMoose-PSC' team as a "collaborator in that ticket.
 
-### Agenda Item 3
+klassenjs will establish @GeoMoose-PSC as a team in Github to make these notifications more visible
 
+### AI/LLM Policy 
+
+(https://lists.osgeo.org/pipermail/discuss/2026-April/040349.html)
+
+### GeoMoose 3.15.1/3.16 release?
+
+ There have been a lot of fixes lately.  Is it time for a release? 
+
+Some agreement that we have enough for a release ahead of GeoParquet additions but some debat on if #975 should be included
