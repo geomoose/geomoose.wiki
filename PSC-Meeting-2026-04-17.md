@@ -6,7 +6,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-03-20](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-03-20)
 
 ### Attending
-
+EliL, jmckenna, chuges, theduckylittle, tchaddad, blammo
 
 
 ## Agenda
@@ -36,7 +36,10 @@ Lots more discussion on parquet (to be summarized...)
 
 ### Agenda Item 2
 
-Security list has been set up. OSC members on the list should have received an email "Test Message"  4/16/26 2:29PM from Jim, please confirm receipt.
+A security list has been set up. PSC members on the list should have received an email "Test Message"  4/16/26 2:29PM from Jim, please confirm receipt. Another sent today for those that cannot confirm the earlier email. 
+
+GiHub security vulnerabilities tool - when a user initially files it there, only the OWNER of the GitHub repo is notified AND has access to that ticket
+they must actually then add "GeoMoose-PSC' team as a "collaborator in that ticket.
 
 ### Agenda Item 3
 
