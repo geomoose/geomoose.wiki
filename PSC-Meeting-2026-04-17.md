@@ -36,7 +36,7 @@ Lots more discussion on parquet (to be summarized...)
 
 ### Agenda Item 2
 
-Security list has been set up. OSC members on the list should have received an email from Jim, please confirm!
+Security list has been set up. OSC members on the list should have received an email "Test Message"  4/16/26 2:29PM from Jim, please confirm receipt.
 
 ### Agenda Item 3
 
