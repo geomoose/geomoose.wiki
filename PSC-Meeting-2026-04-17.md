@@ -36,6 +36,7 @@ Lots more discussion on parquet (to be summarized...)
 
 ### Agenda Item 2
 
+Security list has been set up. OSC members on the list should have received an email from Jim, please confirm!
 
 ### Agenda Item 3
 
