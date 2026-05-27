@@ -12,6 +12,7 @@ https://web.libera.chat/?channels=#geomoose
 
 * Check-in on GeoParquet
 * Housekeeping on PSC list / calendar
+* Move next meeting to June 26th? - this meeting was moved back two weeks and next meeting was moved up a week
 * others
 
 
