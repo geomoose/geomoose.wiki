@@ -47,6 +47,8 @@ The COGs appear to work very well now (!), with the various compression options 
 
 One issue related to upgrading to OpenLayers 10 is that the USNG grid layer is no longer compatible with OL10, so we should check around on if this is a problem for folks - maybe a post to the listserv? the duckylittle remembers that it was a SharedGeo-sponsored feature that may have been required for a spec project. 
 
+Update: Duck updated the USNG collar to work with OL10.
+
 ### June Meeting Moved Again
 
 May meeting was moved back two weeks and June meeting was already moved up a week, need to fix, so:
