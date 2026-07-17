@@ -16,7 +16,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |March 20th, 2026|...|
 |April 17th, 2026|...|
 |May 15th, 2026|...|
-|June ~19~ ~12~ 26, 2026|...|
+|June ~19~ ~12~ 26, 2026|No meeting in the end!|
 |July 17, 2026|...|
 |August 21, 2026|...|
 |September 18, 2026 |...|
