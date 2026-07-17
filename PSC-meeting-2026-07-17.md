@@ -1,0 +1,33 @@
+PSC Meeting 2026-05-29
+
+https://web.libera.chat/?channels=#geomoose
+
+### Previous Meeting
+  * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-05-29](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-05-29)
+
+### Attending
+TBD
+
+## Agenda
+
+* Status of various PRs and potential release
+    * Check-in on GeoParquet
+    * Annotations & Measurements (merged)
+    * COGs (merged)
+    * Others
+* Topics lingering from May meeting
+    * Keyboard Navigation
+    * LLM Policy
+
+***
+### Status of various PRs and potential release
+
+- Check-in on GeoParquet
+- Annotations & Measurements (merged)
+- COGs (merged)
+- Others ?
+
+### Topics lingering from May meeting
+
+- Keyboard Navigation
+- LLM Policy
