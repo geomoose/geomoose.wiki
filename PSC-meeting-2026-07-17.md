@@ -13,8 +13,8 @@ tchaddad, jmckenna, chughes, theduckylittle, jimk
 * Status of various PRs and potential release
     * Check-in on GeoParquet
     * Print
-    * Annotations & Measurements (merged)
     * COGs (merged)
+    * Annotations & Measurements (merged)
     * Others
 * Topics lingering from May meeting
     * Keyboard Navigation
