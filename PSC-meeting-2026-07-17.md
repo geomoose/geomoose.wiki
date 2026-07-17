@@ -6,7 +6,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-05-29](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-05-29)
 
 ### Attending
-tchaddad, jmckenna, chuges, theduckylittle
+TBD
 
 ## Agenda
 
@@ -25,6 +25,7 @@ tchaddad, jmckenna, chuges, theduckylittle
 - Check-in on GeoParquet
 - Annotations & Measurements (merged)
 - COGs (merged)
+- Print
 - Others ?
 
 ### Topics lingering from May meeting
