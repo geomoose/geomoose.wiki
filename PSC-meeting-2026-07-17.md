@@ -22,9 +22,10 @@ tchaddad, jmckenna, chughes, theduckylittle, jimk
 ***
 ### Status of various PRs and potential release
 
-## Check-in on GeoParquet
+#### Check-in on GeoParquet
 
-    feels like this enhancement is "done enough" for the current funding available... can obviously extend in future enhancement rounds
+feels like this enhancement is "done enough" for the current funding available... can obviously extend in future enhancement rounds. chughes mentions some speed issues, and asks about possible access restrictions on parquet files. 
+
 - Annotations & Measurements (merged)
 - COGs (merged)
 - Print
