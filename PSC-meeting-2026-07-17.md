@@ -36,7 +36,7 @@ List of possible scale defaults (US Public works use cases):
 - **1 inch = 50 feet (1:600)** Frequently used for grading plans, larger parcels, and overall subdivision layouts.
 - **1 inch = 100 feet (1:1200)** City-wide overviews, long linear right-of-way maps, or large-scale utility networks.
 - **1 inch = 500 feet (1:6000)** Jim's fire example: common in USNG and fire maps (a 1km square fits on a 8.5x11 sheet).
-- **1 inch = 2000 feet (1:24000)** Standard scale for USGS topo quads
+- **1 inch = 2000 feet (1:24000)** Standard scale for 7.5 minute USGS topo quads
 
 #### COGs (merged)
 We will move the COG example to geomoose.org 
