@@ -12,6 +12,7 @@ tchaddad, jmckenna, chughes, theduckylittle, jimk
 
 * Status of various PRs and potential release
     * Check-in on GeoParquet
+feels like this enhancement is "done enough" for the current funding available... can obviously extend in future enhancement rounds.
     * Annotations & Measurements (merged)
     * COGs (merged)
     * Others
