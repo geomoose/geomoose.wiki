@@ -31,11 +31,11 @@ feels like this enhancement is "done enough" for the current funding available..
 [Print to scale](https://github.com/geomoose/gm3/pull/999), and [scale line enhancements](https://github.com/geomoose/gm3/pull/1000) are both waiting to be finalized. duck would love some feedback on the default scale to deliver for Print to Scale. The 1:50 scale was asked for by the sponsor of the work. Apparently that's a big one for FEMA maps.
 
 List of possible scale defaults (US Public works use cases):
-- 1 inch = 20 feet: (1:240) Ideal for detailed intersection layouts, utility alignments, and site-specific public works.
-- i inch = 40 feet: (1:480) The most common standard for residential streets and general utility plans.
-- 1 inch = 50 feet: (1:600) Frequently used for grading plans, larger parcels, and overall subdivision layouts.
-- 1 inch = 100 feet: (1:1200) Best for city-wide overviews, long linear right-of-way maps, or large-scale utility networks.
-- i inch = 500 feet: (1:6000) Jim's fire example: common in USNG and fire maps (a 1km square fits on a 8.5x11 sheet).
+- **1 inch = 20 feet: **(1:240) For detailed intersection layouts, utility alignments, and site-specific public works.
+- **1 inch = 40 feet: **(1:480) Common standard for residential streets and general utility plans.
+- **1 inch = 50 feet: ** (1:600) Frequently used for grading plans, larger parcels, and overall subdivision layouts.
+- **1 inch = 100 feet: **(1:1200) City-wide overviews, long linear right-of-way maps, or large-scale utility networks.
+- **i inch = 500 feet: **(1:6000) Jim's fire example: common in USNG and fire maps (a 1km square fits on a 8.5x11 sheet).
 
 #### Annotations & Measurements (merged)
 #### COGs (merged)
