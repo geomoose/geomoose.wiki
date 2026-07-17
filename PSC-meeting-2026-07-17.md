@@ -24,7 +24,7 @@ tchaddad, jmckenna, chughes, theduckylittle, jimk
 
 #### Check-in on GeoParquet
 
-feels like this enhancement is "done enough" for the current funding available... can obviously extend in future enhancement rounds. chughes mentions some speed issues, and asks about possible access restrictions on parquet files. if data is passed to the browser a user can intercept this, regardless of restrictions, but access could be limited to internal users only.
+feels like this enhancement is "done enough" for the current funding available... can obviously extend in future enhancement rounds. chughes mentions some speed issues, and asks about possible access restrictions on parquet files. if data is passed to the browser a user can intercept this, regardless of restrictions, but access could be limited to internal users only. This isn't a new issue introduced by Parquet, rather any service serving features would have the same issue (e.g. WFS). 
 
 #### Annotations & Measurements (merged)
 #### COGs (merged)
