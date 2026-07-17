@@ -28,7 +28,7 @@ tchaddad, jmckenna, chughes, theduckylittle, jimk
 feels like this enhancement is "done enough" for the current funding available... can obviously extend in future enhancement rounds. chughes mentions some speed issues, and asks about possible access restrictions on parquet files. if data is passed to the browser a user can intercept this, regardless of restrictions, but access could be limited to internal users only. This isn't a new issue introduced by Parquet, rather any service serving features would have the same issue (e.g. WFS). 
 
 #### Print 
-Print to scale, and scale line enhancements are both waiting to be finalized. duck would love some feedback on the default scale to deliver for Print to Scale. The 1:50 scale was asked for by the sponsor of the work. Apparently that's a big one for FEMA maps.
+[Print to scale](https://github.com/geomoose/gm3/pull/1000), and scale line enhancements are both waiting to be finalized. duck would love some feedback on the default scale to deliver for Print to Scale. The 1:50 scale was asked for by the sponsor of the work. Apparently that's a big one for FEMA maps.
 
 #### Annotations & Measurements (merged)
 #### COGs (merged)
