@@ -6,7 +6,7 @@ https://web.libera.chat/?channels=#geomoose
   * Review notes: [https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-05-29](https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2026-05-29)
 
 ### Attending
-TBD
+tchaddad, jmckenna, chuges, theduckylittle
 
 ## Agenda
 
