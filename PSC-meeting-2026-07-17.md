@@ -1,4 +1,4 @@
-PSC Meeting 2026-05-29
+PSC Meeting 2026-07-17
 
 https://web.libera.chat/?channels=#geomoose
 
