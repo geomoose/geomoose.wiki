@@ -11,7 +11,11 @@ tbd
 ## Agenda
 
 * Status of various PRs and potential release
+    * Please review the open PRs ahead of meeting if possible
+    * [List of open PRs is here](https://github.com/geomoose/gm3/pulls)
 * 2026 Sprint (?)
+    * Can / should we organize a 2026 Sprint?
+    * If so where / when
 * Topics lingering
     * LLM Policy
     * Other?
