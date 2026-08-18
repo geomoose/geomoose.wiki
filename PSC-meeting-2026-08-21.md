@@ -10,6 +10,8 @@ tbd
 
 ## Agenda
 
+* Processing invoices
+    * Review details
 * Status of various PRs and potential release
     * Please review the open PRs ahead of meeting if possible
     * [List of open PRs is here](https://github.com/geomoose/gm3/pulls)
