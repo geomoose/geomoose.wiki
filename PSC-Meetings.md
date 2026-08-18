@@ -14,7 +14,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |January 23rd, 2026|Happy New Year!|
 |February 20th, 2026|Plotting for 2026 activities|
 |March 20th, 2026|...|
-|April 17th, 2026|...|
+|April 17th, 2026|GeoParquet progress, LLM policy|
 |May 15th, 2026|...|
 |June ~19~ ~12~ 26, 2026|No meeting in the end!|
 |July 17, 2026|...|
@@ -26,6 +26,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2026
++ [PSC-meeting-2026-08-21](PSC-meeting-2026-08-21)
 * [PSC-meeting-2026-07-17](PSC-meeting-2026-07-17)
 * [PSC-meeting-2026-05-29](PSC-meeting-2026-05-29)
 * [PSC-meeting-2026-04-17](PSC-Meeting-2026-04-17)
