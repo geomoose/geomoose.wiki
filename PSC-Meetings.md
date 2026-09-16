@@ -26,7 +26,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2026
-+ [PSC-meeting-2026-08-21](PSC-meeting-2026-09-18)
++ [PSC-meeting-2026-09-18](PSC-meeting-2026-09-18)
 + [PSC-meeting-2026-08-21](PSC-meeting-2026-08-21)
 * [PSC-meeting-2026-07-17](PSC-meeting-2026-07-17)
 * [PSC-meeting-2026-05-29](PSC-meeting-2026-05-29)
