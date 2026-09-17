@@ -21,7 +21,9 @@ tbd
 ***
 ### Status of various PRs continued...
 
-Here are some preparatory notes on the primary open PRs to move us along. First a list with links:
+Here are some preparatory notes on the 9 primary open PRs to move us along. 
+
+First a list with links:
 - [938](https://github.com/geomoose/gm3/pull/938) Feature: Adding GeoParquet Support
 - [975](https://github.com/geomoose/gm3/pull/975) Added keyboard navigation to map (DRAFT)
 - [1013](https://github.com/geomoose/gm3/pull/1013) Feature: Feature Report! 
@@ -33,15 +35,14 @@ Here are some preparatory notes on the primary open PRs to move us along. First 
 - [1031](https://github.com/geomoose/gm3/pull/1031) Feature: Add template handling for "." properties
 
 Next steps?
-From a cursory review of the comments / tests, it would seem that 938, 1013, 1021, 1031 are ready to merge. 
+
+From a cursory review of the comments / tests, it would seem that 4 items: 938, 1013, 1021, 1031, are ready to merge. 2 more items: 1018 and 1019 both seem uncontroversial.
+
+3 PRs are not yet ready:
 - 975 remains a draft
-- 1015 had a lot of discussion, and seems close to ready
-- 1018 and 1019 both seem uncontroversial
+- 1015 had a lot of discussion, and seems very very close to ready (subject to final comments or requests for further changes)
 - 1029 seems to have lingering issues, per chughes last comment
 
 All other open PRs from 2026 are maintenance bumps that likely don't require discussion.
-
-
-
 
 ### Topics lingering
