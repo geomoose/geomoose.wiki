@@ -20,5 +20,6 @@ tbd
 
 ***
 ### Status of various PRs continued...
-
+Here is the list of open PRs:
+- (938)[https://github.com/geomoose/gm3/pull/938] feature: Adding GeoParquet Support
 ### Topics lingering
