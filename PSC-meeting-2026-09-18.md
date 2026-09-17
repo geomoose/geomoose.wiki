@@ -10,21 +10,15 @@ tbd
 
 ## Agenda
 
-* Processing invoices
-    * Review details
-* Status of various PRs and potential release
+* Status of various PRs continued...
     * Please review the open PRs ahead of meeting if possible
     * [List of open PRs is here](https://github.com/geomoose/gm3/pulls)
-* 2026 Sprint (?)
-    * Can / should we organize a 2026 Sprint?
-    * If so where / when
+
 * Topics lingering
     * LLM Policy
     * Other?
 
 ***
-### Status of various PRs and potential release
-
-### 2026 Sprint (?)
+### Status of various PRs continued...
 
 ### Topics lingering
