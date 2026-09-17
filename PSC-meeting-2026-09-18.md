@@ -20,7 +20,28 @@ tbd
 
 ***
 ### Status of various PRs continued...
-Here is the list of open PRs:
+
+Here are some preparatory notes on the primary open PRs to move us along. First a list with links:
 - [938](https://github.com/geomoose/gm3/pull/938) Feature: Adding GeoParquet Support
 - [975](https://github.com/geomoose/gm3/pull/975) Added keyboard navigation to map (DRAFT)
+- [1013](https://github.com/geomoose/gm3/pull/1013) Feature: Feature Report! 
+- [1015](https://github.com/geomoose/gm3/pull/1015) Feature: Promote the basemap toggle
+- [1018](https://github.com/geomoose/gm3/pull/1018) Fix: Defer projection definition for faster load times
+- [1019](https://github.com/geomoose/gm3/pull/1019) Fix: Print image canvas with no matrix transform
+- [1021](https://github.com/geomoose/gm3/pull/1021) Fix: Only print the scale label when the map rendered at that scale
+- [1029](https://github.com/geomoose/gm3/pull/1029) Fix: Default to blank image on tile error load
+- [1031](https://github.com/geomoose/gm3/pull/1031) Feature: Add template handling for "." properties
+
+Next steps?
+From a cursory review of the comments / tests, it would seem that 938, 1013, 1021, 1031 are ready to merge. 
+- 975 remains a draft
+- 1015 had a lot of discussion, and seems close to ready
+- 1018 and 1019 both seem uncontroversial
+- 1029 seems to have lingering issues, per chughes last comment
+
+All other open PRs from 2026 are maintenance bumps that likely don't require discussion.
+
+
+
+
 ### Topics lingering
