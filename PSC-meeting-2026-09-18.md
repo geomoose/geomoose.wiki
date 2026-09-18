@@ -58,3 +58,5 @@ All other open PRs from 2026 are maintenance bumps that likely don't require dis
 
 
 ### Topics lingering
+
+We didn't get to lingering topics as we had a lot of PRs to discuss!
