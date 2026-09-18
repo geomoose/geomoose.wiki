@@ -53,6 +53,8 @@ All other open PRs from 2026 are maintenance bumps that likely don't require dis
 - [1031](https://github.com/geomoose/gm3/pull/1031) Dot properties **good to merge**
 - [1018](https://github.com/geomoose/gm3/pull/1018) Defer Projections **good to merge** test more when in place
 - [1019](https://github.com/geomoose/gm3/pull/1019) Print Canvas with no Matrix transform **good to merge** test more when in place
+- [1029](https://github.com/geomoose/gm3/pull/1029) **CANNOT YET MERGE** other issues uncovered need to be documented as related issues
+- [1015](https://github.com/geomoose/gm3/pull/1015) **CANNOT YET MERGE** duck made additional changes and should be tested again to test things like interactions with the Visible tab, and any other negative effects (such as non-exclusive names for basemap toggle Map Sources causing issues) 
 
 
 ### Topics lingering
