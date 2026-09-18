@@ -21,9 +21,8 @@ EliL, chughes, tchaddad, jimk, jmckenna
 ***
 ### Status of various PRs continued...
 
-Here are some preparatory notes on the 9 primary open PRs to move us along. 
+Here the 9 primary open PRs:
 
-First a list with links:
 - [938](https://github.com/geomoose/gm3/pull/938) Feature: Adding GeoParquet Support
 - [975](https://github.com/geomoose/gm3/pull/975) Added keyboard navigation to map (DRAFT)
 - [1013](https://github.com/geomoose/gm3/pull/1013) Feature: Feature Report! 
