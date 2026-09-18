@@ -45,4 +45,11 @@ From a cursory review of the comments / tests, it would seem that 4 items: 938, 
 
 All other open PRs from 2026 are maintenance bumps that likely don't require discussion.
 
+Decisions
+
+- Feature Report is good to go
+- GeoParquet good to merge for now more improvements likely after the fact
+- 
+
+
 ### Topics lingering
