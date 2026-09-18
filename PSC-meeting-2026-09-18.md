@@ -44,7 +44,7 @@ From a cursory review of the comments / tests, it would seem that 4 items: 938, 
 
 All other open PRs from 2026 are maintenance bumps that likely don't require discussion.
 
-#### Decisions
+#### Decision made at PSC meeting:
 
 - [938](https://github.com/geomoose/gm3/pull/938) GeoParquet **good to merge** (as is for now, more improvements likely after the fact)
 - [1013](https://github.com/geomoose/gm3/pull/1013) Feature Report is **good to merge**
