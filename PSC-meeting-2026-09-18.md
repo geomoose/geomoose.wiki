@@ -47,9 +47,10 @@ All other open PRs from 2026 are maintenance bumps that likely don't require dis
 
 Decisions
 
-- Feature Report is good to go
-- GeoParquet good to merge for now more improvements likely after the fact
-- 
+- [938](https://github.com/geomoose/gm3/pull/938) GeoParquet good to merge (as is for now, more improvements likely after the fact)
+- [1013](https://github.com/geomoose/gm3/pull/1013) Feature Report is good to merge
+- [1021](https://github.com/geomoose/gm3/pull/1021) Scale labels good to merge
+- [1031](https://github.com/geomoose/gm3/pull/1031) Dot properties good to merge
 
 
 ### Topics lingering
