@@ -5,7 +5,7 @@
 
 ### PSC Meeting Frequency & Pattern
 
-The PSC meets on 3rd Fridays @ 11am Pacific 1pm Central, 3pm Atlantic
+The PSC meets on 3rd Mondays @ 11am Pacific 1pm Central, 3pm Atlantic
 
 The proposed 2024 meeting dates would tentatively be as follows:
 
