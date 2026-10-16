@@ -19,10 +19,10 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |June ~19~ ~12~ 26, 2026|No meeting in the end!|
 |July 17, 2026|Lots of Print/Printing talk|
 |August 21, 2026|Discussing open PRs|
-|September 18, 2026 |...|
-|October 16, 2026|...|
-|November 20, 2026|...|
-|December 18, 2026|...|
+|September 18, 2026 |Review and approval of MANY PRs|
+|October 16, 2026|GM 3.166 released!|
+|November 16, 2026|PSC will now be convening on 3rd Mondays|
+|December 21, 2026| Year-end wrap up|
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2026
