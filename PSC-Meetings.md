@@ -20,7 +20,7 @@ The proposed 2024 meeting dates would tentatively be as follows:
 |July 17, 2026|Lots of Print/Printing talk|
 |August 21, 2026|Discussing open PRs|
 |September 18, 2026 |Review and approval of MANY PRs|
-|October 16, 2026|GM 3.166 released!|
+|October 16, 2026|GM 3.16 (now w/ Cloud-native Options) is released!|
 |November 16, 2026|PSC will now be convening on 3rd Mondays|
 |December 21, 2026| Year-end wrap up|
 
