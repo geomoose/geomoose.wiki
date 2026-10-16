@@ -19,7 +19,7 @@ The 2026 meeting dates are as follows:
 |June ~19~ ~12~ 26, 2026|No meeting in the end!|
 |July 17, 2026|Lots of Print/Printing talk|
 |August 21, 2026|Discussing open PRs|
-|September 18, 2026 |Review and approval of MANY PRs|
+|September 18, 2026 |Review and approval of MANY, many PRs|
 |October 16, 2026|GM 3.16 (now w/ Cloud-native Options) is released!|
 |November 16, 2026|PSC will now be convening on 3rd Mondays|
 |December 21, 2026| Year-end wrap up|
