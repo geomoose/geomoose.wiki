@@ -26,6 +26,7 @@ The 2026 meeting dates are as follows:
 
 Certain months may have to adjusted if major conflicts arise, but we will try to stick to this general idea...
 ### 2026
++ [PSC-meeting-2026-11-16](PSC-meeting-2026-11-16)
 + [PSC-meeting-2026-10-16](PSC-meeting-2026-10-16)
 + [PSC-meeting-2026-09-18](PSC-meeting-2026-09-18)
 + [PSC-meeting-2026-08-21](PSC-meeting-2026-08-21)
