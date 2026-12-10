@@ -10,8 +10,16 @@ https://web.libera.chat/?channels=#geomoose
 
 ## Agenda
 
-* item 1
-* item 2
+* PR Discussion
+  - 1042 - Replace Turf with QDGEO
+  - 1046 - More testing
+  - 1061 - How-To update for basemap toggle
+  - Various Chores
+  - 1057 - How-To favorites config (new contributor)
+  - 1058 - Config to remove no scaleline option from print (new contributor)
+  - 1066 - add search to mobile
+* Outstanding Issues
+  - 1055 - legend refresh (main one that annoys Chris)
 * item 3 
 * Other agenda items welcome.
 
