@@ -10,6 +10,10 @@ https://web.libera.chat/?channels=#geomoose
 
 ## Agenda
 
+* Review development process
+  - I don't want our development process to get bogged down with PSC review of all PRs and go towards tedious.  
+  - We have this, https://www.geomoose.org/rfc/rfc-4.html#git-commit-practices, and fairly clear (and similar to industry practices) of PRs and merges.  
+  - Some PRs are worth PSC discussion so not blanket against this, just think it is worth discussion.
 * PR Discussion
   - 1042 - Replace Turf with QDGEO
   - 1046 - More testing
