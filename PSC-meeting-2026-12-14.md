@@ -24,7 +24,12 @@ https://web.libera.chat/?channels=#geomoose
   - 1066 - add search to mobile
 * Outstanding Issues
   - 1055 - legend refresh (main one that annoys Chris)
-* item 3 
+* Make 2027 budget request?  
+  - Review 2026 spending
+  - Need to complete 2026 annual report
+  - I haven't seen or heard a call for this but typically, this time of year we would do this.  
+  - Similar to previous years might look like this, https://github.com/geomoose/geomoose/wiki/PSC-Meeting-2023-12-08 although it seems code sprint funds don't come through the annual budget process so we might want to do that separately.  
+* item 4 
 * Other agenda items welcome.
 
 * Topics lingering
