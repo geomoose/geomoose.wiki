@@ -37,11 +37,16 @@ https://web.libera.chat/?channels=#geomoose
     * Other?
 
 ***
-### item 1
-xyz
+### Replace Turf with QDGEO
+* A lot of discussion about introducing a new dependency that used AI (QDGEO built by duck with code assistance from Codex and Claude Code).
+    * Main concerns with AI usage were disclosure, and that there be someone who has reviewed and understood the code.
+    * Other concerns were regarding using AI dependencies that have little community or project stability, or if OSGeo chooses a no-AI usage policy.
+* QDGEO is smaller, faster, and more correct
+* Main issue with current state is a GeoMoose bug, not a QDGEO bug (large negative buffers - QDGEO returns an empty geometry, Turf would create a geometry, allowing GeoMoose to move forward)
 
-### item 2
-xyz
+### Quick Budget Discussion
+* Very brief discussion about 2026 budget report/2027 request
+* Nothing seemed to be time critical, discussion about completing the annual report by the end of the year if needed, no 2027 budget page yet
 
 ### item 3
 xyz
